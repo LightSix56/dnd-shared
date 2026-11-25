@@ -5,6 +5,7 @@ export interface SpeedProfile {
   climb?: number;
   burrow?: number;
   flyNoHeavyOrMediumArmor?: boolean;
+  flyNoHeavyArmor?: boolean;
 }
 
 export interface RaceTrait {

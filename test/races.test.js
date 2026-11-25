@@ -82,3 +82,59 @@ test("CORE_RACES совпадает по порядку с RACES и не сод�
     assert.ok(r.progression.every((p) => !("combat" in p)), `${r.id} progression has combat`);
   }
 });
+
+test("регрессия: скорости подрас (halfling не перезаписывается 30) и swim/climb/fly скорости", () => {
+  const halfling = findRace("halfling")?.race;
+  assert.equal(halfling.speeds.walk, 25);
+  for (const sr of halfling.subraces) {
+    assert.equal(sr.speeds, undefined, `halfling.${sr.id} should not override walk speed`);
+  }
+
+  const woodElf = findRace("elf", "wood-elf")?.subrace;
+  assert.equal(woodElf?.speeds?.walk, 35);
+
+  const seaElf = findRace("elf", "sea-elf")?.subrace;
+  assert.equal(seaElf?.speeds?.swim, 30);
+
+  const tabaxi = findRace("tabaxi")?.race;
+  assert.equal(tabaxi.speeds.climb, 20);
+  const claws = tabaxi.traits.find((t) => t.id === "koshachi-kogti");
+  assert.equal(claws?.combat?.naturalWeapon, "1d4");
+
+  const tabaxiMpmm = findRace("tabaxi-mpmm")?.race;
+  assert.equal(tabaxiMpmm.speeds.climb, 30);
+  const clawsMpmm = tabaxiMpmm.traits.find((t) => t.id === "koshachi-kogti");
+  assert.equal(clawsMpmm?.combat?.naturalWeapon, "1d6");
+
+  assert.equal(findRace("giff")?.race.speeds.swim, 30);
+  assert.equal(findRace("hadozee")?.race.speeds.climb, 30);
+  assert.equal(findRace("sea-elf-mpmm")?.race.speeds.swim, 30);
+  assert.equal(findRace("yuan-ti-mpmm")?.race.speeds.swim, 30);
+
+  const winged = findRace("tiefling", "winged-tiefling")?.subrace;
+  assert.equal(winged?.speeds?.fly, 30);
+  assert.equal(winged?.speeds?.flyNoHeavyArmor, true);
+  assert.equal(winged?.speeds?.flyNoHeavyOrMediumArmor, undefined);
+});
+
+test("регрессия: progression[].spell содержит корректное именительное название и круг из spells.json", () => {
+  const tiefling = findRace("tiefling")?.race;
+  const hellish = tiefling.progression.find((p) => !p.subraceId && p.level === 3);
+  assert.equal(hellish?.spell?.name, "Адское возмездие");
+  assert.equal(hellish?.spell?.level, 2);
+
+  const zariel3 = tiefling.progression.find((p) => p.subraceId === "zariel" && p.level === 3);
+  assert.equal(zariel3?.spell?.name, "Обжигающая кара");
+  assert.equal(zariel3?.spell?.level, 2);
+
+  const yuantiMpmm = findRace("yuan-ti-mpmm")?.race;
+  const sugg = yuantiMpmm.progression.find((p) => p.level === 3);
+  assert.equal(sugg?.spell?.name, "Внушение");
+  assert.equal(sugg?.spell?.level, 2);
+
+  const human = findRace("human")?.race;
+  const locate = human.progression.find((p) => p.subraceId === "mark-of-finding" && p.level === 3);
+  assert.equal(locate?.spell?.name, "Поиск предмета");
+  assert.equal(locate?.spell?.level, 2);
+});
+

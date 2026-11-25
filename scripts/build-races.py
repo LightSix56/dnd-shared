@@ -351,7 +351,7 @@ def extract_source_code(title: str) -> tuple[str, str | None]:
 
 def is_non_mechanical(name: str) -> bool:
     n = name.lower().strip(".: ")
-    if n in NON_MECHANICAL_TRAITS:
+    if n in NON_MECHANICAL_TRAITS or n.startswith("источник"):
         return True
     if any(n.startswith(p) for p in ("мужские имена", "женские имена", "имена ", "фамилии", "прозвища", "случайные ")):
         return True
@@ -409,43 +409,48 @@ def parse_size(text: str) -> str:
     return "Средний"
 
 
-def parse_speeds(traits: list[dict], existing: dict | None = None) -> dict:
-    speeds = dict(existing or {"walk": 30})
+def parse_speeds(traits: list[dict], existing: dict | None = None, base_walk: int = 30) -> dict:
+    speeds = {"walk": base_walk} if existing is None else dict(existing)
+    walk_ref = speeds.get("walk", base_walk)
     for tr in traits:
         n = tr["name"].lower()
         t = tr["description"].lower()
+        if "наследие предков" in n:
+            continue
         # Не считаем временный полёт по кнопке с 3/5 уровня (Аасимар, Самоцветный драконорождённый) базовой скоростью полёта
         is_temp_active = any(k in t for k in ("начиная с 3-го уровня", "начиная с 5-го уровня", "на 1 минуту", "длится 1 минуту"))
-        if "скорост" in n or "полёт" in n or "полет" in n or "пловец" in n or "лаза" in n or "быстрые ноги" in n or "скалолаз" in n or "планир" in n:
-            m_walk = re.search(r"скорост\w*\s+ходьбы[^.\d]{0,30}?(\d+)\s*фут", t)
-            if m_walk:
-                speeds["walk"] = int(m_walk.group(1))
-            if not is_temp_active:
-                m_fly = re.search(r"(?:летать\s+со\s+скоростью\s+|скорост\w*\s+пол[её]та[^.\d]{0,20}?)(\d+)\s*фут", t)
-                if m_fly:
-                    speeds["fly"] = int(m_fly.group(1))
-                elif re.search(r"скорост\w*\s+пол[её]та[,\s]+равн\w*\s+вашей\s+скорости\s+ходьбы", t):
-                    speeds["fly"] = speeds["walk"]
-                if "полёт" in n or "полет" in n or "крылат" in n:
-                    if "не носит" in t or "не должны носить" in t or "облачены" in t:
-                        if "средн" in t or "тяж" in t:
-                            speeds["flyNoHeavyOrMediumArmor"] = True
-            # плавание
-            m_swim = re.search(r"скорост\w*\s+плавания[^.\d]{0,20}?(\d+)\s*фут", t)
-            if m_swim:
-                speeds["swim"] = int(m_swim.group(1))
-            elif re.search(r"скорост\w*\s+плавания[,\s]+равн\w*\s+вашей\s+скорости\s+ходьбы", t):
-                speeds["swim"] = speeds["walk"]
-            # лазанье / карабканье
-            m_climb = re.search(r"скорост\w*\s+(?:лазан\w*|карабкан\w*)[^.\d]{0,20}?(\d+)\s*фут", t)
-            if m_climb:
-                speeds["climb"] = int(m_climb.group(1))
-            elif re.search(r"скорост\w*\s+(?:лазан\w*|карабкан\w*)[,\s]+равн\w*\s+вашей\s+скорости\s+ходьбы", t):
-                speeds["climb"] = speeds["walk"]
-            # копание
-            m_burrow = re.search(r"скорост\w*\s+копан\w*[^.\d]{0,20}?(\d+)\s*фут", t)
-            if m_burrow:
-                speeds["burrow"] = int(m_burrow.group(1))
+        m_walk = re.search(r"скорост\w*\s+ходьбы[^.\d]{0,30}?(\d+)\s*фут", t)
+        if m_walk and ("скорост" in n or "быстрые ноги" in n):
+            speeds["walk"] = int(m_walk.group(1))
+            walk_ref = speeds["walk"]
+        if not is_temp_active:
+            m_fly = re.search(r"(?:летать\s+со\s+скоростью\s+|скорост\w*\s+пол[её]та[^.\d]{0,20}?)(\d+)\s*фут", t)
+            if m_fly:
+                speeds["fly"] = int(m_fly.group(1))
+            elif re.search(r"скорост\w*\s+пол[её]та[,\s]+равн\w*\s+(?:вашей\s+)?скорост[иь]\s+ходьбы", t):
+                speeds["fly"] = walk_ref
+            if "полёт" in n or "полет" in n or "крылат" in n:
+                if "не носит" in t or "не должны носить" in t or "облачены" in t:
+                    if "средн" in t:
+                        speeds["flyNoHeavyOrMediumArmor"] = True
+                    elif "тяж" in t:
+                        speeds["flyNoHeavyArmor"] = True
+        # плавание (включая "плаванья", "вашей скорость ходьбы", без фильтрации по названию черты)
+        m_swim = re.search(r"(?:плыть\s+со\s+скоростью\s+|скорост\w*\s+плаван(?:ия|ья)[^.\d]{0,25}?)(\d+)\s*фут", t)
+        if m_swim:
+            speeds["swim"] = int(m_swim.group(1))
+        elif re.search(r"скорост\w*\s+плаван(?:ия|ья)[,\s]+равн\w*\s+(?:вашей\s+)?скорост[иь]\s+ходьбы", t):
+            speeds["swim"] = walk_ref
+        # лазанье / карабканье
+        m_climb = re.search(r"(?:лазать\s+со\s+скоростью\s+|скорост\w*\s+(?:лазан(?:ия|ья)|карабкан(?:ия|ья))[^.\d]{0,25}?)(\d+)\s*фут", t)
+        if m_climb:
+            speeds["climb"] = int(m_climb.group(1))
+        elif re.search(r"скорост\w*\s+(?:лазан(?:ия|ья)|карабкан(?:ия|ья))[,\s]+равн\w*\s+(?:вашей\s+)?скорост[иь]\s+ходьбы", t):
+            speeds["climb"] = walk_ref
+        # копание
+        m_burrow = re.search(r"скорост\w*\s+копан(?:ия|ья)[^.\d]{0,20}?(\d+)\s*фут", t)
+        if m_burrow:
+            speeds["burrow"] = int(m_burrow.group(1))
     return speeds
 
 
@@ -541,7 +546,7 @@ def extract_combat_info(name: str, desc: str) -> tuple[bool, dict | None]:
         combat["saveAdvantage"] = True
 
     # Естественное оружие (к4 / к6 / d4 / d6)
-    m_nw = re.search(r"(?:безоружн\w*\s+атак\w*|удар\w*|когт\w*|укус\w*|рог\w*|копыт\w*|клыки|клюв)[^.]{0,80}?(1[кd](?:4|6|8))", tl)
+    m_nw = re.search(r"(?:безоружн\w*\s+(?:атак\w*|удар\w*)|природн\w*\s+оружи\w*|когт\w*|укус\w*|рог\w*|копыт\w*|клыки|клюв).{0,220}?(1[кd](?:4|6|8|10))", tl, re.S)
     if m_nw:
         combat["naturalWeapon"] = m_nw.group(1).replace("к", "d")
 
@@ -679,9 +684,28 @@ def parse_traits_from_elements(elements: list[Tag], used_ids: set[str], extra_sk
     return traits
 
 
-def extract_progression(traits: list[dict], subrace_id: str | None = None) -> list[dict]:
+def load_spell_lookup() -> dict[str, dict]:
+    lookup: dict[str, dict] = {}
+    spells_path = os.path.join("data", "spells.json")
+    if not os.path.exists(spells_path):
+        return lookup
+    for sp in json.load(open(spells_path, encoding="utf-8")):
+        en = norm_space(sp.get("nameEn", "")).lower().replace("’", "'")
+        ru = norm_space(sp.get("name", "")).lower().replace("ё", "е")
+        entry = {"name": sp["name"], "level": sp["level"]}
+        if en:
+            lookup[en] = entry
+        if ru:
+            lookup[ru] = entry
+        for al in sp.get("aliasesEn") or []:
+            lookup[norm_space(al).lower().replace("’", "'")] = entry
+    return lookup
+
+
+def extract_progression(traits: list[dict], subrace_id: str | None = None, spell_lookup: dict[str, dict] | None = None) -> list[dict]:
     items: list[dict] = []
     seen = set()
+    spell_lookup = spell_lookup or {}
     for tr in traits:
         desc = tr["description"]
         for sent in re.split(r"(?<=[.!])\s+|\n+", desc):
@@ -721,18 +745,24 @@ def extract_progression(traits: list[dict], subrace_id: str | None = None) -> li
                     continue
                 spell_obj = None
                 m_sp = re.search(
-                    r"(?:накладывать|творить|использовать)\s+(?:на\s+себя\s+)?(?:заклинание\s+|заговор\s+)?([а-яёА-ЯЁ\-\s]+?)\s*\[([^\]]+)\]",
+                    r"(?:накладывать|наложить|творить|использовать)\s+(?:один\s+раз\s+)?(?:на\s+себя\s+)?(?:заклинание\s+|заговор\s+)?([а-яёА-ЯЁ\-\s]+?)\s*\[([^\]]+)\]",
                     sent_clean,
                     re.I,
                 )
                 if m_sp:
-                    sp_name = norm_space(m_sp.group(1))
-                    sp_name = re.sub(r"^(?:один раз|также|еще раз)\s+", "", sp_name, flags=re.I)
-                    sp_lvl = 0 if "заговор" in low else (1 if lvl <= 3 else 2)
+                    sp_ru_raw = norm_space(m_sp.group(1))
+                    sp_ru_raw = re.sub(r"^(?:один раз|также|еще раз|заклинание|заговор)\s+", "", sp_ru_raw, flags=re.I)
+                    sp_en_key = norm_space(m_sp.group(2)).lower().replace("’", "'")
+                    auth = spell_lookup.get(sp_en_key) or spell_lookup.get(sp_ru_raw.lower().replace("ё", "е"))
                     m_circle = re.search(r"как заклинание (\d+)-го уровня", low)
-                    if m_circle:
-                        sp_lvl = int(m_circle.group(1))
-                    spell_obj = {"name": sp_name, "level": sp_lvl}
+                    if auth:
+                        sp_lvl = int(m_circle.group(1)) if m_circle else auth["level"]
+                        spell_obj = {"name": auth["name"], "level": sp_lvl}
+                    else:
+                        sp_lvl = 0 if "заговор" in low else (1 if lvl <= 3 else 2)
+                        if m_circle:
+                            sp_lvl = int(m_circle.group(1))
+                        spell_obj = {"name": sp_ru_raw, "level": sp_lvl}
                 key = (lvl, tr["id"], subrace_id, spell_obj["name"] if spell_obj else "")
                 if key in seen:
                     continue
@@ -751,7 +781,7 @@ def extract_progression(traits: list[dict], subrace_id: str | None = None) -> li
     return items
 
 
-def parse_race_page(entry: dict, sheet_race_aliases: dict[str, set[str]], sheet_sub_aliases: dict[str, set[str]]) -> dict:
+def parse_race_page(entry: dict, sheet_race_aliases: dict[str, set[str]], sheet_sub_aliases: dict[str, set[str]], spell_lookup: dict[str, dict]) -> dict:
     soup = BeautifulSoup(open(entry["cacheFile"], encoding="utf-8").read(), "html.parser")
     raw_title = soup.select_one(".card-title").get_text(" ", strip=True)
     name_ru, name_en = split_title(raw_title)
@@ -767,16 +797,22 @@ def parse_race_page(entry: dict, sheet_race_aliases: dict[str, set[str]], sheet_
     desc_div = soup.select_one("div.desc.card__article-body")
     strip_ua_and_hb(desc_div)
 
-    # Краткое описание (первые лорные абзацы до заголовков)
+    # Краткое описание (первые лорные абзацы до заголовков или до начала "Особенности ...")
     intro_parts = []
     for ch in desc_div.children:
         if not isinstance(ch, Tag):
             continue
-        if ch.name in ("h2", "h3"):
+        if ch.name == "h2":
             break
+        if ch.name == "h3":
+            if re.search(r"^особенности\b", norm_space(ch.get_text(" ", strip=True)), re.I):
+                break
+            continue
         if ch.name == "p":
             txt = norm_space(ch.get_text(" ", strip=True))
-            if txt and "Смотрите статью" not in txt and not ch.find("a", href=True) and len(txt) > 30:
+            if not txt or "Смотрите статью" in txt:
+                continue
+            if len(txt) > 30 and not ch.find("strong"):
                 intro_parts.append(txt)
                 if len(intro_parts) >= 2:
                     break
@@ -834,10 +870,16 @@ def parse_race_page(entry: dict, sheet_race_aliases: dict[str, set[str]], sheet_
                     parsed_asi = parse_ability_bonuses(asi_tr["description"])
                     sub_asi = {k: v for k, v in parsed_asi.items() if k not in base_asi}
                 sub_dv = parse_darkvision(sub_traits, 0)
+                sub_speeds = parse_speeds(sub_traits, {}, base_walk=25)
                 sub_aliases = sorted(set(SUBRACE_ALIAS_OVERRIDES.get(sid, [])) | set(sheet_sub_aliases.get(sid, set())) | {cap_text, clean_cap, s_en})
+                sr_name = (
+                    f"{clean_cap} {'дварф' if entry['id'] == 'dwarf' else 'гном'}"
+                    if cap_text.lower() in ("горный", "холмовой", "лесной", "скальный")
+                    else ("Глубинный гном" if sid == "deep-gnome" else clean_cap)
+                )
                 sr_obj: dict = {
                     "id": sid,
-                    "name": f"{clean_cap} {'дварф' if entry['id'] == 'dwarf' else 'гном'}" if cap_text.lower() in ("горный", "холмовой", "лесной", "скальный") else clean_cap,
+                    "name": sr_name,
                     "nameEn": s_en,
                     "description": sub_traits[0]["description"] if sub_traits else "",
                     "abilityBonuses": sub_asi,
@@ -846,6 +888,8 @@ def parse_race_page(entry: dict, sheet_race_aliases: dict[str, set[str]], sheet_
                 }
                 if sub_src:
                     sr_obj["sourceBook"] = sub_src
+                if sub_speeds:
+                    sr_obj["speeds"] = sub_speeds
                 if sub_dv > 60:
                     sr_obj["darkvision"] = sub_dv
                 subraces.append(sr_obj)
@@ -934,7 +978,9 @@ def parse_race_page(entry: dict, sheet_race_aliases: dict[str, set[str]], sheet_
 
             asi_tr = next((t for t in sub_traits if "увеличение характеристик" in t["name"].lower() or t["name"].lower() == "звероподобный"), None)
             sub_asi = parse_ability_bonuses(asi_tr["description"]) if asi_tr else {}
-            sub_speeds = parse_speeds(sub_traits, {})
+            base_walk_hint = parse_speeds(base_traits, None).get("walk", 30)
+            speed_traits = [t for t in sub_traits if not (sid == "tiefling-faerun" and t["name"].lower() == "крылатый")]
+            sub_speeds = parse_speeds(speed_traits, {}, base_walk=base_walk_hint)
             sub_dv = parse_darkvision(sub_traits, 0)
             sub_aliases = sorted(set(SUBRACE_ALIAS_OVERRIDES.get(sid, [])) | set(sheet_sub_aliases.get(sid, set())) | {raw_h2, clean_name, s_en})
 
@@ -967,7 +1013,7 @@ def parse_race_page(entry: dict, sheet_race_aliases: dict[str, set[str]], sheet_
                         "sourceBook": "SCAG",
                         "description": winged_tr["description"],
                         "abilityBonuses": {},
-                        "speeds": {"fly": 30, "flyNoHeavyOrMediumArmor": False},
+                        "speeds": parse_speeds([winged_tr], {}),
                         "traits": [winged_tr],
                         "aliases": w_aliases,
                     })
@@ -990,9 +1036,9 @@ def parse_race_page(entry: dict, sheet_race_aliases: dict[str, set[str]], sheet_
     langs_val = parse_languages(lang_tr["description"]) if lang_tr else ["Общий"]
 
     # Собираем progression (уровни 2..20) из базы и всех подрас
-    progression = extract_progression(base_traits, None)
+    progression = extract_progression(base_traits, None, spell_lookup)
     for sr in subraces:
-        progression.extend(extract_progression(sr["traits"], sr["id"]))
+        progression.extend(extract_progression(sr["traits"], sr["id"], spell_lookup))
     progression.sort(key=lambda x: x["level"])
 
     aliases = set(SHEET_ALIAS_OVERRIDES.get(entry["id"], [])) | set(sheet_race_aliases.get(entry["id"], set()))
@@ -1044,7 +1090,8 @@ def main() -> None:
 
     entries = ensure_cache(refresh=refresh)
     sheet_race_aliases, sheet_sub_aliases = load_sheet_aliases(sheet_root)
-    races = [parse_race_page(e, sheet_race_aliases, sheet_sub_aliases) for e in entries]
+    spell_lookup = load_spell_lookup()
+    races = [parse_race_page(e, sheet_race_aliases, sheet_sub_aliases, spell_lookup) for e in entries]
 
     os.makedirs("data", exist_ok=True)
     with open("data/races.json", "w", encoding="utf-8") as f:
