@@ -1,0 +1,84 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { RACES, findRace } from "../src/races.js";
+
+test("в библиотеке 84 официальные расы (30 MPMM + 54 Legacy) с уникальными id", () => {
+  assert.equal(RACES.length, 84);
+  assert.equal(new Set(RACES.map((r) => r.id)).size, 84);
+  assert.equal(RACES.filter((r) => r.editionVariant === "mpmm").length, 30);
+  assert.equal(RACES.filter((r) => r.editionVariant === "legacy").length, 54);
+});
+
+test("исключены homebrew, UA, Plane Shift и 2024 (включая встроенные UA-подрасы)", () => {
+  const bannedTerms = ["авариэль", "гругач", "unearthed arcana", "plane shift", "ph24"];
+  const bannedSources = new Set(["UA", "HB", "PSA", "PSIN", "PSZ", "PSK", "PSX", "PSD", "PSI", "PH24"]);
+  for (const r of RACES) {
+    assert.ok(!bannedSources.has(r.sourceBook), `${r.id} has banned sourceBook ${r.sourceBook}`);
+    assert.ok(!/\bua\b/i.test(r.sourceBook) && !/^hb/i.test(r.sourceBook), `${r.id}: ${r.sourceBook}`);
+    const blob = [r.name, r.nameEn, r.source, ...r.subraces.flatMap((s) => [s.name, s.nameEn, s.sourceBook ?? ""])]
+      .join(" ")
+      .toLowerCase();
+    for (const term of bannedTerms) {
+      assert.ok(!blob.includes(term), `${r.id} contains banned term "${term}"`);
+    }
+    assert.ok(!blob.includes("homebrew"), `${r.id} contains homebrew`);
+  }
+});
+
+test("у каждой расы и подрасы валидные поля, скорости, тёмное зрение и непустые черты без HTML", () => {
+  const validSizes = new Set(["Средний", "Маленький", "Средний или Маленький"]);
+  for (const r of RACES) {
+    assert.ok(r.id && r.name && r.nameEn && r.sourceBook && r.source, r.id);
+    assert.ok(r.dndsuUrl.startsWith("https://dnd.su/"), r.id);
+    assert.ok(validSizes.has(r.size), `${r.id} invalid size: ${r.size}`);
+    assert.ok(r.speeds && typeof r.speeds.walk === "number" && r.speeds.walk >= 20, `${r.id} invalid walk speed`);
+    assert.ok(typeof r.darkvision === "number" && [0, 60, 120].includes(r.darkvision), `${r.id} darkvision: ${r.darkvision}`);
+    assert.ok(r.abilityBonuses && typeof r.abilityBonuses === "object", r.id);
+    assert.ok(Array.isArray(r.languages), r.id);
+    assert.ok(Array.isArray(r.aliases), r.id);
+    assert.ok(Array.isArray(r.traits) && r.traits.length > 0, `${r.id} empty traits`);
+    assert.ok(Array.isArray(r.subraces), r.id);
+    assert.ok(Array.isArray(r.progression), r.id);
+
+    for (const t of r.traits) {
+      assert.ok(t.id && t.name && t.description, `${r.id} trait missing fields: ${JSON.stringify(t)}`);
+      assert.equal(typeof t.combatRelevant, "boolean", `${r.id}.${t.id} combatRelevant`);
+      assert.ok(!/<[a-z/][^>]*>/i.test(t.description), `${r.id}.${t.id} has leftover HTML`);
+    }
+
+    const subIds = new Set();
+    for (const s of r.subraces) {
+      assert.ok(s.id && s.name && s.nameEn, `${r.id} subrace missing fields`);
+      assert.ok(!subIds.has(s.id), `${r.id} duplicate subrace id ${s.id}`);
+      subIds.add(s.id);
+      assert.ok(Array.isArray(s.traits) && s.traits.length > 0, `${r.id}.${s.id} empty traits`);
+      for (const t of s.traits) {
+        assert.ok(t.id && t.name && t.description, `${r.id}.${s.id} trait missing fields`);
+        assert.equal(typeof t.combatRelevant, "boolean", `${r.id}.${s.id}.${t.id} combatRelevant`);
+        assert.ok(!/<[a-z/][^>]*>/i.test(t.description), `${r.id}.${s.id}.${t.id} has leftover HTML`);
+      }
+    }
+
+    for (const p of r.progression) {
+      assert.ok(Number.isInteger(p.level) && p.level >= 1 && p.level <= 20, `${r.id} progression level ${p.level}`);
+      assert.ok(p.traitId && p.name && p.description, `${r.id} progression missing fields`);
+    }
+  }
+});
+
+test("findRace находит расы и подрасы по русскому, английскому названию, id и алиасам", () => {
+  assert.equal(findRace("Аасимар", "Защитник")?.race.id, "aasimar");
+  assert.equal(findRace("aasimar-mpmm")?.race.id, "aasimar-mpmm");
+  assert.equal(findRace("Эльф", "Высший эльф")?.subrace?.id, "high-elf");
+  assert.equal(findRace("Elf", "High Elf")?.subrace?.id, "high-elf");
+});
+
+test("CORE_RACES совпадает по порядку с RACES и не содержит поле combat", async () => {
+  const { CORE_RACES } = await import("../src/races-core.js");
+  assert.deepEqual(CORE_RACES.map((r) => r.id), RACES.map((r) => r.id));
+  for (const r of CORE_RACES) {
+    assert.ok(r.traits.every((t) => !("combat" in t)), `${r.id} trait has combat`);
+    assert.ok(r.subraces.every((s) => s.traits.every((t) => !("combat" in t))), `${r.id} subrace trait has combat`);
+    assert.ok(r.progression.every((p) => !("combat" in p)), `${r.id} progression has combat`);
+  }
+});

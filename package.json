@@ -9,7 +9,11 @@
     ".": { "types": "./src/index.d.ts", "default": "./src/index.js" },
     "./core": { "types": "./src/core.d.ts", "default": "./src/core.js" },
     "./fighter": { "types": "./src/fighter.d.ts", "default": "./src/fighter.js" },
-    "./spells.json": "./data/spells.json"
+    "./races": { "types": "./src/races.d.ts", "default": "./src/races.js" },
+    "./races-core": { "types": "./src/races-core.d.ts", "default": "./src/races-core.js" },
+    "./spells.json": "./data/spells.json",
+    "./races.json": "./data/races.json",
+    "./races-core.json": "./data/races-core.json"
   },
   "files": ["src", "data"],
   "scripts": {
