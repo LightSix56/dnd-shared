@@ -51,3 +51,22 @@ test("лёгкая версия для листа: те же заклинани�
   assert.deepEqual(CORE_SPELLS.map((s) => s.id), SPELLS.map((s) => s.id));
   assert.ok(CORE_SPELLS.every((s) => !("combat" in s) && !("masterRecord" in s) && !("combatSource" in s)));
 });
+
+test("findSpell и findCoreSpell поддерживают SPELL_ALIASES, ё/е и префикс 'заклинание'", async () => {
+  const { SPELL_ALIASES: indexAliases } = await import("../src/index.js");
+  const { CORE_SPELLS, findCoreSpell, SPELL_ALIASES } = await import("../src/core.js");
+  assert.equal(indexAliases, SPELL_ALIASES);
+  assert.ok(Object.keys(SPELL_ALIASES).length >= 30);
+  const dispel = findSpell("развеять магию");
+  assert.equal(dispel?.name, "Рассеивание магии");
+  assert.equal(findSpell("рассеивание магии")?.id, dispel?.id);
+  assert.equal(findSpell("магическая стрела")?.name, "Волшебная стрела");
+  assert.equal(findCoreSpell("заклинание Развеять магию")?.id, dispel?.id);
+  assert.equal(findCoreSpell("заговор Огненный снаряд")?.nameEn, "Fire Bolt");
+  assert.equal(findCoreSpell("полет")?.name, "Полёт");
+  assert.equal(findCoreSpell("Огненный шар", { fuzzy: true })?.nameEn, "Fireball");
+  assert.ok(!("combat" in findCoreSpell("Огненный шар")));
+  assert.equal(CORE_SPELLS.length, SPELLS.length);
+  assert.equal(findSpell(""), undefined);
+  assert.equal(findCoreSpell(null), undefined);
+});
