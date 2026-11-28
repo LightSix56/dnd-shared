@@ -17,7 +17,16 @@ export interface BarbarianExploit {
   description: string;
 }
 
+export interface HomebrewTrait {
+  name: string;
+  source: string;
+  category: "Классовое" | "Расовое" | "Черта" | "Прочее";
+  summary: string;
+  description: string;
+}
+
 export const HOMEBREW_RACES: HomebrewRace[];
 export const HOMEBREW_CLASSES: HomebrewClass[];
 export const HOMEBREW_CLASS_PROGRESSION: Record<string, ClassLevelProgression>;
 export const BARBARIAN_EXPLOITS: BarbarianExploit[];
+export const ALTERNATE_BARBARIAN_TRAITS: HomebrewTrait[];

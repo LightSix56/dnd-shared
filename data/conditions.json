@@ -1,0 +1,272 @@
+[
+  {
+    "id": "blinded",
+    "index": 1,
+    "name": "Ослеплён",
+    "nameEn": "Blinded",
+    "description": "Ослеплённое существо ничего не видит и автоматически проваливает все проверки характеристик, требующие зрения.",
+    "rulesSummary": [
+      "Автоматический провал проверок характеристик, требующих зрения",
+      "Броски атаки против ослеплённого существа совершаются с преимуществом",
+      "Броски атаки самого существа совершаются с помехой"
+    ],
+    "desc": [
+      "- A blinded creature can't see and automatically fails any ability check that requires sight.",
+      "- Attack rolls against the creature have advantage, and the creature's attack rolls have disadvantage."
+    ],
+    "url": "http://www.dnd5eapi.co/api/conditions/1"
+  },
+  {
+    "id": "charmed",
+    "index": 2,
+    "name": "Очарован",
+    "nameEn": "Charmed",
+    "description": "Очарованное существо не может атаковать того, кто его очаровал, или делать его целью вредоносных способностей или магических эффектов.",
+    "rulesSummary": [
+      "Не может атаковать или делать целью вредоносных эффектов очаровавшего",
+      "Очаровавший совершает с преимуществом проверки характеристик при социальном взаимодействии с этим существом"
+    ],
+    "desc": [
+      "- A charmed creature can't attack the charmer or target the charmer with harmful abilities or magical effects.",
+      "- The charmer has advantage on any ability check to interact socially with the creature."
+    ],
+    "url": "http://www.dnd5eapi.co/api/conditions/2"
+  },
+  {
+    "id": "deafened",
+    "index": 3,
+    "name": "Оглохший",
+    "nameEn": "Deafened",
+    "description": "Оглохшее существо ничего не слышит и автоматически проваливает все проверки характеристик, требующие слуха.",
+    "rulesSummary": [
+      "Автоматический провал проверок характеристик, требующих слуха"
+    ],
+    "desc": [
+      "- A deafened creature can't hear and automatically fails any ability check that requires hearing."
+    ],
+    "url": "http://www.dnd5eapi.co/api/conditions/3"
+  },
+  {
+    "id": "frightened",
+    "index": 4,
+    "name": "Испуган",
+    "nameEn": "Frightened",
+    "description": "Испуганное существо совершает с помехой проверки характеристик и броски атаки, пока источник его страха находится в пределах прямой видимости.",
+    "rulesSummary": [
+      "Помеха на проверки характеристик и броски атаки, пока виден источник страха",
+      "Не может добровольно приблизиться к источнику своего страха"
+    ],
+    "desc": [
+      "- A frightened creature has disadvantage on ability checks and attack rolls while the source of its fear is within line of sight.",
+      "- The creature can't willingly move closer to the source of its fear."
+    ],
+    "url": "http://www.dnd5eapi.co/api/conditions/4"
+  },
+  {
+    "id": "grappled",
+    "index": 5,
+    "name": "Захвачен",
+    "nameEn": "Grappled",
+    "description": "Скорость захваченного существа становится равна 0, и оно не может получать выгоду от любых бонусов к скорости.",
+    "rulesSummary": [
+      "Скорость становится равна 0 (никакие бонусы к скорости не действуют)",
+      "Состояние оканчивается, если захвативший становится недееспособен",
+      "Состояние оканчивается, если эффект выводит существо из зоны досягаемости захватившего"
+    ],
+    "desc": [
+      "- A grappled creature's speed becomes 0, and it can't benefit from any bonus to its speed.",
+      "- The condition ends if the grappler is incapacitated (see the condition).",
+      "- The condition also ends if an effect removes the grappled creature from the reach of the grappler or grappling effect, such as when a creature is hurled away by the thunderwave spell."
+    ],
+    "url": "http://www.dnd5eapi.co/api/conditions/5"
+  },
+  {
+    "id": "incapacitated",
+    "index": 6,
+    "name": "Недееспособен",
+    "nameEn": "Incapacitated",
+    "description": "Недееспособное существо не может совершать действия и реакции. Концентрация на заклинаниях немедленно сбрасывается.",
+    "rulesSummary": [
+      "Не может совершать действия и реакции",
+      "Немедленно прерывает концентрацию на заклинаниях"
+    ],
+    "desc": [
+      "- An incapacitated creature can't take actions or reactions."
+    ],
+    "url": "http://www.dnd5eapi.co/api/conditions/6"
+  },
+  {
+    "id": "invisible",
+    "index": 7,
+    "name": "Невидимый",
+    "nameEn": "Invisible",
+    "description": "Невидимое существо невозможно обнаружить без помощи магии или особых чувств. В плане скрытности считается тяжело заслонённым.",
+    "rulesSummary": [
+      "Считается тяжело заслонённым при попытках спрятаться",
+      "Броски атаки против существа совершаются с помехой",
+      "Броски атаки самого существа совершаются с преимуществом"
+    ],
+    "desc": [
+      "- An invisible creature is impossible to see without the aid of magic or a special sense. For the purpose of hiding, the creature is heavily obscured. The creature's location can be detected by any noise it makes or any tracks it leaves.",
+      "- Attack rolls against the creature have disadvantage, and the creature's attack rolls have advantage."
+    ],
+    "url": "http://www.dnd5eapi.co/api/conditions/7"
+  },
+  {
+    "id": "paralyzed",
+    "index": 8,
+    "name": "Парализован",
+    "nameEn": "Paralyzed",
+    "description": "Парализованное существо недееспособно, не может двигаться и говорить. Автоматически проваливает спасброски Силы и Ловкости.",
+    "rulesSummary": [
+      "Недееспособен (не может совершать действия и реакции, сбрасывает концентрацию)",
+      "Не может двигаться и говорить",
+      "Автоматический провал спасбросков Силы и Ловкости",
+      "Броски атаки против существа совершаются с преимуществом",
+      "Любая атака, попавшая по существу с расстояния до 5 футов, является критическим попаданием"
+    ],
+    "desc": [
+      "- A paralyzed creature is incapacitated (see the condition) and can't move or speak.",
+      "- The creature automatically fails Strength and Dexterity saving throws.",
+      "- Attack rolls against the creature have advantage.",
+      "- Any attack that hits the creature is a critical hit if the attacker is within 5 feet of the creature."
+    ],
+    "url": "http://www.dnd5eapi.co/api/conditions/8"
+  },
+  {
+    "id": "petrified",
+    "index": 9,
+    "name": "Окаменевший",
+    "nameEn": "Petrified",
+    "description": "Существо трансформировано в твёрдую неодушевлённую субстанцию (обычно камень). Вес увеличивается в 10 раз, старение прекращается.",
+    "rulesSummary": [
+      "Недееспособен (не может совершать действия и реакции, говорить и двигаться, сбрасывает концентрацию)",
+      "Автоматический провал спасбросков Силы и Ловкости",
+      "Броски атаки против существа совершаются с преимуществом",
+      "Сопротивление ко всем видам урона",
+      "Иммунитет к яду и болезням"
+    ],
+    "desc": [
+      "- A petrified creature is transformed, along with any nonmagical object it is wearing or carrying, into a solid inanimate substance (usually stone). Its weight increases by a factor of ten, and it ceases aging.",
+      "- The creature is incapacitated (see the condition), can't move or speak, and is unaware of its surroundings.",
+      "- Attack rolls against the creature have advantage.",
+      "- The creature automatically fails Strength and Dexterity saving throws.",
+      "- The creature has resistance to all damage.",
+      "- The creature is immune to poison and disease, although a poison or disease already in its system is suspended, not neutralized."
+    ],
+    "url": "http://www.dnd5eapi.co/api/conditions/9"
+  },
+  {
+    "id": "poisoned",
+    "index": 10,
+    "name": "Отравлен",
+    "nameEn": "Poisoned",
+    "description": "Отравленное существо совершает с помехой броски атаки и проверки характеристик.",
+    "rulesSummary": [
+      "Помеха на все броски атаки",
+      "Помеха на все проверки характеристик"
+    ],
+    "desc": [
+      "- A poisoned creature has disadvantage on attack rolls and ability checks."
+    ],
+    "url": "http://www.dnd5eapi.co/api/conditions/10"
+  },
+  {
+    "id": "prone",
+    "index": 11,
+    "name": "Сбит с ног",
+    "nameEn": "Prone",
+    "description": "Сбитое с ног существо может только ползти, пока не встанет, потратив половину своей базовой скорости.",
+    "rulesSummary": [
+      "Единственный способ перемещения — ползком (каждый фут передвижения стоит дополнительный фут)",
+      "Чтобы встать, необходимо потратить половину скорости",
+      "Помеха на броски атаки самого существа",
+      "Броски атаки против существа совершаются с преимуществом, если атакующий в пределах 5 футов; иначе с помехой"
+    ],
+    "desc": [
+      "- A prone creature's only movement option is to crawl, unless it stands up and thereby ends the condition.",
+      "- The creature has disadvantage on attack rolls.",
+      "- An attack roll against the creature has advantage if the attacker is within 5 feet of the creature. Otherwise, the attack roll has disadvantage."
+    ],
+    "url": "http://www.dnd5eapi.co/api/conditions/11"
+  },
+  {
+    "id": "restrained",
+    "index": 12,
+    "name": "Опутан",
+    "nameEn": "Restrained",
+    "description": "Скорость опутанного существа равна 0, и оно не может получать выгоду от любых бонусов к скорости.",
+    "rulesSummary": [
+      "Скорость становится равна 0",
+      "Броски атаки против существа совершаются с преимуществом",
+      "Броски атаки самого существа совершаются с помехой",
+      "Помеха на спасброски Ловкости"
+    ],
+    "desc": [
+      "- A restrained creature's speed becomes 0, and it can't benefit from any bonus to its speed.",
+      "- Attack rolls against the creature have advantage, and the creature's attack rolls have disadvantage.",
+      "- The creature has disadvantage on Dexterity saving throws."
+    ],
+    "url": "http://www.dnd5eapi.co/api/conditions/12"
+  },
+  {
+    "id": "stunned",
+    "index": 13,
+    "name": "Ошеломлён",
+    "nameEn": "Stunned",
+    "description": "Ошеломлённое существо недееспособно, не может двигаться и говорит только с запинками. Автоматический провал спасбросков Силы и Ловкости.",
+    "rulesSummary": [
+      "Недееспособен (не может совершать действия и реакции, сбрасывает концентрацию)",
+      "Не может двигаться, речь невнятная",
+      "Автоматический провал спасбросков Силы и Ловкости",
+      "Броски атаки против существа совершаются с преимуществом"
+    ],
+    "desc": [
+      "- A stunned creature is incapacitated (see the condition), can't move, and can speak only falteringly.",
+      "- The creature automatically fails Strength and Dexterity saving throws.",
+      "- Attack rolls against the creature have advantage."
+    ],
+    "url": "http://www.dnd5eapi.co/api/conditions/13"
+  },
+  {
+    "id": "unconscious",
+    "index": 14,
+    "name": "Бессознательный",
+    "nameEn": "Unconscious",
+    "description": "Бессознательное существо недееспособно, не может двигаться и говорить, роняет всё, что держит в руках, и падает ничком.",
+    "rulesSummary": [
+      "Недееспособен (не может двигаться, говорить, действовать, сбрасывает концентрацию)",
+      "Роняет всё из рук и падает ничком",
+      "Автоматический провал спасбросков Силы и Ловкости",
+      "Броски атаки против существа совершаются с преимуществом",
+      "Любое попадание атаки с расстояния до 5 футов является критическим попаданием"
+    ],
+    "desc": [
+      "- An unconscious creature is incapacitated (see the condition), can't move or speak, and is unaware of its surroundings.",
+      "- The creature drops whatever it's holding and falls prone.",
+      "- The creature automatically fails Strength and Dexterity saving throws.",
+      "- Attack rolls against the creature have advantage.",
+      "- Any attack that hits the creature is a critical hit if the attacker is within 5 feet of the creature."
+    ],
+    "url": "http://www.dnd5eapi.co/api/conditions/14"
+  },
+  {
+    "id": "exhaustion",
+    "index": 15,
+    "name": "Истощение",
+    "nameEn": "Exhaustion",
+    "description": "Истощение измеряется 6 уровнями. Эффекты накапливаются: 1-проверки, 2-скорость /2, 3-атаки/спасброски, 4-хиты /2, 5-скорость 0, 6-смерть.",
+    "rulesSummary": [
+      "1 уровень: Помеха на проверки характеристик",
+      "2 уровень: Скорость уменьшается вдвое",
+      "3 уровень: Помеха на броски атаки и спасброски",
+      "4 уровень: Максимум хитов уменьшается вдвое",
+      "5 уровень: Скорость уменьшается до 0",
+      "6 уровень: Смерть персонажа"
+    ],
+    "desc": [
+      "- Exhaustion is measured in six levels."
+    ],
+    "url": "http://www.dnd5eapi.co/api/conditions/14"
+  }
+]

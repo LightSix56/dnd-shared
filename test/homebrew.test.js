@@ -5,6 +5,7 @@ import {
   HOMEBREW_CLASSES,
   HOMEBREW_CLASS_PROGRESSION,
   BARBARIAN_EXPLOITS,
+  ALTERNATE_BARBARIAN_TRAITS,
 } from "../src/homebrew.js";
 import { RACES } from "../src/races.js";
 import { CORE_RACES } from "../src/races-core.js";
@@ -184,5 +185,19 @@ test("HOMEBREW_CLASSES содержит alt-barbarian (19 подклассов),
   for (const ex of BARBARIAN_EXPLOITS) {
     assert.ok(ex.id && ex.name && ex.description);
     assert.ok([1, 2, 3, 4, 5].includes(ex.degree));
+  }
+});
+
+
+test("ALTERNATE_BARBARIAN_TRAITS содержит черты Альтернативного варвара и Пути берсерка", () => {
+  assert.ok(Array.isArray(ALTERNATE_BARBARIAN_TRAITS));
+  assert.ok(ALTERNATE_BARBARIAN_TRAITS.length >= 20);
+  const names = new Set(ALTERNATE_BARBARIAN_TRAITS.map((t) => t.name));
+  assert.ok(names.has("Ярость"));
+  assert.ok(names.has("Безрассудная атака"));
+  assert.ok(names.has("Неистовство"));
+  for (const t of ALTERNATE_BARBARIAN_TRAITS) {
+    assert.ok(t.name && t.source && t.category && t.summary && t.description);
+    assert.ok(!("combat" in t) && !("masterRecord" in t));
   }
 });
