@@ -1,6 +1,6 @@
 {
   "name": "dnd-shared",
-  "version": "0.5.1",
+  "version": "0.6.0",
   "description": "Общая библиотека D&D 5e для сайта мастера и сайта листа персонажа: заклинания (с боевыми параметрами), позже умения и атаки",
   "type": "module",
   "main": "src/index.js",
@@ -11,9 +11,11 @@
     "./fighter": { "types": "./src/fighter.d.ts", "default": "./src/fighter.js" },
     "./races": { "types": "./src/races.d.ts", "default": "./src/races.js" },
     "./races-core": { "types": "./src/races-core.d.ts", "default": "./src/races-core.js" },
+    "./homebrew": { "types": "./src/homebrew.d.ts", "default": "./src/homebrew.js" },
     "./spells.json": "./data/spells.json",
     "./races.json": "./data/races.json",
-    "./races-core.json": "./data/races-core.json"
+    "./races-core.json": "./data/races-core.json",
+    "./homebrew-races.json": "./data/homebrew-races.json"
   },
   "files": ["src", "data"],
   "scripts": {
