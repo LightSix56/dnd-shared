@@ -1,6 +1,6 @@
 {
   "name": "dnd-shared",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "description": "Общая библиотека D&D 5e для сайта мастера и сайта листа персонажа: заклинания (с боевыми параметрами), позже умения и атаки",
   "type": "module",
   "main": "src/index.js",
@@ -14,13 +14,19 @@
     "./classes": { "types": "./src/classes.d.ts", "default": "./src/classes.js" },
     "./classes-core": { "types": "./src/classes-core.d.ts", "default": "./src/classes-core.js" },
     "./homebrew": { "types": "./src/homebrew.d.ts", "default": "./src/homebrew.js" },
+    "./items": { "types": "./src/items.d.ts", "default": "./src/items.js" },
+    "./items-core": { "types": "./src/items-core.d.ts", "default": "./src/items-core.js" },
     "./spells.json": "./data/spells.json",
     "./races.json": "./data/races.json",
     "./races-core.json": "./data/races-core.json",
     "./classes.json": "./data/classes.json",
     "./classes-core.json": "./data/classes-core.json",
     "./homebrew-races.json": "./data/homebrew-races.json",
-    "./homebrew-classes.json": "./data/homebrew-classes.json"
+    "./homebrew-classes.json": "./data/homebrew-classes.json",
+    "./weapons.json": "./data/weapons.json",
+    "./weapons-core.json": "./data/weapons-core.json",
+    "./items-core.json": "./data/items-core.json",
+    "./potions-core.json": "./data/potions-core.json"
   },
   "files": ["src", "data"],
   "scripts": {

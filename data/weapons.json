@@ -1,0 +1,2288 @@
+[
+ {
+  "name": "Боевой посох",
+  "nameEn": "Quarterstaff",
+  "aliases": [
+   "Посох",
+   "Деревянный посох"
+  ],
+  "category": "Простое рукопашное",
+  "cost": "2 см",
+  "damageDice": "1d6",
+  "damageType": "дробящий",
+  "weight": "4 фнт.",
+  "properties": [
+   "Универсальное (1к8)"
+  ],
+  "versatileDice": "1d8",
+  "description": "Деревянный посох, пригодный для боя одной или двумя руками.",
+  "combat": {
+   "kind": "melee",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "1d6",
+     "mod": 0,
+     "type": "bludgeoning"
+    }
+   ],
+   "rangeNormal": 5,
+   "finesse": false,
+   "versatile": true,
+   "actionCost": "action",
+   "category": "Simple",
+   "cost": "2 sp",
+   "weight": 4,
+   "description": "Боевой посох (Quarterstaff) — Simple оружие. Урон: 1d6 bludgeoning."
+  },
+  "masterRecord": {
+   "id": "wep_8",
+   "name": "Боевой посох",
+   "nameEn": "Quarterstaff",
+   "kind": "melee",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "1d6",
+     "mod": 0,
+     "type": "bludgeoning"
+    }
+   ],
+   "rangeNormal": 5,
+   "finesse": false,
+   "versatile": true,
+   "actionCost": "action",
+   "category": "Simple",
+   "cost": "2 sp",
+   "weight": 4,
+   "description": "Боевой посох (Quarterstaff) — Simple оружие. Урон: 1d6 bludgeoning.",
+   "order": 7
+  }
+ },
+ {
+  "name": "Булава",
+  "nameEn": "Mace",
+  "aliases": [
+   "Буздыхан",
+   "Шестопёр",
+   "Шестопер"
+  ],
+  "category": "Простое рукопашное",
+  "cost": "5 зм",
+  "damageDice": "1d6",
+  "damageType": "дробящий",
+  "weight": "4 фнт.",
+  "properties": [],
+  "description": "Тяжелая булава с утолщенным набалдашником.",
+  "combat": {
+   "kind": "melee",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "1d6",
+     "mod": 0,
+     "type": "bludgeoning"
+    }
+   ],
+   "rangeNormal": 5,
+   "finesse": false,
+   "versatile": false,
+   "actionCost": "action",
+   "category": "Simple",
+   "cost": "5 gp",
+   "weight": 4,
+   "description": "Булава (Mace) — Simple оружие. Урон: 1d6 bludgeoning."
+  },
+  "masterRecord": {
+   "id": "wep_7",
+   "name": "Булава",
+   "nameEn": "Mace",
+   "kind": "melee",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "1d6",
+     "mod": 0,
+     "type": "bludgeoning"
+    }
+   ],
+   "rangeNormal": 5,
+   "finesse": false,
+   "versatile": false,
+   "actionCost": "action",
+   "category": "Simple",
+   "cost": "5 gp",
+   "weight": 4,
+   "description": "Булава (Mace) — Simple оружие. Урон: 1d6 bludgeoning.",
+   "order": 6
+  }
+ },
+ {
+  "name": "Дубинка",
+  "nameEn": "Club",
+  "aliases": [
+   "Дубина"
+  ],
+  "category": "Простое рукопашное",
+  "cost": "1 см",
+  "damageDice": "1d4",
+  "damageType": "дробящий",
+  "weight": "2 фнт.",
+  "properties": [
+   "Лёгкое"
+  ],
+  "description": "Простая деревянная дубинка.",
+  "combat": {
+   "kind": "melee",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "1d4",
+     "mod": 0,
+     "type": "bludgeoning"
+    }
+   ],
+   "rangeNormal": 5,
+   "finesse": false,
+   "versatile": false,
+   "actionCost": "action",
+   "category": "Simple",
+   "cost": "1 sp",
+   "weight": 2,
+   "description": "Дубинка (Club) — Simple оружие. Урон: 1d4 bludgeoning."
+  },
+  "masterRecord": {
+   "id": "wep_1",
+   "name": "Дубинка",
+   "nameEn": "Club",
+   "kind": "melee",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "1d4",
+     "mod": 0,
+     "type": "bludgeoning"
+    }
+   ],
+   "rangeNormal": 5,
+   "finesse": false,
+   "versatile": false,
+   "actionCost": "action",
+   "category": "Simple",
+   "cost": "1 sp",
+   "weight": 2,
+   "description": "Дубинка (Club) — Simple оружие. Урон: 1d4 bludgeoning.",
+   "order": 0
+  }
+ },
+ {
+  "name": "Кинжал",
+  "nameEn": "Dagger",
+  "aliases": [
+   "Нож",
+   "Стилет",
+   "Кортик"
+  ],
+  "category": "Простое рукопашное",
+  "cost": "2 зм",
+  "damageDice": "1d4",
+  "damageType": "колющий",
+  "weight": "1 фнт.",
+  "properties": [
+   "Лёгкое",
+   "метательное (дис. 20/60)",
+   "фехтовальное"
+  ],
+  "finesse": true,
+  "rangeNormal": 20,
+  "rangeLong": 60,
+  "description": "Короткий клинок для скрытого ношения и точных ударов.",
+  "combat": {
+   "kind": "melee",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "1d4",
+     "mod": 0,
+     "type": "piercing"
+    }
+   ],
+   "rangeNormal": 5,
+   "finesse": true,
+   "versatile": false,
+   "actionCost": "action",
+   "category": "Simple",
+   "cost": "2 gp",
+   "weight": 1,
+   "description": "Кинжал (Dagger) — Simple оружие. Урон: 1d4 piercing."
+  },
+  "masterRecord": {
+   "id": "wep_2",
+   "name": "Кинжал",
+   "nameEn": "Dagger",
+   "kind": "melee",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "1d4",
+     "mod": 0,
+     "type": "piercing"
+    }
+   ],
+   "rangeNormal": 5,
+   "finesse": true,
+   "versatile": false,
+   "actionCost": "action",
+   "category": "Simple",
+   "cost": "2 gp",
+   "weight": 1,
+   "description": "Кинжал (Dagger) — Simple оружие. Урон: 1d4 piercing.",
+   "order": 1
+  }
+ },
+ {
+  "name": "Копьё",
+  "nameEn": "Spear",
+  "aliases": [
+   "Копье"
+  ],
+  "category": "Простое рукопашное",
+  "cost": "1 зм",
+  "damageDice": "1d6",
+  "damageType": "колющий",
+  "weight": "3 фнт.",
+  "properties": [
+   "Метательное (дис. 20/60)",
+   "универсальное (1к8)"
+  ],
+  "versatileDice": "1d8",
+  "rangeNormal": 20,
+  "rangeLong": 60,
+  "description": "Древковое оружие с острым наконечником.",
+  "combat": {
+   "kind": "melee",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "1d4",
+     "mod": 0,
+     "type": "piercing"
+    }
+   ],
+   "rangeNormal": 5,
+   "finesse": false,
+   "versatile": true,
+   "actionCost": "action",
+   "category": "Simple",
+   "cost": "1 gp",
+   "weight": 3,
+   "description": "Копье (Spear) — Simple оружие. Урон: 1d4 piercing."
+  },
+  "masterRecord": {
+   "id": "wep_10",
+   "name": "Копье",
+   "nameEn": "Spear",
+   "kind": "melee",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "1d4",
+     "mod": 0,
+     "type": "piercing"
+    }
+   ],
+   "rangeNormal": 5,
+   "finesse": false,
+   "versatile": true,
+   "actionCost": "action",
+   "category": "Simple",
+   "cost": "1 gp",
+   "weight": 3,
+   "description": "Копье (Spear) — Simple оружие. Урон: 1d4 piercing.",
+   "order": 9
+  }
+ },
+ {
+  "name": "Лёгкий молот",
+  "nameEn": "Light Hammer",
+  "aliases": [
+   "Легкий молот",
+   "Молоток"
+  ],
+  "category": "Простое рукопашное",
+  "cost": "2 зм",
+  "damageDice": "1d4",
+  "damageType": "дробящий",
+  "weight": "2 фнт.",
+  "properties": [
+   "Лёгкое",
+   "метательное (дис. 20/60)"
+  ],
+  "rangeNormal": 20,
+  "rangeLong": 60,
+  "description": "Небольшой молот, удобный для ближнего боя и броска.",
+  "combat": {
+   "kind": "melee",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "1d4",
+     "mod": 0,
+     "type": "bludgeoning"
+    }
+   ],
+   "rangeNormal": 5,
+   "finesse": false,
+   "versatile": false,
+   "actionCost": "action",
+   "category": "Simple",
+   "cost": "2 gp",
+   "weight": 2,
+   "description": "Light hammer (Light hammer) — Simple оружие. Урон: 1d4 bludgeoning."
+  },
+  "masterRecord": {
+   "id": "wep_6",
+   "name": "Light hammer",
+   "nameEn": "Light hammer",
+   "kind": "melee",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "1d4",
+     "mod": 0,
+     "type": "bludgeoning"
+    }
+   ],
+   "rangeNormal": 5,
+   "finesse": false,
+   "versatile": false,
+   "actionCost": "action",
+   "category": "Simple",
+   "cost": "2 gp",
+   "weight": 2,
+   "description": "Light hammer (Light hammer) — Simple оружие. Урон: 1d4 bludgeoning.",
+   "order": 5
+  }
+ },
+ {
+  "name": "Метательное копьё",
+  "nameEn": "Javelin",
+  "aliases": [
+   "Метательное копье",
+   "Джавелин",
+   "Сулица"
+  ],
+  "category": "Простое рукопашное",
+  "cost": "5 см",
+  "damageDice": "1d6",
+  "damageType": "колющий",
+  "weight": "2 фнт.",
+  "properties": [
+   "Метательное (дис. 30/120)"
+  ],
+  "rangeNormal": 30,
+  "rangeLong": 120,
+  "description": "Сбалансированное легкое копье для дальних бросков.",
+  "combat": {
+   "kind": "melee",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "1d6",
+     "mod": 0,
+     "type": "piercing"
+    }
+   ],
+   "rangeNormal": 5,
+   "finesse": false,
+   "versatile": false,
+   "actionCost": "action",
+   "category": "Simple",
+   "cost": "5 sp",
+   "weight": 2,
+   "description": "Метательное копье (Javelin) — Simple оружие. Урон: 1d6 piercing."
+  },
+  "masterRecord": {
+   "id": "wep_5",
+   "name": "Метательное копье",
+   "nameEn": "Javelin",
+   "kind": "melee",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "1d6",
+     "mod": 0,
+     "type": "piercing"
+    }
+   ],
+   "rangeNormal": 5,
+   "finesse": false,
+   "versatile": false,
+   "actionCost": "action",
+   "category": "Simple",
+   "cost": "5 sp",
+   "weight": 2,
+   "description": "Метательное копье (Javelin) — Simple оружие. Урон: 1d6 piercing.",
+   "order": 4
+  }
+ },
+ {
+  "name": "Палица",
+  "nameEn": "Greatclub",
+  "aliases": [
+   "Большая палица",
+   "Двуручная дубина"
+  ],
+  "category": "Простое рукопашное",
+  "cost": "2 см",
+  "damageDice": "1d8",
+  "damageType": "дробящий",
+  "weight": "10 фнт.",
+  "properties": [
+   "Двуручное"
+  ],
+  "description": "Массивная двуручная деревянная палица.",
+  "combat": {
+   "kind": "melee",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "1d8",
+     "mod": 0,
+     "type": "bludgeoning"
+    }
+   ],
+   "rangeNormal": 5,
+   "finesse": false,
+   "versatile": false,
+   "actionCost": "action",
+   "category": "Simple",
+   "cost": "2 sp",
+   "weight": 10,
+   "description": "Палица (Greatclub) — Simple оружие. Урон: 1d8 bludgeoning."
+  },
+  "masterRecord": {
+   "id": "wep_3",
+   "name": "Палица",
+   "nameEn": "Greatclub",
+   "kind": "melee",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "1d8",
+     "mod": 0,
+     "type": "bludgeoning"
+    }
+   ],
+   "rangeNormal": 5,
+   "finesse": false,
+   "versatile": false,
+   "actionCost": "action",
+   "category": "Simple",
+   "cost": "2 sp",
+   "weight": 10,
+   "description": "Палица (Greatclub) — Simple оружие. Урон: 1d8 bludgeoning.",
+   "order": 2
+  }
+ },
+ {
+  "name": "Ручной топор",
+  "nameEn": "Handaxe",
+  "aliases": [
+   "Топорик",
+   "Томагавк"
+  ],
+  "category": "Простое рукопашное",
+  "cost": "5 зм",
+  "damageDice": "1d6",
+  "damageType": "рубящий",
+  "weight": "2 фнт.",
+  "properties": [
+   "Лёгкое",
+   "метательное (дис. 20/60)"
+  ],
+  "rangeNormal": 20,
+  "rangeLong": 60,
+  "description": "Компактный топор с хорошим балансом для рубки и броска.",
+  "combat": {
+   "kind": "melee",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "1d6",
+     "mod": 0,
+     "type": "slashing"
+    }
+   ],
+   "rangeNormal": 5,
+   "finesse": false,
+   "versatile": false,
+   "actionCost": "action",
+   "category": "Simple",
+   "cost": "5 gp",
+   "weight": 2,
+   "description": "Ручной топор (Handaxe) — Simple оружие. Урон: 1d6 slashing."
+  },
+  "masterRecord": {
+   "id": "wep_4",
+   "name": "Ручной топор",
+   "nameEn": "Handaxe",
+   "kind": "melee",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "1d6",
+     "mod": 0,
+     "type": "slashing"
+    }
+   ],
+   "rangeNormal": 5,
+   "finesse": false,
+   "versatile": false,
+   "actionCost": "action",
+   "category": "Simple",
+   "cost": "5 gp",
+   "weight": 2,
+   "description": "Ручной топор (Handaxe) — Simple оружие. Урон: 1d6 slashing.",
+   "order": 3
+  }
+ },
+ {
+  "name": "Серп",
+  "nameEn": "Sickle",
+  "aliases": [
+   "Жатвенный серп"
+  ],
+  "category": "Простое рукопашное",
+  "cost": "1 зм",
+  "damageDice": "1d4",
+  "damageType": "рубящий",
+  "weight": "2 фнт.",
+  "properties": [
+   "Лёгкое"
+  ],
+  "description": "Изогнутый клинок, традиционный для друидов.",
+  "combat": {
+   "kind": "melee",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "1d4",
+     "mod": 0,
+     "type": "slashing"
+    }
+   ],
+   "rangeNormal": 5,
+   "finesse": false,
+   "versatile": false,
+   "actionCost": "action",
+   "category": "Simple",
+   "cost": "1 gp",
+   "weight": 2,
+   "description": "Серп (Sickle) — Simple оружие. Урон: 1d4 slashing."
+  },
+  "masterRecord": {
+   "id": "wep_9",
+   "name": "Серп",
+   "nameEn": "Sickle",
+   "kind": "melee",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "1d4",
+     "mod": 0,
+     "type": "slashing"
+    }
+   ],
+   "rangeNormal": 5,
+   "finesse": false,
+   "versatile": false,
+   "actionCost": "action",
+   "category": "Simple",
+   "cost": "1 gp",
+   "weight": 2,
+   "description": "Серп (Sickle) — Simple оружие. Урон: 1d4 slashing.",
+   "order": 8
+  }
+ },
+ {
+  "name": "Арбалет, лёгкий",
+  "nameEn": "Light Crossbow",
+  "aliases": [
+   "Легкий арбалет",
+   "Лёгкий арбалет",
+   "Арбалет легкий"
+  ],
+  "category": "Простое дальнобойное",
+  "cost": "25 зм",
+  "damageDice": "1d8",
+  "damageType": "колющий",
+  "weight": "5 фнт.",
+  "properties": [
+   "Боеприпас (дис. 80/320)",
+   "двуручное",
+   "перезарядка"
+  ],
+  "rangeNormal": 80,
+  "rangeLong": 320,
+  "description": "Простой в обращении арбалет.",
+  "combat": {
+   "kind": "ranged",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "1d8",
+     "mod": 0,
+     "type": "piercing"
+    }
+   ],
+   "rangeNormal": 80,
+   "rangeLong": 320,
+   "finesse": false,
+   "versatile": false,
+   "actionCost": "action",
+   "category": "Simple",
+   "cost": "25 gp",
+   "weight": 5,
+   "description": "Легкий арбалет (Crossbow, light) — Simple оружие. Урон: 1d8 piercing."
+  },
+  "masterRecord": {
+   "id": "wep_11",
+   "name": "Легкий арбалет",
+   "nameEn": "Crossbow, light",
+   "kind": "ranged",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "1d8",
+     "mod": 0,
+     "type": "piercing"
+    }
+   ],
+   "rangeNormal": 80,
+   "rangeLong": 320,
+   "finesse": false,
+   "versatile": false,
+   "actionCost": "action",
+   "category": "Simple",
+   "cost": "25 gp",
+   "weight": 5,
+   "description": "Легкий арбалет (Crossbow, light) — Simple оружие. Урон: 1d8 piercing.",
+   "order": 10
+  }
+ },
+ {
+  "name": "Дротик",
+  "nameEn": "Dart",
+  "aliases": [
+   "Дартс"
+  ],
+  "category": "Простое дальнобойное",
+  "cost": "5 мм",
+  "damageDice": "1d4",
+  "damageType": "колющий",
+  "weight": "1/4 фнт.",
+  "properties": [
+   "Метательное (дис. 20/60)",
+   "фехтовальное"
+  ],
+  "finesse": true,
+  "rangeNormal": 20,
+  "rangeLong": 60,
+  "description": "Метательное короткое оперенное копьецо.",
+  "combat": {
+   "kind": "ranged",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "1d4",
+     "mod": 0,
+     "type": "piercing"
+    }
+   ],
+   "rangeNormal": 20,
+   "rangeLong": 60,
+   "finesse": true,
+   "versatile": false,
+   "actionCost": "action",
+   "category": "Simple",
+   "cost": "5 cp",
+   "weight": 0.25,
+   "description": "Дротик (Dart) — Simple оружие. Урон: 1d4 piercing."
+  },
+  "masterRecord": {
+   "id": "wep_12",
+   "name": "Дротик",
+   "nameEn": "Dart",
+   "kind": "ranged",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "1d4",
+     "mod": 0,
+     "type": "piercing"
+    }
+   ],
+   "rangeNormal": 20,
+   "rangeLong": 60,
+   "finesse": true,
+   "versatile": false,
+   "actionCost": "action",
+   "category": "Simple",
+   "cost": "5 cp",
+   "weight": 0.25,
+   "description": "Дротик (Dart) — Simple оружие. Урон: 1d4 piercing.",
+   "order": 11
+  }
+ },
+ {
+  "name": "Короткий лук",
+  "nameEn": "Shortbow",
+  "aliases": [
+   "Лук короткий"
+  ],
+  "category": "Простое дальнобойное",
+  "cost": "25 зм",
+  "damageDice": "1d6",
+  "damageType": "колющий",
+  "weight": "2 фнт.",
+  "properties": [
+   "Боеприпас (дис. 80/320)",
+   "двуручное"
+  ],
+  "rangeNormal": 80,
+  "rangeLong": 320,
+  "description": "Компактный простой лук.",
+  "combat": {
+   "kind": "ranged",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "1d6",
+     "mod": 0,
+     "type": "piercing"
+    }
+   ],
+   "rangeNormal": 80,
+   "rangeLong": 320,
+   "finesse": false,
+   "versatile": false,
+   "actionCost": "action",
+   "category": "Simple",
+   "cost": "25 gp",
+   "weight": 2,
+   "description": "Короткий лук (Shortbow) — Simple оружие. Урон: 1d6 piercing."
+  },
+  "masterRecord": {
+   "id": "wep_13",
+   "name": "Короткий лук",
+   "nameEn": "Shortbow",
+   "kind": "ranged",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "1d6",
+     "mod": 0,
+     "type": "piercing"
+    }
+   ],
+   "rangeNormal": 80,
+   "rangeLong": 320,
+   "finesse": false,
+   "versatile": false,
+   "actionCost": "action",
+   "category": "Simple",
+   "cost": "25 gp",
+   "weight": 2,
+   "description": "Короткий лук (Shortbow) — Simple оружие. Урон: 1d6 piercing.",
+   "order": 12
+  }
+ },
+ {
+  "name": "Праща",
+  "nameEn": "Sling",
+  "aliases": [
+   "Кожаная праща"
+  ],
+  "category": "Простое дальнобойное",
+  "cost": "1 см",
+  "damageDice": "1d4",
+  "damageType": "дробящий",
+  "weight": "-",
+  "properties": [
+   "Боеприпас (дис. 30/120)"
+  ],
+  "rangeNormal": 30,
+  "rangeLong": 120,
+  "description": "Кожаная праща для метания круглых камней или пуль.",
+  "combat": {
+   "kind": "ranged",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "1d4",
+     "mod": 0,
+     "type": "bludgeoning"
+    }
+   ],
+   "rangeNormal": 30,
+   "rangeLong": 120,
+   "finesse": false,
+   "versatile": false,
+   "actionCost": "action",
+   "category": "Simple",
+   "cost": "1 sp",
+   "weight": 0,
+   "description": "Праща (Sling) — Simple оружие. Урон: 1d4 bludgeoning."
+  },
+  "masterRecord": {
+   "id": "wep_14",
+   "name": "Праща",
+   "nameEn": "Sling",
+   "kind": "ranged",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "1d4",
+     "mod": 0,
+     "type": "bludgeoning"
+    }
+   ],
+   "rangeNormal": 30,
+   "rangeLong": 120,
+   "finesse": false,
+   "versatile": false,
+   "actionCost": "action",
+   "category": "Simple",
+   "cost": "1 sp",
+   "weight": 0,
+   "description": "Праща (Sling) — Simple оружие. Урон: 1d4 bludgeoning.",
+   "order": 13
+  }
+ },
+ {
+  "name": "Алебарда",
+  "nameEn": "Halberd",
+  "aliases": [
+   "Бердыш",
+   "Полэкс"
+  ],
+  "category": "Воинское рукопашное",
+  "cost": "20 зм",
+  "damageDice": "1d10",
+  "damageType": "рубящий",
+  "weight": "6 фнт.",
+  "properties": [
+   "Двуручное",
+   "досягаемость",
+   "тяжёлое"
+  ],
+  "description": "Длинное древковое оружие с рубящим топором.",
+  "combat": {
+   "kind": "melee",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "1d10",
+     "mod": 0,
+     "type": "slashing"
+    }
+   ],
+   "rangeNormal": 5,
+   "finesse": false,
+   "versatile": false,
+   "actionCost": "action",
+   "category": "Martial",
+   "cost": "20 gp",
+   "weight": 6,
+   "description": "Алебарда (Halberd) — Martial оружие. Урон: 1d10 slashing."
+  },
+  "masterRecord": {
+   "id": "wep_20",
+   "name": "Алебарда",
+   "nameEn": "Halberd",
+   "kind": "melee",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "1d10",
+     "mod": 0,
+     "type": "slashing"
+    }
+   ],
+   "rangeNormal": 5,
+   "finesse": false,
+   "versatile": false,
+   "actionCost": "action",
+   "category": "Martial",
+   "cost": "20 gp",
+   "weight": 6,
+   "description": "Алебарда (Halberd) — Martial оружие. Урон: 1d10 slashing.",
+   "order": 19
+  }
+ },
+ {
+  "name": "Боевая кирка",
+  "nameEn": "War pick",
+  "aliases": [
+   "Кирка",
+   "Клевец",
+   "Боевой клевец",
+   "Чеккан",
+   "Чекан",
+   "Warpick"
+  ],
+  "category": "Воинское рукопашное",
+  "cost": "5 зм",
+  "damageDice": "1d8",
+  "damageType": "колющий",
+  "weight": "2 фнт.",
+  "properties": [],
+  "description": "Заостренная кирка для пробивания лат.",
+  "combat": {
+   "kind": "melee",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "1d8",
+     "mod": 0,
+     "type": "piercing"
+    }
+   ],
+   "rangeNormal": 5,
+   "finesse": false,
+   "versatile": false,
+   "actionCost": "action",
+   "category": "Martial",
+   "cost": "5 gp",
+   "weight": 2,
+   "description": "War pick (War pick) — Martial оружие. Урон: 1d8 piercing."
+  },
+  "masterRecord": {
+   "id": "wep_30",
+   "name": "War pick",
+   "nameEn": "War pick",
+   "kind": "melee",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "1d8",
+     "mod": 0,
+     "type": "piercing"
+    }
+   ],
+   "rangeNormal": 5,
+   "finesse": false,
+   "versatile": false,
+   "actionCost": "action",
+   "category": "Martial",
+   "cost": "5 gp",
+   "weight": 2,
+   "description": "War pick (War pick) — Martial оружие. Урон: 1d8 piercing.",
+   "order": 29
+  }
+ },
+ {
+  "name": "Боевой молот",
+  "nameEn": "Warhammer",
+  "aliases": [
+   "Чекан-молот",
+   "Клевец-молот"
+  ],
+  "category": "Воинское рукопашное",
+  "cost": "15 зм",
+  "damageDice": "1d8",
+  "damageType": "дробящий",
+  "weight": "2 фнт.",
+  "properties": [
+   "Универсальное (1к10)"
+  ],
+  "versatileDice": "1d10",
+  "description": "Воинский молот с клювом на тыльной стороне.",
+  "combat": {
+   "kind": "melee",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "1d8",
+     "mod": 0,
+     "type": "bludgeoning"
+    }
+   ],
+   "rangeNormal": 5,
+   "finesse": false,
+   "versatile": true,
+   "actionCost": "action",
+   "category": "Martial",
+   "cost": "15 gp",
+   "weight": 2,
+   "description": "Боевой молот (Warhammer) — Martial оружие. Урон: 1d8 bludgeoning."
+  },
+  "masterRecord": {
+   "id": "wep_31",
+   "name": "Боевой молот",
+   "nameEn": "Warhammer",
+   "kind": "melee",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "1d8",
+     "mod": 0,
+     "type": "bludgeoning"
+    }
+   ],
+   "rangeNormal": 5,
+   "finesse": false,
+   "versatile": true,
+   "actionCost": "action",
+   "category": "Martial",
+   "cost": "15 gp",
+   "weight": 2,
+   "description": "Боевой молот (Warhammer) — Martial оружие. Урон: 1d8 bludgeoning.",
+   "order": 30
+  }
+ },
+ {
+  "name": "Боевой топор",
+  "nameEn": "Battleaxe",
+  "aliases": [
+   "Секирка",
+   "Боевая секира"
+  ],
+  "category": "Воинское рукопашное",
+  "cost": "10 зм",
+  "damageDice": "1d8",
+  "damageType": "рубящий",
+  "weight": "4 фнт.",
+  "properties": [
+   "Универсальное (1к10)"
+  ],
+  "versatileDice": "1d10",
+  "description": "Одноручный воинский топор с широким лезвием.",
+  "combat": {
+   "kind": "melee",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "1d8",
+     "mod": 0,
+     "type": "slashing"
+    }
+   ],
+   "rangeNormal": 5,
+   "finesse": false,
+   "versatile": true,
+   "actionCost": "action",
+   "category": "Martial",
+   "cost": "10 gp",
+   "weight": 4,
+   "description": "Боевой топор (Battleaxe) — Martial оружие. Урон: 1d8 slashing."
+  },
+  "masterRecord": {
+   "id": "wep_15",
+   "name": "Боевой топор",
+   "nameEn": "Battleaxe",
+   "kind": "melee",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "1d8",
+     "mod": 0,
+     "type": "slashing"
+    }
+   ],
+   "rangeNormal": 5,
+   "finesse": false,
+   "versatile": true,
+   "actionCost": "action",
+   "category": "Martial",
+   "cost": "10 gp",
+   "weight": 4,
+   "description": "Боевой топор (Battleaxe) — Martial оружие. Урон: 1d8 slashing.",
+   "order": 14
+  }
+ },
+ {
+  "name": "Глефа",
+  "nameEn": "Glaive",
+  "aliases": [
+   "Глевия",
+   "Нагината",
+   "Совня"
+  ],
+  "category": "Воинское рукопашное",
+  "cost": "20 зм",
+  "damageDice": "1d10",
+  "damageType": "рубящий",
+  "weight": "6 фнт.",
+  "properties": [
+   "Двуручное",
+   "досягаемость",
+   "тяжёлое"
+  ],
+  "description": "Древковое оружие с изогнутым рубящим лезвием.",
+  "combat": {
+   "kind": "melee",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "1d10",
+     "mod": 0,
+     "type": "slashing"
+    }
+   ],
+   "rangeNormal": 5,
+   "finesse": false,
+   "versatile": false,
+   "actionCost": "action",
+   "category": "Martial",
+   "cost": "20 gp",
+   "weight": 6,
+   "description": "Глефа (Glaive) — Martial оружие. Урон: 1d10 slashing."
+  },
+  "masterRecord": {
+   "id": "wep_17",
+   "name": "Глефа",
+   "nameEn": "Glaive",
+   "kind": "melee",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "1d10",
+     "mod": 0,
+     "type": "slashing"
+    }
+   ],
+   "rangeNormal": 5,
+   "finesse": false,
+   "versatile": false,
+   "actionCost": "action",
+   "category": "Martial",
+   "cost": "20 gp",
+   "weight": 6,
+   "description": "Глефа (Glaive) — Martial оружие. Урон: 1d10 slashing.",
+   "order": 16
+  }
+ },
+ {
+  "name": "Двуручный меч",
+  "nameEn": "Greatsword",
+  "aliases": [
+   "Цвайхендер",
+   "Клеймор",
+   "Эспадон"
+  ],
+  "category": "Воинское рукопашное",
+  "cost": "50 зм",
+  "damageDice": "2d6",
+  "damageType": "рубящий",
+  "weight": "6 фнт.",
+  "properties": [
+   "Двуручное",
+   "тяжёлое"
+  ],
+  "description": "Большой клинок для сокрушительных ударов обеими руками.",
+  "combat": {
+   "kind": "melee",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "2d6",
+     "mod": 0,
+     "type": "slashing"
+    }
+   ],
+   "rangeNormal": 5,
+   "finesse": false,
+   "versatile": false,
+   "actionCost": "action",
+   "category": "Martial",
+   "cost": "50 gp",
+   "weight": 6,
+   "description": "Двуручный меч (Greatsword) — Martial оружие. Урон: 2d6 slashing."
+  },
+  "masterRecord": {
+   "id": "wep_19",
+   "name": "Двуручный меч",
+   "nameEn": "Greatsword",
+   "kind": "melee",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "2d6",
+     "mod": 0,
+     "type": "slashing"
+    }
+   ],
+   "rangeNormal": 5,
+   "finesse": false,
+   "versatile": false,
+   "actionCost": "action",
+   "category": "Martial",
+   "cost": "50 gp",
+   "weight": 6,
+   "description": "Двуручный меч (Greatsword) — Martial оружие. Урон: 2d6 slashing.",
+   "order": 18
+  }
+ },
+ {
+  "name": "Длинное копьё",
+  "nameEn": "Lance",
+  "aliases": [
+   "Длинное копье",
+   "Лэнс",
+   "Рыцарское копье",
+   "Кавалерийское копье"
+  ],
+  "category": "Воинское рукопашное",
+  "cost": "10 зм",
+  "damageDice": "1d12",
+  "damageType": "колющий",
+  "weight": "6 фнт.",
+  "properties": [
+   "Досягаемость",
+   "особое"
+  ],
+  "specialGrip": "lance",
+  "description": "Рыцарское кавалерийское копье (лэнс). Вы совершаете с помехой броски атаки по целям в пределах 5 фт. Для использования требуется две руки, если вы не на верховом животном.",
+  "combat": {
+   "kind": "melee",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "1d12",
+     "mod": 0,
+     "type": "piercing"
+    }
+   ],
+   "rangeNormal": 5,
+   "finesse": false,
+   "versatile": false,
+   "actionCost": "action",
+   "category": "Martial",
+   "cost": "10 gp",
+   "weight": 6,
+   "description": "Длинное копье (Лэнс) (Lance) — Martial оружие. Урон: 1d12 piercing."
+  },
+  "masterRecord": {
+   "id": "wep_21",
+   "name": "Длинное копье (Лэнс)",
+   "nameEn": "Lance",
+   "kind": "melee",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "1d12",
+     "mod": 0,
+     "type": "piercing"
+    }
+   ],
+   "rangeNormal": 5,
+   "finesse": false,
+   "versatile": false,
+   "actionCost": "action",
+   "category": "Martial",
+   "cost": "10 gp",
+   "weight": 6,
+   "description": "Длинное копье (Лэнс) (Lance) — Martial оружие. Урон: 1d12 piercing.",
+   "order": 20
+  }
+ },
+ {
+  "name": "Длинный меч",
+  "nameEn": "Longsword",
+  "aliases": [
+   "Меч",
+   "Рыцарский меч",
+   "Полуторный меч"
+  ],
+  "category": "Воинское рукопашное",
+  "cost": "15 зм",
+  "damageDice": "1d8",
+  "damageType": "рубящий",
+  "weight": "3 фнт.",
+  "properties": [
+   "Универсальное (1к10)"
+  ],
+  "versatileDice": "1d10",
+  "description": "Классический меч, эффективный как в одной руке, так и двумя.",
+  "combat": {
+   "kind": "melee",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "1d8",
+     "mod": 0,
+     "type": "slashing"
+    }
+   ],
+   "rangeNormal": 5,
+   "finesse": false,
+   "versatile": true,
+   "actionCost": "action",
+   "category": "Martial",
+   "cost": "15 gp",
+   "weight": 3,
+   "description": "Длинный меч (Longsword) — Martial оружие. Урон: 1d8 slashing."
+  },
+  "masterRecord": {
+   "id": "wep_22",
+   "name": "Длинный меч",
+   "nameEn": "Longsword",
+   "kind": "melee",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "1d8",
+     "mod": 0,
+     "type": "slashing"
+    }
+   ],
+   "rangeNormal": 5,
+   "finesse": false,
+   "versatile": true,
+   "actionCost": "action",
+   "category": "Martial",
+   "cost": "15 gp",
+   "weight": 3,
+   "description": "Длинный меч (Longsword) — Martial оружие. Урон: 1d8 slashing.",
+   "order": 21
+  }
+ },
+ {
+  "name": "Кнут",
+  "nameEn": "Whip",
+  "aliases": [
+   "Хлыст",
+   "Плеть"
+  ],
+  "category": "Воинское рукопашное",
+  "cost": "2 зм",
+  "damageDice": "1d4",
+  "damageType": "рубящий",
+  "weight": "3 фнт.",
+  "properties": [
+   "Досягаемость",
+   "фехтовальное"
+  ],
+  "finesse": true,
+  "description": "Гибкий плетеный кнут с увеличенной досягаемостью.",
+  "combat": {
+   "kind": "melee",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "1d4",
+     "mod": 0,
+     "type": "slashing"
+    }
+   ],
+   "rangeNormal": 5,
+   "finesse": true,
+   "versatile": false,
+   "actionCost": "action",
+   "category": "Martial",
+   "cost": "2 gp",
+   "weight": 3,
+   "description": "Кнут (Whip) — Martial оружие. Урон: 1d4 slashing."
+  },
+  "masterRecord": {
+   "id": "wep_32",
+   "name": "Кнут",
+   "nameEn": "Whip",
+   "kind": "melee",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "1d4",
+     "mod": 0,
+     "type": "slashing"
+    }
+   ],
+   "rangeNormal": 5,
+   "finesse": true,
+   "versatile": false,
+   "actionCost": "action",
+   "category": "Martial",
+   "cost": "2 gp",
+   "weight": 3,
+   "description": "Кнут (Whip) — Martial оружие. Урон: 1d4 slashing.",
+   "order": 31
+  }
+ },
+ {
+  "name": "Короткий меч",
+  "nameEn": "Shortsword",
+  "aliases": [
+   "Гладиус",
+   "Меч короткий",
+   "Акинак"
+  ],
+  "category": "Воинское рукопашное",
+  "cost": "10 зм",
+  "damageDice": "1d6",
+  "damageType": "колющий",
+  "weight": "2 фнт.",
+  "properties": [
+   "Лёгкое",
+   "фехтовальное"
+  ],
+  "finesse": true,
+  "description": "Прямой клинок для быстрых уколов с опорой на ловкость.",
+  "combat": {
+   "kind": "melee",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "1d6",
+     "mod": 0,
+     "type": "piercing"
+    }
+   ],
+   "rangeNormal": 5,
+   "finesse": true,
+   "versatile": false,
+   "actionCost": "action",
+   "category": "Martial",
+   "cost": "10 gp",
+   "weight": 2,
+   "description": "Короткий меч (Shortsword) — Martial оружие. Урон: 1d6 piercing."
+  },
+  "masterRecord": {
+   "id": "wep_28",
+   "name": "Короткий меч",
+   "nameEn": "Shortsword",
+   "kind": "melee",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "1d6",
+     "mod": 0,
+     "type": "piercing"
+    }
+   ],
+   "rangeNormal": 5,
+   "finesse": true,
+   "versatile": false,
+   "actionCost": "action",
+   "category": "Martial",
+   "cost": "10 gp",
+   "weight": 2,
+   "description": "Короткий меч (Shortsword) — Martial оружие. Урон: 1d6 piercing.",
+   "order": 27
+  }
+ },
+ {
+  "name": "Молот",
+  "nameEn": "Maul",
+  "aliases": [
+   "Кувалда",
+   "Молот (Кувалда)",
+   "Двуручный молот",
+   "Боевая кувалда"
+  ],
+  "category": "Воинское рукопашное",
+  "cost": "10 зм",
+  "damageDice": "2d6",
+  "damageType": "дробящий",
+  "weight": "10 фнт.",
+  "properties": [
+   "Двуручное",
+   "тяжёлое"
+  ],
+  "description": "Тяжелая двуручная боевая кувалда.",
+  "combat": {
+   "kind": "melee",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "2d6",
+     "mod": 0,
+     "type": "bludgeoning"
+    }
+   ],
+   "rangeNormal": 5,
+   "finesse": false,
+   "versatile": false,
+   "actionCost": "action",
+   "category": "Martial",
+   "cost": "10 gp",
+   "weight": 10,
+   "description": "Молот (Maul) — Martial оружие. Урон: 2d6 bludgeoning."
+  },
+  "masterRecord": {
+   "id": "wep_23",
+   "name": "Молот",
+   "nameEn": "Maul",
+   "kind": "melee",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "2d6",
+     "mod": 0,
+     "type": "bludgeoning"
+    }
+   ],
+   "rangeNormal": 5,
+   "finesse": false,
+   "versatile": false,
+   "actionCost": "action",
+   "category": "Martial",
+   "cost": "10 gp",
+   "weight": 10,
+   "description": "Молот (Maul) — Martial оружие. Урон: 2d6 bludgeoning.",
+   "order": 22
+  }
+ },
+ {
+  "name": "Моргенштерн",
+  "nameEn": "Morningstar",
+  "aliases": [
+   "Утренняя звезда",
+   "Шипастая булава"
+  ],
+  "category": "Воинское рукопашное",
+  "cost": "15 зм",
+  "damageDice": "1d8",
+  "damageType": "колющий",
+  "weight": "4 фнт.",
+  "properties": [],
+  "description": "Шипастая металлическая булава.",
+  "combat": {
+   "kind": "melee",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "1d8",
+     "mod": 0,
+     "type": "piercing"
+    }
+   ],
+   "rangeNormal": 5,
+   "finesse": false,
+   "versatile": false,
+   "actionCost": "action",
+   "category": "Martial",
+   "cost": "15 gp",
+   "weight": 4,
+   "description": "Моргенштерн (Morningstar) — Martial оружие. Урон: 1d8 piercing."
+  },
+  "masterRecord": {
+   "id": "wep_24",
+   "name": "Моргенштерн",
+   "nameEn": "Morningstar",
+   "kind": "melee",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "1d8",
+     "mod": 0,
+     "type": "piercing"
+    }
+   ],
+   "rangeNormal": 5,
+   "finesse": false,
+   "versatile": false,
+   "actionCost": "action",
+   "category": "Martial",
+   "cost": "15 gp",
+   "weight": 4,
+   "description": "Моргенштерн (Morningstar) — Martial оружие. Урон: 1d8 piercing.",
+   "order": 23
+  }
+ },
+ {
+  "name": "Пика",
+  "nameEn": "Pike",
+  "aliases": [
+   "Пехотная пика",
+   "Сарисса"
+  ],
+  "category": "Воинское рукопашное",
+  "cost": "5 зм",
+  "damageDice": "1d10",
+  "damageType": "колющий",
+  "weight": "18 фнт.",
+  "properties": [
+   "Двуручное",
+   "досягаемость",
+   "тяжёлое"
+  ],
+  "description": "Длинное пехотное колющее древковое оружие.",
+  "combat": {
+   "kind": "melee",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "1d10",
+     "mod": 0,
+     "type": "piercing"
+    }
+   ],
+   "rangeNormal": 5,
+   "finesse": false,
+   "versatile": false,
+   "actionCost": "action",
+   "category": "Martial",
+   "cost": "5 gp",
+   "weight": 18,
+   "description": "Пика (Pike) — Martial оружие. Урон: 1d10 piercing."
+  },
+  "masterRecord": {
+   "id": "wep_25",
+   "name": "Пика",
+   "nameEn": "Pike",
+   "kind": "melee",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "1d10",
+     "mod": 0,
+     "type": "piercing"
+    }
+   ],
+   "rangeNormal": 5,
+   "finesse": false,
+   "versatile": false,
+   "actionCost": "action",
+   "category": "Martial",
+   "cost": "5 gp",
+   "weight": 18,
+   "description": "Пика (Pike) — Martial оружие. Урон: 1d10 piercing.",
+   "order": 24
+  }
+ },
+ {
+  "name": "Рапира",
+  "nameEn": "Rapier",
+  "aliases": [
+   "Шпага",
+   "Эсток"
+  ],
+  "category": "Воинское рукопашное",
+  "cost": "25 зм",
+  "damageDice": "1d8",
+  "damageType": "колющий",
+  "weight": "2 фнт.",
+  "properties": [
+   "Фехтовальное"
+  ],
+  "finesse": true,
+  "description": "Изящное оружие для фехтовальных выпадов.",
+  "combat": {
+   "kind": "melee",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "1d8",
+     "mod": 0,
+     "type": "piercing"
+    }
+   ],
+   "rangeNormal": 5,
+   "finesse": true,
+   "versatile": false,
+   "actionCost": "action",
+   "category": "Martial",
+   "cost": "25 gp",
+   "weight": 2,
+   "description": "Рапира (Rapier) — Martial оружие. Урон: 1d8 piercing."
+  },
+  "masterRecord": {
+   "id": "wep_26",
+   "name": "Рапира",
+   "nameEn": "Rapier",
+   "kind": "melee",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "1d8",
+     "mod": 0,
+     "type": "piercing"
+    }
+   ],
+   "rangeNormal": 5,
+   "finesse": true,
+   "versatile": false,
+   "actionCost": "action",
+   "category": "Martial",
+   "cost": "25 gp",
+   "weight": 2,
+   "description": "Рапира (Rapier) — Martial оружие. Урон: 1d8 piercing.",
+   "order": 25
+  }
+ },
+ {
+  "name": "Секира",
+  "nameEn": "Greataxe",
+  "aliases": [
+   "Двуручный топор",
+   "Большой топор",
+   "Боевая секира"
+  ],
+  "category": "Воинское рукопашное",
+  "cost": "30 зм",
+  "damageDice": "1d12",
+  "damageType": "рубящий",
+  "weight": "7 фнт.",
+  "properties": [
+   "Двуручное",
+   "тяжёлое"
+  ],
+  "description": "Большой двуручный топор с полукруглым лезвием.",
+  "combat": {
+   "kind": "melee",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "1d12",
+     "mod": 0,
+     "type": "slashing"
+    }
+   ],
+   "rangeNormal": 5,
+   "finesse": false,
+   "versatile": false,
+   "actionCost": "action",
+   "category": "Martial",
+   "cost": "30 gp",
+   "weight": 7,
+   "description": "Двуручный топор (Greataxe) — Martial оружие. Урон: 1d12 slashing."
+  },
+  "masterRecord": {
+   "id": "wep_18",
+   "name": "Двуручный топор",
+   "nameEn": "Greataxe",
+   "kind": "melee",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "1d12",
+     "mod": 0,
+     "type": "slashing"
+    }
+   ],
+   "rangeNormal": 5,
+   "finesse": false,
+   "versatile": false,
+   "actionCost": "action",
+   "category": "Martial",
+   "cost": "30 gp",
+   "weight": 7,
+   "description": "Двуручный топор (Greataxe) — Martial оружие. Урон: 1d12 slashing.",
+   "order": 17
+  }
+ },
+ {
+  "name": "Скимитар",
+  "nameEn": "Scimitar",
+  "aliases": [
+   "Сабля",
+   "Ятаган",
+   "Шамшир"
+  ],
+  "category": "Воинское рукопашное",
+  "cost": "25 зм",
+  "damageDice": "1d6",
+  "damageType": "рубящий",
+  "weight": "3 фнт.",
+  "properties": [
+   "Лёгкое",
+   "фехтовальное"
+  ],
+  "finesse": true,
+  "description": "Изогнутая сабля для быстрых рубящих взмахов.",
+  "combat": {
+   "kind": "melee",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "1d6",
+     "mod": 0,
+     "type": "slashing"
+    }
+   ],
+   "rangeNormal": 5,
+   "finesse": true,
+   "versatile": false,
+   "actionCost": "action",
+   "category": "Martial",
+   "cost": "25 gp",
+   "weight": 3,
+   "description": "Скимитар (Scimitar) — Martial оружие. Урон: 1d6 slashing."
+  },
+  "masterRecord": {
+   "id": "wep_27",
+   "name": "Скимитар",
+   "nameEn": "Scimitar",
+   "kind": "melee",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "1d6",
+     "mod": 0,
+     "type": "slashing"
+    }
+   ],
+   "rangeNormal": 5,
+   "finesse": true,
+   "versatile": false,
+   "actionCost": "action",
+   "category": "Martial",
+   "cost": "25 gp",
+   "weight": 3,
+   "description": "Скимитар (Scimitar) — Martial оружие. Урон: 1d6 slashing.",
+   "order": 26
+  }
+ },
+ {
+  "name": "Трезубец",
+  "nameEn": "Trident",
+  "aliases": [
+   "Тройзуб",
+   "Острога"
+  ],
+  "category": "Воинское рукопашное",
+  "cost": "5 зм",
+  "damageDice": "1d6",
+  "damageType": "колющий",
+  "weight": "4 фнт.",
+  "properties": [
+   "Метательное (дис. 20/60)",
+   "универсальное (1к8)"
+  ],
+  "versatileDice": "1d8",
+  "rangeNormal": 20,
+  "rangeLong": 60,
+  "description": "Трезубец с тремя заостренными зубьями.",
+  "combat": {
+   "kind": "melee",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "1d6",
+     "mod": 0,
+     "type": "slashing"
+    }
+   ],
+   "rangeNormal": 5,
+   "finesse": false,
+   "versatile": true,
+   "actionCost": "action",
+   "category": "Martial",
+   "cost": "5 gp",
+   "weight": 4,
+   "description": "Трезубец (Trident) — Martial оружие. Урон: 1d6 slashing."
+  },
+  "masterRecord": {
+   "id": "wep_29",
+   "name": "Трезубец",
+   "nameEn": "Trident",
+   "kind": "melee",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "1d6",
+     "mod": 0,
+     "type": "slashing"
+    }
+   ],
+   "rangeNormal": 5,
+   "finesse": false,
+   "versatile": true,
+   "actionCost": "action",
+   "category": "Martial",
+   "cost": "5 gp",
+   "weight": 4,
+   "description": "Трезубец (Trident) — Martial оружие. Урон: 1d6 slashing.",
+   "order": 28
+  }
+ },
+ {
+  "name": "Цеп",
+  "nameEn": "Flail",
+  "aliases": [
+   "Боевой цеп",
+   "Моргенштерн на цепи",
+   "Кистень"
+  ],
+  "category": "Воинское рукопашное",
+  "cost": "10 зм",
+  "damageDice": "1d8",
+  "damageType": "дробящий",
+  "weight": "2 фнт.",
+  "properties": [],
+  "description": "Шипастый металлический шар на цепи.",
+  "combat": {
+   "kind": "melee",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "1d8",
+     "mod": 0,
+     "type": "bludgeoning"
+    }
+   ],
+   "rangeNormal": 5,
+   "finesse": false,
+   "versatile": false,
+   "actionCost": "action",
+   "category": "Martial",
+   "cost": "10 gp",
+   "weight": 2,
+   "description": "Цеп (Flail) — Martial оружие. Урон: 1d8 bludgeoning."
+  },
+  "masterRecord": {
+   "id": "wep_16",
+   "name": "Цеп",
+   "nameEn": "Flail",
+   "kind": "melee",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "1d8",
+     "mod": 0,
+     "type": "bludgeoning"
+    }
+   ],
+   "rangeNormal": 5,
+   "finesse": false,
+   "versatile": false,
+   "actionCost": "action",
+   "category": "Martial",
+   "cost": "10 gp",
+   "weight": 2,
+   "description": "Цеп (Flail) — Martial оружие. Урон: 1d8 bludgeoning.",
+   "order": 15
+  }
+ },
+ {
+  "name": "Арбалет, ручной",
+  "nameEn": "Hand Crossbow",
+  "aliases": [
+   "Ручной арбалет",
+   "Одноручный арбалет",
+   "Арбалет ручной"
+  ],
+  "category": "Воинское дальнобойное",
+  "cost": "75 зм",
+  "damageDice": "1d6",
+  "damageType": "колющий",
+  "weight": "3 фнт.",
+  "properties": [
+   "Боеприпас (дис. 30/120)",
+   "лёгкое",
+   "перезарядка"
+  ],
+  "rangeNormal": 30,
+  "rangeLong": 120,
+  "description": "Компактный одноручный арбалет.",
+  "combat": {
+   "kind": "ranged",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "1d6",
+     "mod": 0,
+     "type": "piercing"
+    }
+   ],
+   "rangeNormal": 30,
+   "rangeLong": 120,
+   "finesse": false,
+   "versatile": false,
+   "actionCost": "action",
+   "category": "Martial",
+   "cost": "75 gp",
+   "weight": 3,
+   "description": "Ручной арбалет (Crossbow, hand) — Martial оружие. Урон: 1d6 piercing."
+  },
+  "masterRecord": {
+   "id": "wep_34",
+   "name": "Ручной арбалет",
+   "nameEn": "Crossbow, hand",
+   "kind": "ranged",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "1d6",
+     "mod": 0,
+     "type": "piercing"
+    }
+   ],
+   "rangeNormal": 30,
+   "rangeLong": 120,
+   "finesse": false,
+   "versatile": false,
+   "actionCost": "action",
+   "category": "Martial",
+   "cost": "75 gp",
+   "weight": 3,
+   "description": "Ручной арбалет (Crossbow, hand) — Martial оружие. Урон: 1d6 piercing.",
+   "order": 33
+  }
+ },
+ {
+  "name": "Арбалет, тяжёлый",
+  "nameEn": "Heavy Crossbow",
+  "aliases": [
+   "Тяжелый арбалет",
+   "Тяжёлый арбалет",
+   "Арбалет тяжелый",
+   "Арбалест"
+  ],
+  "category": "Воинское дальнобойное",
+  "cost": "50 зм",
+  "damageDice": "1d10",
+  "damageType": "колющий",
+  "weight": "18 фнт.",
+  "properties": [
+   "Боеприпас (дис. 100/400)",
+   "двуручное",
+   "перезарядка",
+   "тяжёлое"
+  ],
+  "rangeNormal": 100,
+  "rangeLong": 400,
+  "description": "Мощный арбалет с огромной пробивной силой.",
+  "combat": {
+   "kind": "ranged",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "1d10",
+     "mod": 0,
+     "type": "piercing"
+    }
+   ],
+   "rangeNormal": 100,
+   "rangeLong": 400,
+   "finesse": false,
+   "versatile": false,
+   "actionCost": "action",
+   "category": "Martial",
+   "cost": "50 gp",
+   "weight": 18,
+   "description": "Тяжелый арбалет (Crossbow, heavy) — Martial оружие. Урон: 1d10 piercing."
+  },
+  "masterRecord": {
+   "id": "wep_35",
+   "name": "Тяжелый арбалет",
+   "nameEn": "Crossbow, heavy",
+   "kind": "ranged",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "1d10",
+     "mod": 0,
+     "type": "piercing"
+    }
+   ],
+   "rangeNormal": 100,
+   "rangeLong": 400,
+   "finesse": false,
+   "versatile": false,
+   "actionCost": "action",
+   "category": "Martial",
+   "cost": "50 gp",
+   "weight": 18,
+   "description": "Тяжелый арбалет (Crossbow, heavy) — Martial оружие. Урон: 1d10 piercing.",
+   "order": 34
+  }
+ },
+ {
+  "name": "Длинный лук",
+  "nameEn": "Longbow",
+  "aliases": [
+   "Большой лук",
+   "Английский лук",
+   "Лук длинный"
+  ],
+  "category": "Воинское дальнобойное",
+  "cost": "50 зм",
+  "damageDice": "1d8",
+  "damageType": "колющий",
+  "weight": "2 фнт.",
+  "properties": [
+   "Боеприпас (дис. 150/600)",
+   "двуручное",
+   "тяжёлое"
+  ],
+  "rangeNormal": 150,
+  "rangeLong": 600,
+  "description": "Большой дальнобойный лук.",
+  "combat": {
+   "kind": "ranged",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "1d8",
+     "mod": 0,
+     "type": "piercing"
+    }
+   ],
+   "rangeNormal": 150,
+   "rangeLong": 600,
+   "finesse": false,
+   "versatile": false,
+   "actionCost": "action",
+   "category": "Martial",
+   "cost": "50 gp",
+   "weight": 2,
+   "description": "Длинный лук (Longbow) — Martial оружие. Урон: 1d8 piercing."
+  },
+  "masterRecord": {
+   "id": "wep_36",
+   "name": "Длинный лук",
+   "nameEn": "Longbow",
+   "kind": "ranged",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "1d8",
+     "mod": 0,
+     "type": "piercing"
+    }
+   ],
+   "rangeNormal": 150,
+   "rangeLong": 600,
+   "finesse": false,
+   "versatile": false,
+   "actionCost": "action",
+   "category": "Martial",
+   "cost": "50 gp",
+   "weight": 2,
+   "description": "Длинный лук (Longbow) — Martial оружие. Урон: 1d8 piercing.",
+   "order": 35
+  }
+ },
+ {
+  "name": "Духовая трубка",
+  "nameEn": "Blowgun",
+  "aliases": [
+   "Духовое ружье",
+   "Сарбакан",
+   "Фукибара"
+  ],
+  "category": "Воинское дальнобойное",
+  "cost": "10 зм",
+  "damageDice": "1",
+  "damageType": "колющий",
+  "weight": "1 фнт.",
+  "properties": [
+   "Боеприпас (дис. 25/100)",
+   "перезарядка"
+  ],
+  "rangeNormal": 25,
+  "rangeLong": 100,
+  "description": "Трубка для скрытной стрельбы дротиками.",
+  "combat": {
+   "kind": "ranged",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "1d1",
+     "mod": 0,
+     "type": "piercing"
+    }
+   ],
+   "rangeNormal": 25,
+   "rangeLong": 100,
+   "finesse": false,
+   "versatile": false,
+   "actionCost": "action",
+   "category": "Martial",
+   "cost": "10 gp",
+   "weight": 1,
+   "description": "Духовая трубка (Blowgun) — Martial оружие. Урон: 1d1 piercing."
+  },
+  "masterRecord": {
+   "id": "wep_33",
+   "name": "Духовая трубка",
+   "nameEn": "Blowgun",
+   "kind": "ranged",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "1d1",
+     "mod": 0,
+     "type": "piercing"
+    }
+   ],
+   "rangeNormal": 25,
+   "rangeLong": 100,
+   "finesse": false,
+   "versatile": false,
+   "actionCost": "action",
+   "category": "Martial",
+   "cost": "10 gp",
+   "weight": 1,
+   "description": "Духовая трубка (Blowgun) — Martial оружие. Урон: 1d1 piercing.",
+   "order": 32
+  }
+ },
+ {
+  "name": "Сеть",
+  "nameEn": "Net",
+  "aliases": [
+   "Боевая сеть",
+   "Ловчая сеть"
+  ],
+  "category": "Воинское дальнобойное",
+  "cost": "1 зм",
+  "damageDice": "-",
+  "damageType": "особое",
+  "weight": "3 фнт.",
+  "properties": [
+   "Метательное (дис. 5/15)",
+   "особое"
+  ],
+  "rangeNormal": 5,
+  "rangeLong": 15,
+  "description": "Сеть для стреноживания врагов. Существо Большого или меньшего размера становится опутанным, пока не высвободится.",
+  "combat": {
+   "kind": "ranged",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "1d0",
+     "mod": 0,
+     "type": "slashing"
+    }
+   ],
+   "rangeNormal": 5,
+   "rangeLong": 15,
+   "finesse": false,
+   "versatile": false,
+   "actionCost": "action",
+   "category": "Martial",
+   "cost": "1 gp",
+   "weight": 3,
+   "description": "Сеть (Net) — Martial оружие. Урон: 1d0 slashing."
+  },
+  "masterRecord": {
+   "id": "wep_37",
+   "name": "Сеть",
+   "nameEn": "Net",
+   "kind": "ranged",
+   "attackBonus": 0,
+   "damage": [
+    {
+     "dice": "1d0",
+     "mod": 0,
+     "type": "slashing"
+    }
+   ],
+   "rangeNormal": 5,
+   "rangeLong": 15,
+   "finesse": false,
+   "versatile": false,
+   "actionCost": "action",
+   "category": "Martial",
+   "cost": "1 gp",
+   "weight": 3,
+   "description": "Сеть (Net) — Martial оружие. Урон: 1d0 slashing.",
+   "order": 36
+  }
+ }
+]
