@@ -138,3 +138,73 @@ test("регрессия: progression[].spell содержит корректн�
   assert.equal(locate?.spell?.level, 2);
 });
 
+test("у каждой из 84 рас есть валидный category", () => {
+  const validCategories = new Set(["core", "multiverse", "setting", "spelljammer", "lineage"]);
+  for (const r of RACES) {
+    assert.ok(validCategories.has(r.category), `${r.id} invalid category: ${r.category}`);
+  }
+  assert.equal(findRace("human")?.race.category, "core");
+  assert.equal(findRace("aasimar-mpmm")?.race.category, "multiverse");
+  assert.equal(findRace("plasmoid")?.race.category, "spelljammer");
+  assert.equal(findRace("custom-lineage")?.race.category, "lineage");
+  assert.equal(findRace("warforged")?.race.category, "setting");
+});
+
+test("ключевые расы и подрасы содержат choices для мастера создания персонажа", () => {
+  const koboldMpmm = findRace("kobold-mpmm")?.race;
+  assert.equal(koboldMpmm?.choices?.isFlexibleASI, true);
+  assert.deepEqual(koboldMpmm?.choices?.cantripChoice, {
+    class: "sorcerer",
+    abilityChoice: ["ИНТ", "МДР", "ХАР"],
+  });
+
+  const lizardfolkMpmm = findRace("lizardfolk-mpmm")?.race;
+  assert.equal(lizardfolkMpmm?.choices?.extraSkillsCount, 2);
+
+  const autognome = findRace("autognome")?.race;
+  assert.deepEqual(autognome?.choices?.toolChoice, { category: "artisan", count: 2 });
+
+  const astralElf = findRace("astral-elf")?.race;
+  assert.ok(Array.isArray(astralElf?.choices?.cantripChoice?.spellOptions));
+  assert.ok(astralElf.choices.cantripChoice.spellOptions.includes("Свет"));
+
+  const simic = findRace("simic-hybrid")?.race;
+  assert.ok(simic?.choices?.customFeatureChoice?.options?.length >= 3);
+
+  const githyankiMpmm = findRace("githyanki-mpmm")?.race;
+  assert.ok(githyankiMpmm?.choices?.cantripChoice);
+
+  const harengonMpmm = findRace("harengon-mpmm")?.race;
+  assert.deepEqual(harengonMpmm?.choices?.sizeChoice, ["Средний", "Маленький"]);
+
+  const variantHuman = findRace("human", "variant-human")?.subrace;
+  assert.equal(variantHuman?.choices?.hasFeat, true);
+  assert.equal(variantHuman?.choices?.extraSkillsCount, 1);
+});
+
+test("findRace разрешает коллизии Legacy vs MPMM, префиксы и preferVariant", () => {
+  const legacyAasimar = findRace("Аасимар", "Защитник");
+  assert.equal(legacyAasimar?.race.id, "aasimar");
+  assert.equal(legacyAasimar?.subrace?.id, "protector-aasimar");
+
+  assert.equal(findRace("Аасимар")?.race.id, "aasimar");
+  assert.equal(findRace("Аасимар (MPMM)")?.race.id, "aasimar-mpmm");
+  assert.equal(findRace("Аасимар", undefined, { preferVariant: "mpmm" })?.race.id, "aasimar-mpmm");
+  assert.equal(findRace("Дворф горный")?.race.id, "dwarf");
+  assert.equal(findRace(null), undefined);
+  assert.equal(findRace(""), undefined);
+});
+
+test("findCoreRace экспортируется из races-core.js и возвращает записи без combat", async () => {
+  const { CORE_RACES, findCoreRace } = await import("../src/races-core.js");
+  assert.equal(typeof findCoreRace, "function");
+  const res = findCoreRace("Аасимар", "Защитник");
+  assert.equal(res?.race.id, "aasimar");
+  assert.equal(res?.subrace?.id, "protector-aasimar");
+  assert.ok(res.race.traits.every((t) => !("combat" in t)));
+  assert.ok(res.subrace.traits.every((t) => !("combat" in t)));
+  assert.equal(findCoreRace("Аасимар (MPMM)")?.race.id, "aasimar-mpmm");
+  assert.equal(findCoreRace("Дворф горный")?.race.id, "dwarf");
+  assert.equal(CORE_RACES.length, 84);
+});
+

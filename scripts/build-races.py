@@ -6,6 +6,7 @@
 """
 from __future__ import annotations
 
+import copy
 import glob
 import json
 import os
@@ -15,6 +16,8 @@ import time
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from bs4 import BeautifulSoup, NavigableString, Tag
+
+SHEET_META_PATH = os.path.join(os.path.dirname(__file__), "race-sheet-meta.json")
 
 BASE_URL = "https://dnd.su"
 CACHE_DIR = ".cache/dndsu_race"
@@ -290,32 +293,52 @@ def ensure_cache(refresh: bool = False) -> list[dict]:
     return entries
 
 
-def load_sheet_aliases(sheet_root: str | None) -> tuple[dict[str, set[str]], dict[str, set[str]]]:
-    race_aliases: dict[str, set[str]] = {}
-    sub_aliases: dict[str, set[str]] = {}
-    if not sheet_root or not os.path.isdir(sheet_root):
-        return race_aliases, sub_aliases
-    pattern = os.path.join(sheet_root, "src", "data", "compendium", "races", "*.ts")
-    for p in sorted(glob.glob(pattern)):
-        if p.endswith(("index.ts", "types.ts")):
-            continue
-        s = open(p, encoding="utf-8").read()
-        i = s.index("= [") + 2
-        j = s.rindex("];") + 1
-        rows = json.loads(s[i:j])
-        for r in rows:
-            src = (r.get("source") or "").lower()
-            if "homebrew" in src:
-                continue
-            rid = r["id"]
-            if src == "mpmm" and not rid.endswith("-mpmm"):
-                rid = f"{rid}-mpmm"
-            vals = {r["id"], r["name"], r["nameEn"], *(r.get("aliases") or [])}
-            race_aliases.setdefault(rid, set()).update(v for v in vals if v)
-            for sr in r.get("subraces") or []:
-                svals = {sr["id"], sr["name"], sr["nameEn"]}
-                sub_aliases.setdefault(sr["id"], set()).update(v for v in svals if v)
-    return race_aliases, sub_aliases
+def load_sheet_meta(sheet_root: str | None = None) -> tuple[dict[str, dict], dict[str, dict]]:
+    """Загружает снимок метаданных рас из scripts/race-sheet-meta.json (или из sheet_root при наличии)."""
+    if sheet_root and os.path.isdir(sheet_root) and os.path.exists(os.path.join(os.path.dirname(__file__), "extract-race-sheet-meta.py")):
+        from importlib.util import module_from_spec, spec_from_file_location
+        spec = spec_from_file_location("extract_race_sheet_meta", os.path.join(os.path.dirname(__file__), "extract-race-sheet-meta.py"))
+        if spec and spec.loader:
+            mod = module_from_spec(spec)
+            spec.loader.exec_module(mod)
+            data = mod.extract_meta(sheet_root)
+            return data.get("races", {}), data.get("subraces", {})
+
+    if os.path.exists(SHEET_META_PATH):
+        data = json.load(open(SHEET_META_PATH, encoding="utf-8"))
+        return data.get("races", {}), data.get("subraces", {})
+
+    return {}, {}
+
+
+def resolve_category(entry: dict, meta_race: dict | None) -> str:
+    if meta_race and meta_race.get("category"):
+        return meta_race["category"]
+    src_book = entry["sourceBook"]
+    if entry["editionVariant"] == "mpmm" or src_book == "MPMM":
+        return "multiverse"
+    if src_book == "PH14":
+        return "core"
+    if src_book == "VRGR":
+        return "lineage"
+    if src_book == "SAS":
+        return "spelljammer"
+    return "setting"
+
+
+def resolve_subrace_choices(meta_race: dict | None, meta_subraces: dict[str, dict], sid: str) -> dict | None:
+    sub_meta = ((meta_race or {}).get("subraces") or {}).get(sid) or meta_subraces.get(sid)
+    choices = (sub_meta or {}).get("choices")
+    return copy.deepcopy(choices) if choices else None
+
+
+def resolve_race_choices(entry: dict, size_val: str, meta_race: dict | None) -> dict | None:
+    choices = copy.deepcopy((meta_race or {}).get("choices") or {})
+    if size_val == "Средний или Маленький" and "sizeChoice" not in choices:
+        choices["sizeChoice"] = ["Средний", "Маленький"]
+    if entry["editionVariant"] == "mpmm" and "isFlexibleASI" not in choices:
+        choices["isFlexibleASI"] = True
+    return choices or None
 
 
 def strip_ua_and_hb(desc: Tag) -> None:
@@ -781,7 +804,12 @@ def extract_progression(traits: list[dict], subrace_id: str | None = None, spell
     return items
 
 
-def parse_race_page(entry: dict, sheet_race_aliases: dict[str, set[str]], sheet_sub_aliases: dict[str, set[str]], spell_lookup: dict[str, dict]) -> dict:
+def parse_race_page(entry: dict, meta_races: dict[str, dict], meta_subraces: dict[str, dict], spell_lookup: dict[str, dict]) -> dict:
+    meta_race = meta_races.get(entry["id"])
+    sheet_sub_aliases = {
+        sid: set(smeta.get("aliases") or [])
+        for sid, smeta in {**meta_subraces, **((meta_race or {}).get("subraces") or {})}.items()
+    }
     soup = BeautifulSoup(open(entry["cacheFile"], encoding="utf-8").read(), "html.parser")
     raw_title = soup.select_one(".card-title").get_text(" ", strip=True)
     name_ru, name_en = split_title(raw_title)
@@ -1041,16 +1069,25 @@ def parse_race_page(entry: dict, sheet_race_aliases: dict[str, set[str]], sheet_
         progression.extend(extract_progression(sr["traits"], sr["id"], spell_lookup))
     progression.sort(key=lambda x: x["level"])
 
-    aliases = set(SHEET_ALIAS_OVERRIDES.get(entry["id"], [])) | set(sheet_race_aliases.get(entry["id"], set()))
+    aliases = set(SHEET_ALIAS_OVERRIDES.get(entry["id"], [])) | set((meta_race or {}).get("aliases") or [])
     aliases.update([name_ru, name_en])
     if entry["editionVariant"] == "mpmm":
         aliases.add(f"{name_ru} (MPMM)")
         aliases.add(f"{name_en} (MPMM)")
         aliases.add(re.sub(r"-mpmm$", "", entry["id"]))
 
-    return {
+    for sr in subraces:
+        sr_choices = resolve_subrace_choices(meta_race, meta_subraces, sr["id"])
+        if sr_choices:
+            sr["choices"] = sr_choices
+
+    category_val = resolve_category(entry, meta_race)
+    race_choices = resolve_race_choices(entry, size_val, meta_race)
+
+    race_obj: dict = {
         "id": entry["id"],
         "editionVariant": entry["editionVariant"],
+        "category": category_val,
         "name": name_ru,
         "nameEn": name_en,
         "sourceBook": entry["sourceBook"],
@@ -1067,6 +1104,9 @@ def parse_race_page(entry: dict, sheet_race_aliases: dict[str, set[str]], sheet_
         "subraces": subraces,
         "progression": progression,
     }
+    if race_choices:
+        race_obj["choices"] = race_choices
+    return race_obj
 
 
 def strip_combat_fields(races: list[dict]) -> list[dict]:
@@ -1086,12 +1126,12 @@ def strip_combat_fields(races: list[dict]) -> list[dict]:
 def main() -> None:
     args = sys.argv[1:]
     refresh = "--refresh" in args
-    sheet_root = next((a for a in args if not a.startswith("-")), os.path.join("..", "dnd5e-character-sheet"))
+    sheet_root = next((a for a in args if not a.startswith("-")), None)
 
     entries = ensure_cache(refresh=refresh)
-    sheet_race_aliases, sheet_sub_aliases = load_sheet_aliases(sheet_root)
+    meta_races, meta_subraces = load_sheet_meta(sheet_root)
     spell_lookup = load_spell_lookup()
-    races = [parse_race_page(e, sheet_race_aliases, sheet_sub_aliases, spell_lookup) for e in entries]
+    races = [parse_race_page(e, meta_races, meta_subraces, spell_lookup) for e in entries]
 
     os.makedirs("data", exist_ok=True)
     with open("data/races.json", "w", encoding="utf-8") as f:

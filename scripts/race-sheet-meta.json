@@ -1,0 +1,1482 @@
+{
+  "races": {
+    "human": {
+      "category": "core",
+      "aliases": [
+        "Human",
+        "human",
+        "Человек"
+      ],
+      "subraces": {
+        "standard-human": {
+          "aliases": [
+            "Standard Human",
+            "human-standard",
+            "Стандартный человек"
+          ]
+        },
+        "variant-human": {
+          "aliases": [
+            "Variant Human",
+            "human-variant",
+            "Человек (Вариантный)"
+          ],
+          "choices": {
+            "hasFeat": true,
+            "extraSkillsCount": 1
+          }
+        }
+      }
+    },
+    "dwarf": {
+      "category": "core",
+      "aliases": [
+        "Dwarf",
+        "dwarf",
+        "Дворф"
+      ],
+      "choices": {
+        "toolChoice": "dwarf_tools"
+      },
+      "subraces": {
+        "hill-dwarf": {
+          "aliases": [
+            "Hill Dwarf",
+            "dwarf-hill",
+            "Холмовой дворф"
+          ]
+        },
+        "mountain-dwarf": {
+          "aliases": [
+            "Mountain Dwarf",
+            "dwarf-mountain",
+            "Горный дворф"
+          ]
+        },
+        "duergar": {
+          "aliases": [
+            "Duergar",
+            "dwarf-duergar",
+            "Серый дворф (Дуэргар)"
+          ]
+        }
+      }
+    },
+    "elf": {
+      "category": "core",
+      "aliases": [
+        "Elf",
+        "elf",
+        "Эльф"
+      ],
+      "subraces": {
+        "high-elf": {
+          "aliases": [
+            "High Elf",
+            "elf-high",
+            "Высший эльф"
+          ],
+          "choices": {
+            "cantripChoice": "wizard"
+          }
+        },
+        "wood-elf": {
+          "aliases": [
+            "Wood Elf",
+            "elf-wood",
+            "Лесной эльф"
+          ]
+        },
+        "drow": {
+          "aliases": [
+            "Drow",
+            "elf-drow",
+            "Тёмный эльф (Дроу)"
+          ]
+        },
+        "eladrin": {
+          "aliases": [
+            "Eladrin",
+            "elf-eladrin",
+            "Эладрин"
+          ]
+        },
+        "sea-elf": {
+          "aliases": [
+            "Sea Elf",
+            "elf-sea",
+            "Морской эльф"
+          ]
+        },
+        "shadar-kai": {
+          "aliases": [
+            "Shadar-kai",
+            "elf-shadar-kai",
+            "Шадар-кай"
+          ]
+        }
+      }
+    },
+    "halfling": {
+      "category": "core",
+      "aliases": [
+        "Halfling",
+        "halfling",
+        "Полурослик"
+      ],
+      "subraces": {
+        "lightfoot-halfling": {
+          "aliases": [
+            "Lightfoot Halfling",
+            "halfling-lightfoot",
+            "Легконогий полурослик"
+          ]
+        },
+        "stout-halfling": {
+          "aliases": [
+            "Stout Halfling",
+            "halfling-stout",
+            "Коренастый полурослик"
+          ]
+        },
+        "ghostwise-halfling": {
+          "aliases": [
+            "Ghostwise Halfling",
+            "halfling-ghostwise",
+            "Призрачный полурослик"
+          ]
+        }
+      }
+    },
+    "dragonborn": {
+      "category": "core",
+      "aliases": [
+        "Dragonborn",
+        "dragonborn",
+        "Драконорожденный"
+      ],
+      "choices": {
+        "dragonAncestry": true
+      },
+      "subraces": {
+        "chromatic-dragonborn": {
+          "aliases": [
+            "Chromatic Dragonborn",
+            "dragonborn-chromatic",
+            "Хроматический драконорожденный"
+          ]
+        },
+        "metallic-dragonborn": {
+          "aliases": [
+            "Metallic Dragonborn",
+            "dragonborn-metallic",
+            "Металлический драконорожденный"
+          ]
+        },
+        "gem-dragonborn": {
+          "aliases": [
+            "Gem Dragonborn",
+            "dragonborn-gem",
+            "Драгоценный драконорожденный"
+          ]
+        }
+      }
+    },
+    "gnome": {
+      "category": "core",
+      "aliases": [
+        "Gnome",
+        "gnome",
+        "Гном"
+      ],
+      "subraces": {
+        "rock-gnome": {
+          "aliases": [
+            "Rock Gnome",
+            "gnome-rock",
+            "Скальный гном"
+          ]
+        },
+        "forest-gnome": {
+          "aliases": [
+            "Forest Gnome",
+            "gnome-forest",
+            "Лесной гном"
+          ]
+        },
+        "deep-gnome": {
+          "aliases": [
+            "Deep Gnome (Svirfneblin)",
+            "gnome-deep",
+            "Глубинный гном (Свирфнеблин)"
+          ]
+        }
+      }
+    },
+    "half-elf": {
+      "category": "core",
+      "aliases": [
+        "Half-Elf",
+        "half-elf",
+        "Полуэльф"
+      ],
+      "choices": {
+        "extraSkillsCount": 2
+      },
+      "subraces": {
+        "half-elf-standard": {
+          "aliases": [
+            "Standard Half-Elf",
+            "half-elf-standard",
+            "Стандартный полуэльф"
+          ]
+        },
+        "half-elf-wood": {
+          "aliases": [
+            "Wood Half-Elf",
+            "half-elf-wood",
+            "Полуэльф (Лесные корни)"
+          ]
+        }
+      }
+    },
+    "half-orc": {
+      "category": "core",
+      "aliases": [
+        "Half-Orc",
+        "half-orc",
+        "Полуорк"
+      ]
+    },
+    "tiefling": {
+      "category": "core",
+      "aliases": [
+        "Tiefling",
+        "tiefling",
+        "Тифлинг"
+      ],
+      "subraces": {
+        "asmodeus": {
+          "aliases": [
+            "Bloodline of Asmodeus",
+            "tiefling-bloodline-asmodeus",
+            "Тифлинг Асмодея (PHB)"
+          ]
+        },
+        "winged-tiefling": {
+          "aliases": [
+            "Winged Tiefling",
+            "tiefling-winged",
+            "Крылатый тифлинг (SCAG)"
+          ]
+        },
+        "mephistopheles": {
+          "aliases": [
+            "Bloodline of Mephistopheles",
+            "tiefling-bloodline-mephistopheles",
+            "Родословная Мефистофеля (MTF)"
+          ]
+        },
+        "levistus": {
+          "aliases": [
+            "Bloodline of Levistus",
+            "tiefling-bloodline-levistus",
+            "Родословная Левистуса (MTF)"
+          ]
+        }
+      }
+    },
+    "custom-lineage": {
+      "category": "lineage",
+      "aliases": [
+        "Custom Lineage",
+        "custom-lineage",
+        "Персонализированное происхождение"
+      ],
+      "choices": {
+        "hasFeat": true,
+        "isFlexibleASI": true
+      }
+    },
+    "aasimar-mpmm": {
+      "category": "multiverse",
+      "aliases": [
+        "Aasimar",
+        "aasimar",
+        "aasimar-mpmm",
+        "Аасимар",
+        "Аасимар (MPMM)"
+      ],
+      "choices": {
+        "isFlexibleASI": true,
+        "sizeChoice": [
+          "Средний",
+          "Маленький"
+        ]
+      },
+      "subraces": {
+        "protector-aasimar": {
+          "aliases": [
+            "Protector Aasimar",
+            "aasimar-protector",
+            "Аасимар-защитник"
+          ]
+        },
+        "scourge-aasimar": {
+          "aliases": [
+            "Scourge Aasimar",
+            "aasimar-scourge",
+            "Аасимар-каратель"
+          ]
+        },
+        "fallen-aasimar": {
+          "aliases": [
+            "Fallen Aasimar",
+            "aasimar-fallen",
+            "Падший аасимар"
+          ]
+        }
+      }
+    },
+    "aarakocra-mpmm": {
+      "category": "multiverse",
+      "aliases": [
+        "Aarakocra",
+        "aarakocra",
+        "Ааракокра"
+      ]
+    },
+    "bugbear-mpmm": {
+      "category": "multiverse",
+      "aliases": [
+        "Bugbear",
+        "bugbear",
+        "bugbear-mpmm",
+        "Багбир",
+        "Багбир (MPMM)"
+      ],
+      "choices": {
+        "isFlexibleASI": true
+      }
+    },
+    "centaur-mpmm": {
+      "category": "multiverse",
+      "aliases": [
+        "Centaur",
+        "centaur",
+        "centaur-mpmm",
+        "Кентавр",
+        "Кентавр (MPMM)"
+      ],
+      "choices": {
+        "isFlexibleASI": true
+      }
+    },
+    "changeling-mpmm": {
+      "category": "multiverse",
+      "aliases": [
+        "Changeling",
+        "changeling",
+        "changeling-mpmm",
+        "Подменыш (Чанглинг)",
+        "Чейнджлинг (MPMM)"
+      ],
+      "choices": {
+        "extraSkillsCount": 2,
+        "skillChoiceOptions": [
+          "Запугивание",
+          "Обман",
+          "Проницательность",
+          "Убеждение"
+        ],
+        "isFlexibleASI": true,
+        "sizeChoice": [
+          "Средний",
+          "Маленький"
+        ]
+      }
+    },
+    "changeling": {
+      "category": null,
+      "aliases": [],
+      "choices": {
+        "extraSkillsCount": 2,
+        "skillChoiceOptions": [
+          "Запугивание",
+          "Обман",
+          "Проницательность",
+          "Убеждение"
+        ]
+      }
+    },
+    "firbolg-mpmm": {
+      "category": "multiverse",
+      "aliases": [
+        "Firbolg",
+        "firbolg",
+        "firbolg-mpmm",
+        "Фирболг",
+        "Фирболг (MPMM)"
+      ],
+      "choices": {
+        "isFlexibleASI": true
+      }
+    },
+    "genasi-mpmm": {
+      "category": "multiverse",
+      "aliases": [
+        "Genasi",
+        "genasi",
+        "Генази"
+      ],
+      "subraces": {
+        "air-genasi": {
+          "aliases": [
+            "Air Genasi",
+            "genasi-air",
+            "Генази воздуха"
+          ]
+        },
+        "earth-genasi": {
+          "aliases": [
+            "Earth Genasi",
+            "genasi-earth",
+            "Генази земли"
+          ]
+        },
+        "fire-genasi": {
+          "aliases": [
+            "Fire Genasi",
+            "genasi-fire",
+            "Генази огня"
+          ]
+        },
+        "water-genasi": {
+          "aliases": [
+            "Water Genasi",
+            "genasi-water",
+            "Генази воды"
+          ]
+        }
+      }
+    },
+    "gith-mpmm": {
+      "category": "multiverse",
+      "aliases": [
+        "Gith",
+        "gith",
+        "Гит"
+      ],
+      "subraces": {
+        "githyanki": {
+          "aliases": [
+            "Githyanki",
+            "gith-githyanki",
+            "Гитьянки"
+          ]
+        },
+        "githzerai": {
+          "aliases": [
+            "Githzerai",
+            "gith-githzerai",
+            "Гитцерай"
+          ]
+        }
+      }
+    },
+    "goblin-mpmm": {
+      "category": "multiverse",
+      "aliases": [
+        "Goblin",
+        "goblin",
+        "goblin-mpmm",
+        "Гоблин",
+        "Гоблин (MPMM)"
+      ],
+      "choices": {
+        "isFlexibleASI": true
+      }
+    },
+    "goliath-mpmm": {
+      "category": "multiverse",
+      "aliases": [
+        "Goliath",
+        "goliath",
+        "goliath-mpmm",
+        "Голиаф",
+        "Голиаф (MPMM)"
+      ],
+      "choices": {
+        "isFlexibleASI": true
+      }
+    },
+    "hobgoblin-mpmm": {
+      "category": "multiverse",
+      "aliases": [
+        "Hobgoblin",
+        "hobgoblin",
+        "hobgoblin-mpmm",
+        "Хобгоблин",
+        "Хобгоблин (MPMM)"
+      ],
+      "choices": {
+        "isFlexibleASI": true
+      }
+    },
+    "kenku-mpmm": {
+      "category": "multiverse",
+      "aliases": [
+        "Kenku",
+        "kenku",
+        "kenku-mpmm",
+        "Кенку",
+        "Кенку (MPMM)"
+      ],
+      "choices": {
+        "isFlexibleASI": true,
+        "sizeChoice": [
+          "Средний",
+          "Маленький"
+        ],
+        "extraSkillsCount": 2
+      }
+    },
+    "kobold-mpmm": {
+      "category": "multiverse",
+      "aliases": [
+        "Kobold",
+        "kobold",
+        "kobold-mpmm",
+        "Кобольд",
+        "Кобольд (MPMM)"
+      ],
+      "choices": {
+        "isFlexibleASI": true,
+        "cantripChoice": {
+          "class": "sorcerer",
+          "abilityChoice": [
+            "ИНТ",
+            "МДР",
+            "ХАР"
+          ]
+        }
+      }
+    },
+    "lizardfolk-mpmm": {
+      "category": "multiverse",
+      "aliases": [
+        "Lizardfolk",
+        "lizardfolk",
+        "lizardfolk-mpmm",
+        "Лизардфолк (Людоящер)",
+        "Людоящер (MPMM)"
+      ],
+      "choices": {
+        "isFlexibleASI": true,
+        "extraSkillsCount": 2,
+        "skillChoiceOptions": [
+          "Анималистика",
+          "Выживание",
+          "Внимательность",
+          "Скрытность",
+          "Природа"
+        ]
+      }
+    },
+    "minotaur-mpmm": {
+      "category": "multiverse",
+      "aliases": [
+        "Minotaur",
+        "minotaur",
+        "minotaur-mpmm",
+        "Минотавр",
+        "Минотавр (MPMM)"
+      ],
+      "choices": {
+        "isFlexibleASI": true
+      }
+    },
+    "orc-mpmm": {
+      "category": "multiverse",
+      "aliases": [
+        "Orc",
+        "orc",
+        "orc-mpmm",
+        "Орк",
+        "Орк (MPMM)"
+      ],
+      "choices": {
+        "isFlexibleASI": true
+      }
+    },
+    "satyr-mpmm": {
+      "category": "multiverse",
+      "aliases": [
+        "Satyr",
+        "satyr",
+        "satyr-mpmm",
+        "Сатир",
+        "Сатир (MPMM)"
+      ],
+      "choices": {
+        "isFlexibleASI": true
+      }
+    },
+    "tabaxi-mpmm": {
+      "category": "multiverse",
+      "aliases": [
+        "Tabaxi",
+        "tabaxi",
+        "tabaxi-mpmm",
+        "Табакси",
+        "Табакси (MPMM)"
+      ],
+      "choices": {
+        "isFlexibleASI": true,
+        "sizeChoice": [
+          "Средний",
+          "Маленький"
+        ]
+      }
+    },
+    "tortle-mpmm": {
+      "category": "multiverse",
+      "aliases": [
+        "Tortle",
+        "tortle",
+        "Тортл"
+      ]
+    },
+    "triton-mpmm": {
+      "category": "multiverse",
+      "aliases": [
+        "Triton",
+        "triton",
+        "triton-mpmm",
+        "Тритон",
+        "Тритон (MPMM)"
+      ],
+      "choices": {
+        "isFlexibleASI": true
+      }
+    },
+    "yuan-ti-mpmm": {
+      "category": "multiverse",
+      "aliases": [
+        "Yuan-ti Pureblood",
+        "yuan-ti",
+        "Юань-ти чистокровный"
+      ]
+    },
+    "shifter-mpmm": {
+      "category": "multiverse",
+      "aliases": [
+        "Shifter",
+        "shifter-mpmm",
+        "Шифтер (MPMM)"
+      ],
+      "choices": {
+        "isFlexibleASI": true
+      }
+    },
+    "githyanki-mpmm": {
+      "category": "multiverse",
+      "aliases": [
+        "Githyanki",
+        "githyanki-mpmm",
+        "Гитъянки (MPMM)"
+      ],
+      "choices": {
+        "isFlexibleASI": true,
+        "cantripChoice": {
+          "spellOptions": [
+            "Волшебная рука"
+          ],
+          "abilityChoice": [
+            "ИНТ",
+            "МДР",
+            "ХАР"
+          ]
+        }
+      }
+    },
+    "githzerai-mpmm": {
+      "category": "multiverse",
+      "aliases": [
+        "Githzerai",
+        "githzerai-mpmm",
+        "Гитцерай (MPMM)"
+      ],
+      "choices": {
+        "isFlexibleASI": true,
+        "cantripChoice": {
+          "spellOptions": [
+            "Волшебная рука"
+          ],
+          "abilityChoice": [
+            "ИНТ",
+            "МДР",
+            "ХАР"
+          ]
+        }
+      }
+    },
+    "deep-gnome-mpmm": {
+      "category": "multiverse",
+      "aliases": [
+        "Deep Gnome",
+        "deep-gnome-mpmm",
+        "Глубинный гном (MPMM)"
+      ],
+      "choices": {
+        "isFlexibleASI": true
+      }
+    },
+    "duergar-mpmm": {
+      "category": "multiverse",
+      "aliases": [
+        "Duergar",
+        "duergar-mpmm",
+        "Дуэргар (MPMM)"
+      ],
+      "choices": {
+        "isFlexibleASI": true
+      }
+    },
+    "eladrin-mpmm": {
+      "category": "multiverse",
+      "aliases": [
+        "Eladrin",
+        "eladrin-mpmm",
+        "Эладрин (MPMM)"
+      ],
+      "choices": {
+        "isFlexibleASI": true
+      }
+    },
+    "harengon-mpmm": {
+      "category": "multiverse",
+      "aliases": [
+        "Harengon",
+        "harengon-mpmm",
+        "Зайцегон (MPMM)"
+      ],
+      "choices": {
+        "isFlexibleASI": true,
+        "sizeChoice": [
+          "Средний",
+          "Маленький"
+        ]
+      }
+    },
+    "fairy-mpmm": {
+      "category": "multiverse",
+      "aliases": [
+        "Fairy",
+        "fairy-mpmm",
+        "Фэйри (MPMM)"
+      ],
+      "choices": {
+        "isFlexibleASI": true
+      }
+    },
+    "sea-elf-mpmm": {
+      "category": "multiverse",
+      "aliases": [
+        "Sea Elf",
+        "sea-elf-mpmm",
+        "Морской эльф (MPMM)"
+      ],
+      "choices": {
+        "isFlexibleASI": true
+      }
+    },
+    "shadar-kai-mpmm": {
+      "category": "multiverse",
+      "aliases": [
+        "Shadar-Kai",
+        "shadar-kai-mpmm",
+        "Шадар-кай (MPMM)"
+      ],
+      "choices": {
+        "isFlexibleASI": true
+      }
+    },
+    "warforged": {
+      "category": "setting",
+      "aliases": [
+        "Warforged",
+        "warforged",
+        "Кованый"
+      ]
+    },
+    "kalashtar": {
+      "category": "setting",
+      "aliases": [
+        "Kalashtar",
+        "kalashtar",
+        "Калаштар"
+      ]
+    },
+    "shifter": {
+      "category": "setting",
+      "aliases": [
+        "Shifter",
+        "shifter",
+        "Перевертыш (Шифтер)"
+      ],
+      "subraces": {
+        "beasthide": {
+          "aliases": [
+            "Beasthide",
+            "shifter-beasthide",
+            "Звериная шкура (Beasthide)"
+          ]
+        },
+        "longtooth": {
+          "aliases": [
+            "Longtooth",
+            "shifter-longtooth",
+            "Длинный клык (Longtooth)"
+          ]
+        },
+        "swiftstride": {
+          "aliases": [
+            "Swiftstride",
+            "shifter-swiftstride",
+            "Быстрый шаг (Swiftstride)"
+          ]
+        },
+        "wildhunt": {
+          "aliases": [
+            "Wildhunt",
+            "shifter-wildhunt",
+            "Дикая охота (Wildhunt)"
+          ]
+        }
+      }
+    },
+    "loxodon": {
+      "category": "setting",
+      "aliases": [
+        "Loxodon",
+        "loxodon",
+        "Локсодон"
+      ]
+    },
+    "simic-hybrid": {
+      "category": "setting",
+      "aliases": [
+        "Simic hybrid",
+        "simic-hybrid",
+        "Симикский гибрид"
+      ],
+      "choices": {
+        "customFeatureChoice": {
+          "featureName": "Животное усиление (1 уровень)",
+          "options": [
+            {
+              "id": "manta-glide",
+              "name": "Манта-плавники",
+              "description": "Замедление падения: при падении вы можете перемещаться на 2 фута по горизонтали за каждый 1 фут падения и не получаете урон от падения."
+            },
+            {
+              "id": "nimble-climber",
+              "name": "Ловкий скалолаз",
+              "description": "Скорость лазания равна вашей базовой скорости ходьбы."
+            },
+            {
+              "id": "underwater-adaptation",
+              "name": "Подводная адаптация",
+              "description": "Вы можете дышать воздухом и водой, а ваша скорость плавания равна скорости ходьбы."
+            }
+          ]
+        }
+      }
+    },
+    "vedalken": {
+      "category": "setting",
+      "aliases": [
+        "Vedalken",
+        "vedalken",
+        "Ведалкен"
+      ]
+    },
+    "leonin": {
+      "category": "setting",
+      "aliases": [
+        "Leonin",
+        "leonin",
+        "Леонин"
+      ],
+      "choices": {
+        "extraSkillsCount": 1,
+        "skillChoiceOptions": [
+          "Атлетика",
+          "Запугивание",
+          "Выживание",
+          "Восприятие"
+        ]
+      }
+    },
+    "astral-elf": {
+      "category": "setting",
+      "aliases": [
+        "Astral elf",
+        "astral-elf",
+        "Астральный эльф"
+      ],
+      "choices": {
+        "cantripChoice": {
+          "spellOptions": [
+            "Свет",
+            "Священное пламя",
+            "Пляшущие огоньки"
+          ],
+          "abilityChoice": [
+            "ИНТ",
+            "МДР",
+            "ХАР"
+          ]
+        }
+      }
+    },
+    "autognome": {
+      "category": "setting",
+      "aliases": [
+        "Autognome",
+        "autognome",
+        "Автогном"
+      ],
+      "choices": {
+        "toolChoice": {
+          "category": "artisan",
+          "count": 2
+        }
+      }
+    },
+    "giff": {
+      "category": "setting",
+      "aliases": [
+        "Giff",
+        "giff",
+        "Гифф"
+      ]
+    },
+    "hadozee": {
+      "category": "setting",
+      "aliases": [
+        "Hadozee",
+        "hadozee",
+        "Хадози"
+      ],
+      "choices": {
+        "sizeChoice": [
+          "Средний",
+          "Маленький"
+        ]
+      }
+    },
+    "plasmoid": {
+      "category": "spelljammer",
+      "aliases": [
+        "Plasmoid",
+        "plasmoid",
+        "Плазмоид"
+      ]
+    },
+    "thri-kreen": {
+      "category": "setting",
+      "aliases": [
+        "Thri-kreen",
+        "thri-kreen",
+        "Три-крин"
+      ],
+      "choices": {
+        "sizeChoice": [
+          "Средний",
+          "Маленький"
+        ]
+      }
+    },
+    "owlin": {
+      "category": "setting",
+      "aliases": [
+        "Owlin",
+        "owlin",
+        "Совлин"
+      ],
+      "choices": {
+        "sizeChoice": [
+          "Средний",
+          "Маленький"
+        ]
+      }
+    },
+    "dhampir": {
+      "category": "setting",
+      "aliases": [
+        "Dhampir",
+        "dhampir",
+        "Дампир"
+      ],
+      "choices": {
+        "sizeChoice": [
+          "Средний",
+          "Маленький"
+        ]
+      }
+    },
+    "hexblood": {
+      "category": "setting",
+      "aliases": [
+        "Hexblood",
+        "hexblood",
+        "Ведьмовская кровь"
+      ],
+      "choices": {
+        "sizeChoice": [
+          "Средний",
+          "Маленький"
+        ]
+      }
+    },
+    "reborn": {
+      "category": "setting",
+      "aliases": [
+        "Reborn",
+        "reborn",
+        "Возрождённый"
+      ],
+      "choices": {
+        "sizeChoice": [
+          "Средний",
+          "Маленький"
+        ]
+      }
+    },
+    "grung": {
+      "category": "lineage",
+      "aliases": [
+        "Grung",
+        "grung",
+        "Гринг"
+      ]
+    },
+    "kender": {
+      "category": "setting",
+      "aliases": [
+        "Kender",
+        "kender",
+        "Кендер"
+      ]
+    }
+  },
+  "subraces": {
+    "standard-human": {
+      "aliases": [
+        "Standard Human",
+        "human-standard",
+        "Стандартный человек"
+      ]
+    },
+    "variant-human": {
+      "aliases": [
+        "Variant Human",
+        "human-variant",
+        "Человек (Вариантный)"
+      ],
+      "choices": {
+        "hasFeat": true,
+        "extraSkillsCount": 1
+      }
+    },
+    "hill-dwarf": {
+      "aliases": [
+        "Hill Dwarf",
+        "dwarf-hill",
+        "Холмовой дворф"
+      ]
+    },
+    "mountain-dwarf": {
+      "aliases": [
+        "Mountain Dwarf",
+        "dwarf-mountain",
+        "Горный дворф"
+      ]
+    },
+    "duergar": {
+      "aliases": [
+        "Duergar",
+        "dwarf-duergar",
+        "Серый дворф (Дуэргар)"
+      ]
+    },
+    "high-elf": {
+      "aliases": [
+        "High Elf",
+        "elf-high",
+        "Высший эльф"
+      ],
+      "choices": {
+        "cantripChoice": "wizard"
+      }
+    },
+    "wood-elf": {
+      "aliases": [
+        "Wood Elf",
+        "elf-wood",
+        "Лесной эльф"
+      ]
+    },
+    "drow": {
+      "aliases": [
+        "Drow",
+        "elf-drow",
+        "Тёмный эльф (Дроу)"
+      ]
+    },
+    "eladrin": {
+      "aliases": [
+        "Eladrin",
+        "elf-eladrin",
+        "Эладрин"
+      ]
+    },
+    "sea-elf": {
+      "aliases": [
+        "Sea Elf",
+        "elf-sea",
+        "Морской эльф"
+      ]
+    },
+    "shadar-kai": {
+      "aliases": [
+        "Shadar-kai",
+        "elf-shadar-kai",
+        "Шадар-кай"
+      ]
+    },
+    "lightfoot-halfling": {
+      "aliases": [
+        "Lightfoot Halfling",
+        "halfling-lightfoot",
+        "Легконогий полурослик"
+      ]
+    },
+    "stout-halfling": {
+      "aliases": [
+        "Stout Halfling",
+        "halfling-stout",
+        "Коренастый полурослик"
+      ]
+    },
+    "ghostwise-halfling": {
+      "aliases": [
+        "Ghostwise Halfling",
+        "halfling-ghostwise",
+        "Призрачный полурослик"
+      ]
+    },
+    "chromatic-dragonborn": {
+      "aliases": [
+        "Chromatic Dragonborn",
+        "dragonborn-chromatic",
+        "Хроматический драконорожденный"
+      ]
+    },
+    "metallic-dragonborn": {
+      "aliases": [
+        "Metallic Dragonborn",
+        "dragonborn-metallic",
+        "Металлический драконорожденный"
+      ]
+    },
+    "gem-dragonborn": {
+      "aliases": [
+        "Gem Dragonborn",
+        "dragonborn-gem",
+        "Драгоценный драконорожденный"
+      ]
+    },
+    "rock-gnome": {
+      "aliases": [
+        "Rock Gnome",
+        "gnome-rock",
+        "Скальный гном"
+      ]
+    },
+    "forest-gnome": {
+      "aliases": [
+        "Forest Gnome",
+        "gnome-forest",
+        "Лесной гном"
+      ]
+    },
+    "deep-gnome": {
+      "aliases": [
+        "Deep Gnome (Svirfneblin)",
+        "gnome-deep",
+        "Глубинный гном (Свирфнеблин)"
+      ]
+    },
+    "half-elf-standard": {
+      "aliases": [
+        "Standard Half-Elf",
+        "half-elf-standard",
+        "Стандартный полуэльф"
+      ]
+    },
+    "half-elf-wood": {
+      "aliases": [
+        "Wood Half-Elf",
+        "half-elf-wood",
+        "Полуэльф (Лесные корни)"
+      ]
+    },
+    "asmodeus": {
+      "aliases": [
+        "Bloodline of Asmodeus",
+        "tiefling-bloodline-asmodeus",
+        "Тифлинг Асмодея (PHB)"
+      ]
+    },
+    "winged-tiefling": {
+      "aliases": [
+        "Winged Tiefling",
+        "tiefling-winged",
+        "Крылатый тифлинг (SCAG)"
+      ]
+    },
+    "mephistopheles": {
+      "aliases": [
+        "Bloodline of Mephistopheles",
+        "tiefling-bloodline-mephistopheles",
+        "Родословная Мефистофеля (MTF)"
+      ]
+    },
+    "levistus": {
+      "aliases": [
+        "Bloodline of Levistus",
+        "tiefling-bloodline-levistus",
+        "Родословная Левистуса (MTF)"
+      ]
+    },
+    "protector-aasimar": {
+      "aliases": [
+        "Protector Aasimar",
+        "aasimar-protector",
+        "Аасимар-защитник"
+      ]
+    },
+    "scourge-aasimar": {
+      "aliases": [
+        "Scourge Aasimar",
+        "aasimar-scourge",
+        "Аасимар-каратель"
+      ]
+    },
+    "fallen-aasimar": {
+      "aliases": [
+        "Fallen Aasimar",
+        "aasimar-fallen",
+        "Падший аасимар"
+      ]
+    },
+    "air-genasi": {
+      "aliases": [
+        "Air Genasi",
+        "genasi-air",
+        "Генази воздуха"
+      ]
+    },
+    "earth-genasi": {
+      "aliases": [
+        "Earth Genasi",
+        "genasi-earth",
+        "Генази земли"
+      ]
+    },
+    "fire-genasi": {
+      "aliases": [
+        "Fire Genasi",
+        "genasi-fire",
+        "Генази огня"
+      ]
+    },
+    "water-genasi": {
+      "aliases": [
+        "Water Genasi",
+        "genasi-water",
+        "Генази воды"
+      ]
+    },
+    "githyanki": {
+      "aliases": [
+        "Githyanki",
+        "gith-githyanki",
+        "Гитьянки"
+      ]
+    },
+    "githzerai": {
+      "aliases": [
+        "Githzerai",
+        "gith-githzerai",
+        "Гитцерай"
+      ]
+    },
+    "beasthide": {
+      "aliases": [
+        "Beasthide",
+        "shifter-beasthide",
+        "Звериная шкура (Beasthide)"
+      ]
+    },
+    "longtooth": {
+      "aliases": [
+        "Longtooth",
+        "shifter-longtooth",
+        "Длинный клык (Longtooth)"
+      ]
+    },
+    "swiftstride": {
+      "aliases": [
+        "Swiftstride",
+        "shifter-swiftstride",
+        "Быстрый шаг (Swiftstride)"
+      ]
+    },
+    "wildhunt": {
+      "aliases": [
+        "Wildhunt",
+        "shifter-wildhunt",
+        "Дикая охота (Wildhunt)"
+      ]
+    }
+  },
+  "scourgeborne": {
+    "id": "scourgeborne",
+    "name": "Порождение Бедствия",
+    "nameEn": "Scourgeborne",
+    "source": "Steinhardt's Guide to the Eldritch Hunt",
+    "category": "setting",
+    "description": "Порождения Бедствия не должны существовать. Они — мерзость этого мира, отвратительное проклятие, наложенное на тех, кто заглянул за завесу и поддался безумию. Их искажённая внешность — всего лишь зеркало самых тёмных уголков их личности. Чем больше негодования, ненависти и гнева было в человеке, тем более чудовищным становится его внешний вид. Многие принимают своего внутреннего монстра, но отказываются позволять ему управлять собой, становясь свирепыми охотниками.",
+    "abilityBonuses": {
+      "ТЕЛ": 1
+    },
+    "speed": 30,
+    "size": "Средний",
+    "darkvision": 0,
+    "languages": [
+      "Общий"
+    ],
+    "traits": [
+      {
+        "name": "Смертоносные конечности",
+        "description": "Рога, когти или клыки, появившиеся из-за мутации, являются естественным оружием для совершения безоружных атак (1к6 + мод. СИЛ или ЛОВ колющим уроном вместо обычного дробящего). Если ваше мировоззрение Злое, кость урона увеличивается до 1к8."
+      },
+      {
+        "name": "Жуткое проклятие",
+        "description": "Вы невосприимчивы к любому заклинанию или эффекту, изменяющим вашу форму (смена обличья [alter self], превращение [polymorph] и т.д.)."
+      },
+      {
+        "name": "Рождённый безумием",
+        "description": "Если ваше мировоззрение Доброе, вы с преимуществом совершаете спасброски против безумия. Если ваше мировоззрение Злое, вы совершаете спасброски против безумия с помехой, но получаете бонус к спасброскам Ловкости, равный вашему бонусу мастерства."
+      }
+    ],
+    "choices": {
+      "extraLanguagesCount": 1
+    },
+    "subraces": [
+      {
+        "id": "scourgeborne-belua",
+        "name": "Белуа",
+        "nameEn": "Belua",
+        "description": "Те, кто таит в себе бурлящий гнев, часто превращаются в самых диких зверей. Белуа, также известные как «полуволки», являются самыми дикими из всех порождений Бедствия. Сильнейшая жажда крови окрашивает их глаза в багрово-красные цвета.",
+        "abilityBonuses": {
+          "СИЛ": 1
+        },
+        "choices": {
+          "isFlexibleASI": true
+        },
+        "traits": [
+          {
+            "name": "Острый слух и тонкий нюх",
+            "description": "Вы с преимуществом совершаете проверки Мудрости (Восприятие), полагающиеся на слух и обоняние."
+          },
+          {
+            "name": "Голодные челюсти",
+            "description": "Бонусным действием вы можете совершить безоружный удар укусом по существу в пределах 5 футов. При попадании вы восстанавливаете количество хитов, равное нанесённому урону (минимум 1). Вы можете использовать это бонусное действие количество раз, равное вашему бонусу мастерства, и восстанавливаете все потраченные использования по окончании продолжительного отдыха."
+          }
+        ]
+      },
+      {
+        "id": "scourgeborne-aranea",
+        "name": "Аранея",
+        "nameEn": "Aranea",
+        "description": "Аранеи, также известные как «полупауки» — порождения Бедствия, несущие на себе печать интриг, лжи и манипуляций. Немногие сохраняют рассудок, но их способность контролировать пространство делает их опасными противниками.",
+        "abilityBonuses": {
+          "ИНТ": 1
+        },
+        "choices": {
+          "isFlexibleASI": true
+        },
+        "traits": [
+          {
+            "name": "Паучье лазание",
+            "description": "Вы получаете скорость лазания 30 футов. Кроме того, вы можете лазать по сложным поверхностям, включая потолки, без совершения проверок характеристик в течение минут, равных вашему бонусу мастерства (восстанавливается на длинном отдыхе)."
+          },
+          {
+            "name": "Плевок паутиной",
+            "description": "Вы метаете липкую паутину в существо в пределах 60 футов. Цель должна преуспеть в спасброске Ловкости (Сл = 8 + бонус мастерства + мод. Телосложения) или стать Опутанной паутиной. Опутанная цель может действием совершить проверку Силы против Сл, разрывая паутину при успехе. Паутина имеет КД 10, хиты равны 3 × бонус мастерства, уязвимость к огню, иммунитет к дробящему, яду и психическому урону. 1 раз на продолжительный отдых."
+          }
+        ]
+      },
+      {
+        "id": "scourgeborne-cervus",
+        "name": "Червус",
+        "nameEn": "Cervus",
+        "description": "Червусы, также называемые «полуоленями» или «вальдшратами» — самые редкие среди рождённых бичом. Они наиболее приспособлены к борьбе с ночными созданиями, заслужив уважение среди охотников.",
+        "abilityBonuses": {
+          "МДР": 1
+        },
+        "speed": 40,
+        "choices": {
+          "isFlexibleASI": true
+        },
+        "traits": [
+          {
+            "name": "Прыткое тело",
+            "description": "Ваша базовая скорость передвижения увеличивается на 10 футов (до 40 футов)."
+          },
+          {
+            "name": "Атака в броске",
+            "description": "Если вы переместитесь как минимум на 20 футов по прямой к цели и в том же ходу попадёте по ней рукопашной атакой, цель должна совершить спасбросок Силы (Сл = 8 + бонус мастерства + мод. Силы), иначе будет сбита с ног (падает ничком). Если цель падает ничком, вы можете совершить по ней одну рукопашную атаку бонусным действием. Вы можете использовать это бонусное действие количество раз, равное вашему бонусу мастерства за продолжительный отдых."
+          }
+        ]
+      },
+      {
+        "id": "scourgeborne-vespertilio",
+        "name": "Веспертилио",
+        "nameEn": "Vespertilio",
+        "description": "Веспертилио («полулетучие мыши») — порождения Бедствия, у которых зрение было отнято и заменено эхолокацией, а руки превратились в разодранные кожистые крылья. В акте неповиновения судьбе они становятся свирепыми хищниками ночи.",
+        "abilityBonuses": {
+          "ЛОВ": 1
+        },
+        "choices": {
+          "isFlexibleASI": true
+        },
+        "traits": [
+          {
+            "name": "Эхо-локационное зрение",
+            "description": "Вы обладаете слепым зрением в радиусе 30 футов. Вы совершаете с помехой любые проверки характеристик и броски атаки, требующие зрения за пределами этого радиуса."
+          },
+          {
+            "name": "Разодранные крылья",
+            "description": "Бонусным действием вы можете получить скорость полёта 30 футов до конца вашего хода. Если в конце вашего хода вас ничто не держит в воздухе, вы падаете. Использования: бонус мастерства раз за продолжительный отдых."
+          }
+        ]
+      }
+    ]
+  }
+}

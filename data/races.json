@@ -2,6 +2,7 @@
  {
   "id": "aarakocra",
   "editionVariant": "legacy",
+  "category": "setting",
   "name": "Ааракокра",
   "nameEn": "Aarakocra",
   "sourceBook": "POA",
@@ -81,6 +82,7 @@
  {
   "id": "aasimar",
   "editionVariant": "legacy",
+  "category": "setting",
   "name": "Аасимар",
   "nameEn": "Aasimar",
   "sourceBook": "VGM",
@@ -305,6 +307,7 @@
  {
   "id": "autognome",
   "editionVariant": "legacy",
+  "category": "setting",
   "name": "Автогном",
   "nameEn": "Autognome",
   "sourceBook": "SAS",
@@ -406,11 +409,18 @@
    }
   ],
   "subraces": [],
-  "progression": []
+  "progression": [],
+  "choices": {
+   "toolChoice": {
+    "category": "artisan",
+    "count": 2
+   }
+  }
  },
  {
   "id": "astral-elf",
   "editionVariant": "legacy",
+  "category": "setting",
   "name": "Астральный эльф",
   "nameEn": "Astral elf",
   "sourceBook": "SAS",
@@ -512,11 +522,26 @@
    }
   ],
   "subraces": [],
-  "progression": []
+  "progression": [],
+  "choices": {
+   "cantripChoice": {
+    "spellOptions": [
+     "Свет",
+     "Священное пламя",
+     "Пляшущие огоньки"
+    ],
+    "abilityChoice": [
+     "ИНТ",
+     "МДР",
+     "ХАР"
+    ]
+   }
+  }
  },
  {
   "id": "bugbear",
   "editionVariant": "legacy",
+  "category": "setting",
   "name": "Багбир",
   "nameEn": "Bugbear",
   "sourceBook": "VGM",
@@ -608,6 +633,7 @@
  {
   "id": "vedalken",
   "editionVariant": "legacy",
+  "category": "setting",
   "name": "Ведалкен",
   "nameEn": "Vedalken",
   "sourceBook": "GGR",
@@ -689,6 +715,7 @@
  {
   "id": "verdan",
   "editionVariant": "legacy",
+  "category": "setting",
   "name": "Вердан",
   "nameEn": "Verdan",
   "sourceBook": "AI",
@@ -782,6 +809,7 @@
  {
   "id": "simic-hybrid",
   "editionVariant": "legacy",
+  "category": "setting",
   "name": "Гибрид Симиков",
   "nameEn": "Simic hybrid",
   "sourceBook": "GGR",
@@ -879,11 +907,34 @@
     "name": "Животное усиление (17 ур.)",
     "description": "Этот урон увеличивается на 1к10 на 11 (3к10) и 17 (4к10) уровнях."
    }
-  ]
+  ],
+  "choices": {
+   "customFeatureChoice": {
+    "featureName": "Животное усиление (1 уровень)",
+    "options": [
+     {
+      "id": "manta-glide",
+      "name": "Манта-плавники",
+      "description": "Замедление падения: при падении вы можете перемещаться на 2 фута по горизонтали за каждый 1 фут падения и не получаете урон от падения."
+     },
+     {
+      "id": "nimble-climber",
+      "name": "Ловкий скалолаз",
+      "description": "Скорость лазания равна вашей базовой скорости ходьбы."
+     },
+     {
+      "id": "underwater-adaptation",
+      "name": "Подводная адаптация",
+      "description": "Вы можете дышать воздухом и водой, а ваша скорость плавания равна скорости ходьбы."
+     }
+    ]
+   }
+  }
  },
  {
   "id": "gith",
   "editionVariant": "legacy",
+  "category": "setting",
   "name": "Гит",
   "nameEn": "Gith",
   "sourceBook": "MTF",
@@ -971,7 +1022,8 @@
     "aliases": [
      "Githzerai",
      "gith-githzerai",
-     "Гитцераи"
+     "Гитцераи",
+     "Гитцерай"
     ]
    },
    {
@@ -1015,7 +1067,8 @@
     "aliases": [
      "Githyanki",
      "gith-githyanki",
-     "Гитъянки"
+     "Гитъянки",
+     "Гитьянки"
     ]
    }
   ],
@@ -1069,6 +1122,7 @@
  {
   "id": "giff",
   "editionVariant": "legacy",
+  "category": "setting",
   "name": "Гифф",
   "nameEn": "Giff",
   "sourceBook": "SAS",
@@ -1149,6 +1203,7 @@
  {
   "id": "gnome",
   "editionVariant": "legacy",
+  "category": "core",
   "name": "Гном",
   "nameEn": "Gnome",
   "sourceBook": "PH14",
@@ -1423,6 +1478,7 @@
  {
   "id": "goblin",
   "editionVariant": "legacy",
+  "category": "setting",
   "name": "Гоблин",
   "nameEn": "Goblin",
   "sourceBook": "VGM",
@@ -1581,6 +1637,7 @@
  {
   "id": "goliath",
   "editionVariant": "legacy",
+  "category": "setting",
   "name": "Голиаф",
   "nameEn": "Goliath",
   "sourceBook": "VGM",
@@ -1670,6 +1727,7 @@
  {
   "id": "grung",
   "editionVariant": "legacy",
+  "category": "lineage",
   "name": "Грунг",
   "nameEn": "Grung",
   "sourceBook": "OGA",
@@ -1766,6 +1824,7 @@
  {
   "id": "dwarf",
   "editionVariant": "legacy",
+  "category": "core",
   "name": "Дварф",
   "nameEn": "Dwarf",
   "sourceBook": "PH14",
@@ -2053,11 +2112,15 @@
      "level": 2
     }
    }
-  ]
+  ],
+  "choices": {
+   "toolChoice": "dwarf_tools"
+  }
  },
  {
   "id": "genasi",
   "editionVariant": "legacy",
+  "category": "setting",
   "name": "Дженази",
   "nameEn": "Genasi",
   "sourceBook": "POA",
@@ -2341,6 +2404,7 @@
  {
   "id": "dragonborn",
   "editionVariant": "legacy",
+  "category": "core",
   "name": "Драконорождённый",
   "nameEn": "Dragonborn",
   "sourceBook": "PH14",
@@ -2877,11 +2941,15 @@
     "description": "Урон повышается на 1к10 когда вы достигаете 5-го уровня (2к10), 11-го уровня (3к10) и 17-го уровня (4к10).",
     "subraceId": "chromatic-dragonborn"
    }
-  ]
+  ],
+  "choices": {
+   "dragonAncestry": true
+  }
  },
  {
   "id": "harengon",
   "editionVariant": "legacy",
+  "category": "setting",
   "name": "Зайцегон",
   "nameEn": "Harengon",
   "sourceBook": "WBW",
@@ -2972,11 +3040,18 @@
    }
   ],
   "subraces": [],
-  "progression": []
+  "progression": [],
+  "choices": {
+   "sizeChoice": [
+    "Средний",
+    "Маленький"
+   ]
+  }
  },
  {
   "id": "kalashtar",
   "editionVariant": "legacy",
+  "category": "setting",
   "name": "Калаштар",
   "nameEn": "Kalashtar",
   "sourceBook": "RLW",
@@ -3074,6 +3149,7 @@
  {
   "id": "kender",
   "editionVariant": "legacy",
+  "category": "setting",
   "name": "Кендер",
   "nameEn": "Kender",
   "sourceBook": "SDQ",
@@ -3150,6 +3226,7 @@
  {
   "id": "kenku",
   "editionVariant": "legacy",
+  "category": "setting",
   "name": "Кенку",
   "nameEn": "Kenku",
   "sourceBook": "VGM",
@@ -3226,6 +3303,7 @@
  {
   "id": "centaur",
   "editionVariant": "legacy",
+  "category": "setting",
   "name": "Кентавр",
   "nameEn": "Centaur",
   "sourceBook": "GGR",
@@ -3338,6 +3416,7 @@
  {
   "id": "kobold",
   "editionVariant": "legacy",
+  "category": "setting",
   "name": "Кобольд",
   "nameEn": "Kobold",
   "sourceBook": "VGM",
@@ -3425,6 +3504,7 @@
  {
   "id": "warforged",
   "editionVariant": "legacy",
+  "category": "setting",
   "name": "Кованый",
   "nameEn": "Warforged",
   "sourceBook": "RLW",
@@ -3516,6 +3596,7 @@
  {
   "id": "leonin",
   "editionVariant": "legacy",
+  "category": "setting",
   "name": "Леонин",
   "nameEn": "Leonin",
   "sourceBook": "MOT",
@@ -3602,11 +3683,21 @@
    }
   ],
   "subraces": [],
-  "progression": []
+  "progression": [],
+  "choices": {
+   "extraSkillsCount": 1,
+   "skillChoiceOptions": [
+    "Атлетика",
+    "Запугивание",
+    "Выживание",
+    "Восприятие"
+   ]
+  }
  },
  {
   "id": "locathah",
   "editionVariant": "legacy",
+  "category": "setting",
   "name": "Локата",
   "nameEn": "Locathah",
   "sourceBook": "LR",
@@ -3692,6 +3783,7 @@
  {
   "id": "loxodon",
   "editionVariant": "legacy",
+  "category": "setting",
   "name": "Локсодон",
   "nameEn": "Loxodon",
   "sourceBook": "GGR",
@@ -3789,6 +3881,7 @@
  {
   "id": "lizardfolk",
   "editionVariant": "legacy",
+  "category": "setting",
   "name": "Людоящер",
   "nameEn": "Lizardfolk",
   "sourceBook": "VGM",
@@ -3895,6 +3988,7 @@
  {
   "id": "minotaur",
   "editionVariant": "legacy",
+  "category": "setting",
   "name": "Минотавр",
   "nameEn": "Minotaur",
   "sourceBook": "GGR",
@@ -3982,6 +4076,7 @@
  {
   "id": "orc",
   "editionVariant": "legacy",
+  "category": "setting",
   "name": "Орк",
   "nameEn": "Orc",
   "sourceBook": "VGM",
@@ -4229,6 +4324,7 @@
  {
   "id": "plasmoid",
   "editionVariant": "legacy",
+  "category": "spelljammer",
   "name": "Плазмоид",
   "nameEn": "Plasmoid",
   "sourceBook": "SAS",
@@ -4325,11 +4421,18 @@
    }
   ],
   "subraces": [],
-  "progression": []
+  "progression": [],
+  "choices": {
+   "sizeChoice": [
+    "Средний",
+    "Маленький"
+   ]
+  }
  },
  {
   "id": "half-orc",
   "editionVariant": "legacy",
+  "category": "core",
   "name": "Полуорк",
   "nameEn": "Half-orc",
   "sourceBook": "PH14",
@@ -4495,6 +4598,7 @@
  {
   "id": "halfling",
   "editionVariant": "legacy",
+  "category": "core",
   "name": "Полурослик",
   "nameEn": "Halfling",
   "sourceBook": "PH14",
@@ -4600,7 +4704,8 @@
     "aliases": [
      "Stout Halfling",
      "halfling-stout",
-     "Коренастый"
+     "Коренастый",
+     "Коренастый полурослик"
     ]
    },
    {
@@ -4628,7 +4733,8 @@
     "aliases": [
      "Lightfoot Halfling",
      "halfling-lightfoot",
-     "Легконогий"
+     "Легконогий",
+     "Легконогий полурослик"
     ]
    },
    {
@@ -4835,6 +4941,7 @@
  {
   "id": "half-elf",
   "editionVariant": "legacy",
+  "category": "core",
   "name": "Полуэльф",
   "nameEn": "Half-elf",
   "sourceBook": "PH14",
@@ -5096,11 +5203,15 @@
      "level": 2
     }
    }
-  ]
+  ],
+  "choices": {
+   "extraSkillsCount": 2
+  }
  },
  {
   "id": "satyr",
   "editionVariant": "legacy",
+  "category": "setting",
   "name": "Сатир",
   "nameEn": "Satyr",
   "sourceBook": "MOT",
@@ -5195,6 +5306,7 @@
  {
   "id": "owlin",
   "editionVariant": "legacy",
+  "category": "setting",
   "name": "Совлин",
   "nameEn": "Owlin",
   "sourceBook": "SCC",
@@ -5281,11 +5393,18 @@
    }
   ],
   "subraces": [],
-  "progression": []
+  "progression": [],
+  "choices": {
+   "sizeChoice": [
+    "Средний",
+    "Маленький"
+   ]
+  }
  },
  {
   "id": "tabaxi",
   "editionVariant": "legacy",
+  "category": "setting",
   "name": "Табакси",
   "nameEn": "Tabaxi",
   "sourceBook": "VGM",
@@ -5375,6 +5494,7 @@
  {
   "id": "tiefling",
   "editionVariant": "legacy",
+  "category": "core",
   "name": "Тифлинг",
   "nameEn": "Tiefling",
   "sourceBook": "PH14",
@@ -5566,7 +5686,8 @@
      "tiefling-bloodline-asmodeus",
      "Асмодей",
      "Асмодей (MTF)",
-     "Тифлинг Асмодея"
+     "Тифлинг Асмодея",
+     "Тифлинг Асмодея (PHB)"
     ],
     "sourceBook": "MTF"
    },
@@ -5738,7 +5859,8 @@
      "tiefling-bloodline-levistus",
      "Левистус",
      "Левистус (MTF)",
-     "Родословная Левистуса"
+     "Родословная Левистуса",
+     "Родословная Левистуса (MTF)"
     ],
     "sourceBook": "MTF"
    },
@@ -5808,7 +5930,8 @@
      "tiefling-bloodline-mephistopheles",
      "Мефистофель",
      "Мефистофель (MTF)",
-     "Родословная Мефистофеля"
+     "Родословная Мефистофеля",
+     "Родословная Мефистофеля (MTF)"
     ],
     "sourceBook": "MTF"
    },
@@ -6093,6 +6216,7 @@
  {
   "id": "tortle",
   "editionVariant": "legacy",
+  "category": "setting",
   "name": "Тортл",
   "nameEn": "Tortle",
   "sourceBook": "TP",
@@ -6192,6 +6316,7 @@
  {
   "id": "thri-kreen",
   "editionVariant": "legacy",
+  "category": "setting",
   "name": "Три-крин",
   "nameEn": "Thri-kreen",
   "sourceBook": "SAS",
@@ -6281,11 +6406,18 @@
    }
   ],
   "subraces": [],
-  "progression": []
+  "progression": [],
+  "choices": {
+   "sizeChoice": [
+    "Средний",
+    "Маленький"
+   ]
+  }
  },
  {
   "id": "triton",
   "editionVariant": "legacy",
+  "category": "setting",
   "name": "Тритон",
   "nameEn": "Triton",
   "sourceBook": "VGM",
@@ -6427,6 +6559,7 @@
  {
   "id": "firbolg",
   "editionVariant": "legacy",
+  "category": "setting",
   "name": "Фирболг",
   "nameEn": "Firbolg",
   "sourceBook": "VGM",
@@ -6515,6 +6648,7 @@
  {
   "id": "fairy",
   "editionVariant": "legacy",
+  "category": "setting",
   "name": "Фэйри",
   "nameEn": "Fairy",
   "sourceBook": "WBW",
@@ -6617,6 +6751,7 @@
  {
   "id": "hadozee",
   "editionVariant": "legacy",
+  "category": "setting",
   "name": "Хадози",
   "nameEn": "Hadozee",
   "sourceBook": "SAS",
@@ -6698,11 +6833,18 @@
    }
   ],
   "subraces": [],
-  "progression": []
+  "progression": [],
+  "choices": {
+   "sizeChoice": [
+    "Средний",
+    "Маленький"
+   ]
+  }
  },
  {
   "id": "hobgoblin",
   "editionVariant": "legacy",
+  "category": "setting",
   "name": "Хобгоблин",
   "nameEn": "Hobgoblin",
   "sourceBook": "VGM",
@@ -6782,6 +6924,7 @@
  {
   "id": "changeling",
   "editionVariant": "legacy",
+  "category": "setting",
   "name": "Чейнджлинг",
   "nameEn": "Changeling",
   "sourceBook": "RLW",
@@ -6836,11 +6979,21 @@
    }
   ],
   "subraces": [],
-  "progression": []
+  "progression": [],
+  "choices": {
+   "extraSkillsCount": 2,
+   "skillChoiceOptions": [
+    "Запугивание",
+    "Обман",
+    "Проницательность",
+    "Убеждение"
+   ]
+  }
  },
  {
   "id": "human",
   "editionVariant": "legacy",
+  "category": "core",
   "name": "Человек",
   "nameEn": "Human",
   "sourceBook": "PH14",
@@ -6960,7 +7113,11 @@
      "Альтернативный человек",
      "Вариантный человек",
      "Человек (Вариантный)"
-    ]
+    ],
+    "choices": {
+     "hasFeat": true,
+     "extraSkillsCount": 1
+    }
    },
    {
     "id": "mark-of-finding",
@@ -7271,6 +7428,7 @@
  {
   "id": "shifter",
   "editionVariant": "legacy",
+  "category": "setting",
   "name": "Шифтер",
   "nameEn": "Shifter",
   "sourceBook": "RLW",
@@ -7367,9 +7525,11 @@
      }
     ],
     "aliases": [
+     "Beasthide",
      "Beasthide Shifter",
      "shifter-beasthide",
      "Звериная шкура",
+     "Звериная шкура (Beasthide)",
      "Зверошкуры"
     ]
    },
@@ -7407,10 +7567,12 @@
      }
     ],
     "aliases": [
+     "Longtooth",
      "Longtooth Shifter",
      "shifter-longtooth",
      "Длиннозубы",
-     "Длинный клык"
+     "Длинный клык",
+     "Длинный клык (Longtooth)"
     ]
    },
    {
@@ -7446,10 +7608,12 @@
      }
     ],
     "aliases": [
+     "Swiftstride",
      "Swiftstride Shifter",
      "shifter-swiftstride",
      "Быстроноги",
-     "Быстрый шаг"
+     "Быстрый шаг",
+     "Быстрый шаг (Swiftstride)"
     ]
    },
    {
@@ -7491,9 +7655,11 @@
      }
     ],
     "aliases": [
+     "Wildhunt",
      "Wildhunt Shifter",
      "shifter-wildhunt",
      "Дикая охота",
+     "Дикая охота (Wildhunt)",
      "Дикие охотники"
     ]
    }
@@ -7503,6 +7669,7 @@
  {
   "id": "elf",
   "editionVariant": "legacy",
+  "category": "core",
   "name": "Эльф",
   "nameEn": "Elf",
   "sourceBook": "PH14",
@@ -7627,7 +7794,10 @@
      "High Elf",
      "elf-high",
      "Высший эльф"
-    ]
+    ],
+    "choices": {
+     "cantripChoice": "wizard"
+    }
    },
    {
     "id": "wood-elf",
@@ -8048,6 +8218,7 @@
  {
   "id": "yuan-ti-pureblood",
   "editionVariant": "legacy",
+  "category": "setting",
   "name": "Юань-ти",
   "nameEn": "Yuan-ti Pureblood",
   "sourceBook": "VGM",
@@ -8154,6 +8325,7 @@
  {
   "id": "hexblood",
   "editionVariant": "legacy",
+  "category": "setting",
   "name": "Ведьмовская кровь",
   "nameEn": "Hexblood",
   "sourceBook": "VRGR",
@@ -8265,11 +8437,18 @@
    }
   ],
   "subraces": [],
-  "progression": []
+  "progression": [],
+  "choices": {
+   "sizeChoice": [
+    "Средний",
+    "Маленький"
+   ]
+  }
  },
  {
   "id": "reborn",
   "editionVariant": "legacy",
+  "category": "setting",
   "name": "Возрождённый",
   "nameEn": "Reborn",
   "sourceBook": "VRGR",
@@ -8354,11 +8533,18 @@
    }
   ],
   "subraces": [],
-  "progression": []
+  "progression": [],
+  "choices": {
+   "sizeChoice": [
+    "Средний",
+    "Маленький"
+   ]
+  }
  },
  {
   "id": "dhampir",
   "editionVariant": "legacy",
+  "category": "setting",
   "name": "Дампир",
   "nameEn": "Dhampir",
   "sourceBook": "VRGR",
@@ -8467,11 +8653,18 @@
     "name": "Паучье лазание (3 ур.)",
     "description": "Кроме того, на 3-м уровне вы получаете возможность перемещаться вверх, вниз и вдоль вертикальных поверхностей, а также по потолкам, оставляя руки свободными."
    }
-  ]
+  ],
+  "choices": {
+   "sizeChoice": [
+    "Средний",
+    "Маленький"
+   ]
+  }
  },
  {
   "id": "custom-lineage",
   "editionVariant": "legacy",
+  "category": "lineage",
   "name": "Своё происхождение",
   "nameEn": "Custom lineage",
   "sourceBook": "TCE",
@@ -8547,11 +8740,20 @@
    }
   ],
   "subraces": [],
-  "progression": []
+  "progression": [],
+  "choices": {
+   "hasFeat": true,
+   "isFlexibleASI": true,
+   "sizeChoice": [
+    "Средний",
+    "Маленький"
+   ]
+  }
  },
  {
   "id": "aarakocra-mpmm",
   "editionVariant": "mpmm",
+  "category": "multiverse",
   "name": "Ааракокра",
   "nameEn": "Aarakocra",
   "sourceBook": "MPMM",
@@ -8655,11 +8857,15 @@
      "level": 2
     }
    }
-  ]
+  ],
+  "choices": {
+   "isFlexibleASI": true
+  }
  },
  {
   "id": "aasimar-mpmm",
   "editionVariant": "mpmm",
+  "category": "multiverse",
   "name": "Аасимар",
   "nameEn": "Aasimar",
   "sourceBook": "MPMM",
@@ -8779,11 +8985,19 @@
     "name": "Небесное откровение (3 ур.)",
     "description": "При достижении 3-го уровня, выберите один из приведенных ниже вариантов откровения."
    }
-  ]
+  ],
+  "choices": {
+   "isFlexibleASI": true,
+   "sizeChoice": [
+    "Средний",
+    "Маленький"
+   ]
+  }
  },
  {
   "id": "bugbear-mpmm",
   "editionVariant": "mpmm",
+  "category": "multiverse",
   "name": "Багбир",
   "nameEn": "Bugbear",
   "sourceBook": "MPMM",
@@ -8889,11 +9103,15 @@
    }
   ],
   "subraces": [],
-  "progression": []
+  "progression": [],
+  "choices": {
+   "isFlexibleASI": true
+  }
  },
  {
   "id": "githzerai-mpmm",
   "editionVariant": "mpmm",
+  "category": "multiverse",
   "name": "Гитцерай",
   "nameEn": "Githzerai",
   "sourceBook": "MPMM",
@@ -9005,11 +9223,25 @@
      "level": 2
     }
    }
-  ]
+  ],
+  "choices": {
+   "isFlexibleASI": true,
+   "cantripChoice": {
+    "spellOptions": [
+     "Волшебная рука"
+    ],
+    "abilityChoice": [
+     "ИНТ",
+     "МДР",
+     "ХАР"
+    ]
+   }
+  }
  },
  {
   "id": "githyanki-mpmm",
   "editionVariant": "mpmm",
+  "category": "multiverse",
   "name": "Гитъянки",
   "nameEn": "Githyanki",
   "sourceBook": "MPMM",
@@ -9122,11 +9354,25 @@
      "level": 2
     }
    }
-  ]
+  ],
+  "choices": {
+   "isFlexibleASI": true,
+   "cantripChoice": {
+    "spellOptions": [
+     "Волшебная рука"
+    ],
+    "abilityChoice": [
+     "ИНТ",
+     "МДР",
+     "ХАР"
+    ]
+   }
+  }
  },
  {
   "id": "deep-gnome-mpmm",
   "editionVariant": "mpmm",
+  "category": "multiverse",
   "name": "Глубинный гном",
   "nameEn": "Deep Gnome",
   "sourceBook": "MPMM",
@@ -9246,11 +9492,15 @@
      "level": 3
     }
    }
-  ]
+  ],
+  "choices": {
+   "isFlexibleASI": true
+  }
  },
  {
   "id": "goblin-mpmm",
   "editionVariant": "mpmm",
+  "category": "multiverse",
   "name": "Гоблин",
   "nameEn": "Goblin",
   "sourceBook": "MPMM",
@@ -9350,11 +9600,15 @@
    }
   ],
   "subraces": [],
-  "progression": []
+  "progression": [],
+  "choices": {
+   "isFlexibleASI": true
+  }
  },
  {
   "id": "goliath-mpmm",
   "editionVariant": "mpmm",
+  "category": "multiverse",
   "name": "Голиаф",
   "nameEn": "Goliath",
   "sourceBook": "MPMM",
@@ -9444,11 +9698,15 @@
    }
   ],
   "subraces": [],
-  "progression": []
+  "progression": [],
+  "choices": {
+   "isFlexibleASI": true
+  }
  },
  {
   "id": "genasi-mpmm",
   "editionVariant": "mpmm",
+  "category": "multiverse",
   "name": "Дженази",
   "nameEn": "Genasi",
   "sourceBook": "MPMM",
@@ -9796,11 +10054,19 @@
      "level": 3
     }
    }
-  ]
+  ],
+  "choices": {
+   "sizeChoice": [
+    "Средний",
+    "Маленький"
+   ],
+   "isFlexibleASI": true
+  }
  },
  {
   "id": "duergar-mpmm",
   "editionVariant": "mpmm",
+  "category": "multiverse",
   "name": "Дуэргар",
   "nameEn": "Duergar",
   "sourceBook": "MPMM",
@@ -9921,11 +10187,15 @@
      "level": 2
     }
    }
-  ]
+  ],
+  "choices": {
+   "isFlexibleASI": true
+  }
  },
  {
   "id": "harengon-mpmm",
   "editionVariant": "mpmm",
+  "category": "multiverse",
   "name": "Зайцегон",
   "nameEn": "Harengon",
   "sourceBook": "MPMM",
@@ -10020,11 +10290,19 @@
    }
   ],
   "subraces": [],
-  "progression": []
+  "progression": [],
+  "choices": {
+   "isFlexibleASI": true,
+   "sizeChoice": [
+    "Средний",
+    "Маленький"
+   ]
+  }
  },
  {
   "id": "kenku-mpmm",
   "editionVariant": "mpmm",
+  "category": "multiverse",
   "name": "Кенку",
   "nameEn": "Kenku",
   "sourceBook": "MPMM",
@@ -10106,11 +10384,20 @@
    }
   ],
   "subraces": [],
-  "progression": []
+  "progression": [],
+  "choices": {
+   "isFlexibleASI": true,
+   "sizeChoice": [
+    "Средний",
+    "Маленький"
+   ],
+   "extraSkillsCount": 2
+  }
  },
  {
   "id": "centaur-mpmm",
   "editionVariant": "mpmm",
+  "category": "multiverse",
   "name": "Кентавр",
   "nameEn": "Centaur",
   "sourceBook": "MPMM",
@@ -10204,11 +10491,15 @@
    }
   ],
   "subraces": [],
-  "progression": []
+  "progression": [],
+  "choices": {
+   "isFlexibleASI": true
+  }
  },
  {
   "id": "kobold-mpmm",
   "editionVariant": "mpmm",
+  "category": "multiverse",
   "name": "Кобольд",
   "nameEn": "Kobold",
   "sourceBook": "MPMM",
@@ -10300,11 +10591,23 @@
    }
   ],
   "subraces": [],
-  "progression": []
+  "progression": [],
+  "choices": {
+   "isFlexibleASI": true,
+   "cantripChoice": {
+    "class": "sorcerer",
+    "abilityChoice": [
+     "ИНТ",
+     "МДР",
+     "ХАР"
+    ]
+   }
+  }
  },
  {
   "id": "lizardfolk-mpmm",
   "editionVariant": "mpmm",
+  "category": "multiverse",
   "name": "Людоящер",
   "nameEn": "Lizardfolk",
   "sourceBook": "MPMM",
@@ -10409,11 +10712,23 @@
    }
   ],
   "subraces": [],
-  "progression": []
+  "progression": [],
+  "choices": {
+   "isFlexibleASI": true,
+   "extraSkillsCount": 2,
+   "skillChoiceOptions": [
+    "Анималистика",
+    "Выживание",
+    "Внимательность",
+    "Скрытность",
+    "Природа"
+   ]
+  }
  },
  {
   "id": "minotaur-mpmm",
   "editionVariant": "mpmm",
+  "category": "multiverse",
   "name": "Минотавр",
   "nameEn": "Minotaur",
   "sourceBook": "MPMM",
@@ -10510,11 +10825,15 @@
    }
   ],
   "subraces": [],
-  "progression": []
+  "progression": [],
+  "choices": {
+   "isFlexibleASI": true
+  }
  },
  {
   "id": "sea-elf-mpmm",
   "editionVariant": "mpmm",
+  "category": "multiverse",
   "name": "Морской эльф",
   "nameEn": "Sea Elf",
   "sourceBook": "MPMM",
@@ -10626,11 +10945,15 @@
    }
   ],
   "subraces": [],
-  "progression": []
+  "progression": [],
+  "choices": {
+   "isFlexibleASI": true
+  }
  },
  {
   "id": "orc-mpmm",
   "editionVariant": "mpmm",
+  "category": "multiverse",
   "name": "Орк",
   "nameEn": "Orc",
   "sourceBook": "MPMM",
@@ -10724,11 +11047,15 @@
    }
   ],
   "subraces": [],
-  "progression": []
+  "progression": [],
+  "choices": {
+   "isFlexibleASI": true
+  }
  },
  {
   "id": "satyr-mpmm",
   "editionVariant": "mpmm",
+  "category": "multiverse",
   "name": "Сатир",
   "nameEn": "Satyr",
   "sourceBook": "MPMM",
@@ -10816,11 +11143,15 @@
    }
   ],
   "subraces": [],
-  "progression": []
+  "progression": [],
+  "choices": {
+   "isFlexibleASI": true
+  }
  },
  {
   "id": "tabaxi-mpmm",
   "editionVariant": "mpmm",
+  "category": "multiverse",
   "name": "Табакси",
   "nameEn": "Tabaxi",
   "sourceBook": "MPMM",
@@ -10915,11 +11246,19 @@
    }
   ],
   "subraces": [],
-  "progression": []
+  "progression": [],
+  "choices": {
+   "isFlexibleASI": true,
+   "sizeChoice": [
+    "Средний",
+    "Маленький"
+   ]
+  }
  },
  {
   "id": "tortle-mpmm",
   "editionVariant": "mpmm",
+  "category": "multiverse",
   "name": "Тортл",
   "nameEn": "Tortle",
   "sourceBook": "MPMM",
@@ -11022,11 +11361,19 @@
    }
   ],
   "subraces": [],
-  "progression": []
+  "progression": [],
+  "choices": {
+   "sizeChoice": [
+    "Средний",
+    "Маленький"
+   ],
+   "isFlexibleASI": true
+  }
  },
  {
   "id": "triton-mpmm",
   "editionVariant": "mpmm",
+  "category": "multiverse",
   "name": "Тритон",
   "nameEn": "Triton",
   "sourceBook": "MPMM",
@@ -11154,11 +11501,15 @@
      "level": 3
     }
    }
-  ]
+  ],
+  "choices": {
+   "isFlexibleASI": true
+  }
  },
  {
   "id": "firbolg-mpmm",
   "editionVariant": "mpmm",
+  "category": "multiverse",
   "name": "Фирболг",
   "nameEn": "Firbolg",
   "sourceBook": "MPMM",
@@ -11252,11 +11603,15 @@
    }
   ],
   "subraces": [],
-  "progression": []
+  "progression": [],
+  "choices": {
+   "isFlexibleASI": true
+  }
  },
  {
   "id": "fairy-mpmm",
   "editionVariant": "mpmm",
+  "category": "multiverse",
   "name": "Фэйри",
   "nameEn": "Fairy",
   "sourceBook": "MPMM",
@@ -11352,11 +11707,15 @@
      "level": 1
     }
    }
-  ]
+  ],
+  "choices": {
+   "isFlexibleASI": true
+  }
  },
  {
   "id": "hobgoblin-mpmm",
   "editionVariant": "mpmm",
+  "category": "multiverse",
   "name": "Хобгоблин",
   "nameEn": "Hobgoblin",
   "sourceBook": "MPMM",
@@ -11461,11 +11820,15 @@
     "name": "Дар фей (3 ур.)",
     "description": "Начиная с 3-го уровня, выбирайте один из приведенных ниже вариантов каждый раз, когда вы совершаете действие Помощь этой особенностью:"
    }
-  ]
+  ],
+  "choices": {
+   "isFlexibleASI": true
+  }
  },
  {
   "id": "changeling-mpmm",
   "editionVariant": "mpmm",
+  "category": "multiverse",
   "name": "Чейнджлинг",
   "nameEn": "Changeling",
   "sourceBook": "MPMM",
@@ -11545,11 +11908,26 @@
    }
   ],
   "subraces": [],
-  "progression": []
+  "progression": [],
+  "choices": {
+   "extraSkillsCount": 2,
+   "skillChoiceOptions": [
+    "Запугивание",
+    "Обман",
+    "Проницательность",
+    "Убеждение"
+   ],
+   "isFlexibleASI": true,
+   "sizeChoice": [
+    "Средний",
+    "Маленький"
+   ]
+  }
  },
  {
   "id": "shadar-kai-mpmm",
   "editionVariant": "mpmm",
+  "category": "multiverse",
   "name": "Шадар-кай",
   "nameEn": "Shadar-Kai",
   "sourceBook": "MPMM",
@@ -11671,11 +12049,15 @@
     "name": "Благословение Королевы воронов (3 ур.)",
     "description": "Начиная с 3-го уровня, при телепортации с помощью этой особенности, вы также получаете сопротивление всему урону."
    }
-  ]
+  ],
+  "choices": {
+   "isFlexibleASI": true
+  }
  },
  {
   "id": "shifter-mpmm",
   "editionVariant": "mpmm",
+  "category": "multiverse",
   "name": "Шифтер",
   "nameEn": "Shifter",
   "sourceBook": "MPMM",
@@ -11765,11 +12147,15 @@
    }
   ],
   "subraces": [],
-  "progression": []
+  "progression": [],
+  "choices": {
+   "isFlexibleASI": true
+  }
  },
  {
   "id": "eladrin-mpmm",
   "editionVariant": "mpmm",
+  "category": "multiverse",
   "name": "Эладрин",
   "nameEn": "Eladrin",
   "sourceBook": "MPMM",
@@ -11880,11 +12266,15 @@
     "name": "Фейский шаг (3 ур.)",
     "description": "При достижении 3-го уровня ваш «Фейский шаг» получает дополнительный эффект в зависимости от вашего времени года; если эффект требует совершения спасброска, то его Сл будет равна 8 + ваш бонус мастерства + ваш модификатор Харизмы:"
    }
-  ]
+  ],
+  "choices": {
+   "isFlexibleASI": true
+  }
  },
  {
   "id": "yuan-ti-mpmm",
   "editionVariant": "mpmm",
+  "category": "multiverse",
   "name": "Юань-ти",
   "nameEn": "Yuan-Ti",
   "sourceBook": "MPMM",
@@ -12002,6 +12392,13 @@
      "level": 2
     }
    }
-  ]
+  ],
+  "choices": {
+   "sizeChoice": [
+    "Средний",
+    "Маленький"
+   ],
+   "isFlexibleASI": true
+  }
  }
 ]
