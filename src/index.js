@@ -1,7 +1,5 @@
-import { loadJson } from "./load-json.js";
+import spells from "../data/spells.json" with { type: "json" };
 import { SPELL_ALIASES, createSpellFinder } from "./spell-search.js";
-
-const spells = loadJson("../data/spells.json");
 
 export const SPELLS = spells;
 export { SPELL_ALIASES };

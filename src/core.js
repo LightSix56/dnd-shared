@@ -1,8 +1,6 @@
 // Лёгкая версия для сайта листа: заклинания без боевых параметров (в сборку клиента не попадают лишние данные)
-import { loadJson } from "./load-json.js";
+import spells from "../data/spells-core.json" with { type: "json" };
 import { SPELL_ALIASES, createSpellFinder } from "./spell-search.js";
-
-const spells = loadJson("../data/spells-core.json");
 
 export const CORE_SPELLS = spells;
 export { SPELL_ALIASES };

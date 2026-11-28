@@ -69,4 +69,21 @@ test("findSpell и findCoreSpell поддерживают SPELL_ALIASES, ё/е �
   assert.equal(CORE_SPELLS.length, SPELLS.length);
   assert.equal(findSpell(""), undefined);
   assert.equal(findCoreSpell(null), undefined);
+  assert.equal(findSpell("заклинание 205-fireball")?.nameEn, "Fireball");
+  assert.equal(findCoreSpell("заклинание Огненного шар", { fuzzy: true }), undefined);
+  assert.equal(findCoreSpell("заклинание Огненный ш", { fuzzy: true })?.nameEn, "Fireball");
+});
+
+test("каждый алиас и целевое название в SPELL_ALIASES резолвятся в заклинание", async () => {
+  const { findCoreSpell, SPELL_ALIASES } = await import("../src/core.js");
+  for (const [alias, target] of Object.entries(SPELL_ALIASES)) {
+    const byAlias = findSpell(alias);
+    const byTarget = findSpell(target);
+    const coreByAlias = findCoreSpell(alias);
+    assert.ok(byTarget, `Target not found for ${alias} -> ${target}`);
+    assert.ok(byAlias, `Alias not found: ${alias}`);
+    assert.ok(coreByAlias, `Core alias not found: ${alias}`);
+    assert.equal(byAlias.id, byTarget.id, `${alias} -> ${target}`);
+    assert.equal(coreByAlias.id, byTarget.id, `core ${alias} -> ${target}`);
+  }
 });

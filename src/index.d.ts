@@ -51,4 +51,4 @@ export interface Spell {
 
 export const SPELLS: Spell[];
 export const SPELL_ALIASES: Record<string, string>;
-export function findSpell(query: string, opts?: { fuzzy?: boolean }): Spell | undefined;
+export function findSpell(query: string | null | undefined, opts?: { fuzzy?: boolean }): Spell | undefined;
