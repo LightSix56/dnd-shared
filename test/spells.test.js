@@ -1,22 +1,26 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { SPELLS, findSpell } from "../src/index.js";
+import { ALL_SPELLS, MAX_ACTIVE_SPELL_LEVEL, SPELLS, findSpell, findAnySpell } from "../src/index.js";
 
-test("в библиотеке 525 заклинаний с уникальными id", () => {
-  assert.equal(SPELLS.length, 525);
-  assert.equal(new Set(SPELLS.map((s) => s.id)).size, SPELLS.length);
+test("в библиотеке 402 активных заклинания 0–5 кругов и 525 всего (6–9 круги скрыты в ALL_SPELLS)", () => {
+  assert.equal(MAX_ACTIVE_SPELL_LEVEL, 5);
+  assert.equal(SPELLS.length, 402);
+  assert.equal(ALL_SPELLS.length, 525);
+  assert.ok(SPELLS.every((s) => s.level <= MAX_ACTIVE_SPELL_LEVEL && !s.hidden));
+  assert.equal(new Set(ALL_SPELLS.map((s) => s.id)).size, ALL_SPELLS.length);
 });
 
 test("у каждого заклинания есть русское и английское название, уровень и описание", () => {
-  for (const s of SPELLS) {
+  for (const s of ALL_SPELLS) {
     assert.ok(s.name && s.nameEn, s.id);
     assert.ok(Number.isInteger(s.level) && s.level >= 0 && s.level <= 9, s.id);
     assert.ok(s.description, s.id);
   }
 });
 
-test("боевые параметры есть у 502 заклинаний мастера", () => {
-  assert.equal(SPELLS.filter((s) => s.combat).length, 502);
+test("боевые параметры сохранены у всех 502 заклинаний мастера (382 активных 0–5 кругов)", () => {
+  assert.equal(ALL_SPELLS.filter((s) => s.combat).length, 502);
+  assert.equal(SPELLS.filter((s) => s.combat).length, 382);
 });
 
 test("поиск по английскому, русскому названию, id листа и старому id мастера", () => {
@@ -75,15 +79,19 @@ test("findSpell и findCoreSpell поддерживают SPELL_ALIASES, ё/е �
 });
 
 test("каждый алиас и целевое название в SPELL_ALIASES резолвятся в заклинание", async () => {
-  const { findCoreSpell, SPELL_ALIASES } = await import("../src/core.js");
+  const { findCoreSpell, findAnyCoreSpell, SPELL_ALIASES } = await import("../src/core.js");
   for (const [alias, target] of Object.entries(SPELL_ALIASES)) {
-    const byAlias = findSpell(alias);
-    const byTarget = findSpell(target);
-    const coreByAlias = findCoreSpell(alias);
+    const byAlias = findAnySpell(alias);
+    const byTarget = findAnySpell(target);
+    const coreByAlias = findAnyCoreSpell(alias);
     assert.ok(byTarget, `Target not found for ${alias} -> ${target}`);
     assert.ok(byAlias, `Alias not found: ${alias}`);
     assert.ok(coreByAlias, `Core alias not found: ${alias}`);
     assert.equal(byAlias.id, byTarget.id, `${alias} -> ${target}`);
     assert.equal(coreByAlias.id, byTarget.id, `core ${alias} -> ${target}`);
+    if (!byTarget.hidden) {
+      assert.equal(findSpell(alias)?.id, byTarget.id, `active ${alias} -> ${target}`);
+      assert.equal(findCoreSpell(alias)?.id, byTarget.id, `active core ${alias} -> ${target}`);
+    }
   }
 });

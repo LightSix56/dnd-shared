@@ -47,8 +47,15 @@ export interface Spell {
   legacyIds?: string[];
   /** прежние английские названия сайта мастера, если они отличались (например "Acid Arrow") */
   aliasesEn?: string[];
+  /** прежние русские названия, если отличались от dnd.su */
+  aliases?: string[];
+  /** true для заклинаний 6–9 кругов (скрытых до включения 11–20 уровней) */
+  hidden?: boolean;
 }
 
+export const MAX_ACTIVE_SPELL_LEVEL: number;
+export const ALL_SPELLS: Spell[];
 export const SPELLS: Spell[];
 export const SPELL_ALIASES: Record<string, string>;
 export function findSpell(query: string | null | undefined, opts?: { fuzzy?: boolean }): Spell | undefined;
+export function findAnySpell(query: string | null | undefined, opts?: { fuzzy?: boolean }): Spell | undefined;

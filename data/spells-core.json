@@ -2399,7 +2399,8 @@
   "higherLevels": "",
   "legacyIds": [
    "spell_exp_21"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "10-divine-favor",
@@ -4204,7 +4205,7 @@
  },
  {
   "id": "224-searing-smite",
-  "name": "Обжигающая кара",
+  "name": "Палящая кара",
   "nameEn": "Searing Smite",
   "level": 1,
   "school": "Воплощение",
@@ -4252,6 +4253,9 @@
   "dndsuUrl": "https://dnd.su/spells/224-searing-smite/",
   "legacyIds": [
    "spell_exp_39"
+  ],
+  "aliases": [
+   "Обжигающая кара"
   ]
  },
  {
@@ -16541,7 +16545,7 @@
  },
  {
   "id": "200-staggering-smite",
-  "name": "Ошеломляющая кара",
+  "name": "Оглушающая кара",
   "nameEn": "Staggering Smite",
   "level": 4,
   "school": "Очарование",
@@ -16587,6 +16591,9 @@
   "dndsuUrl": "https://dnd.su/spells/200-staggering-smite/",
   "legacyIds": [
    "spell_exp_112"
+  ],
+  "aliases": [
+   "Ошеломляющая кара"
   ]
  },
  {
@@ -21303,7 +21310,8 @@
   "dndsuUrl": "https://dnd.su/spells/30-magic-jar/",
   "legacyIds": [
    "spell_189"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "2451-gravity-fissure",
@@ -21352,7 +21360,8 @@
   "dndsuUrl": "https://dnd.su/spells/2451-gravity-fissure/",
   "legacyIds": [
    "spell_exp_147"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "53-move-earth",
@@ -21398,7 +21407,8 @@
   "dndsuUrl": "https://dnd.su/spells/53-move-earth/",
   "legacyIds": [
    "spell_212"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "68-drawmijs-instant-summons",
@@ -21446,7 +21456,8 @@
   ],
   "aliasesEn": [
    "Instant Summons"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "82-programmed-illusion",
@@ -21492,7 +21503,8 @@
   "dndsuUrl": "https://dnd.su/spells/82-programmed-illusion/",
   "legacyIds": [
    "spell_232"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "89-forbiddance",
@@ -21537,7 +21549,8 @@
   "dndsuUrl": "https://dnd.su/spells/89-forbiddance/",
   "legacyIds": [
    "spell_127"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "126-true-seeing",
@@ -21586,7 +21599,8 @@
   "dndsuUrl": "https://dnd.su/spells/126-true-seeing/",
   "legacyIds": [
    "spell_300"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "495-soul-cage",
@@ -21628,7 +21642,8 @@
   "dndsuUrl": "https://dnd.su/spells/495-soul-cage/",
   "legacyIds": [
    "spell_exp_148"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "387-bones-of-the-earth",
@@ -21672,7 +21687,8 @@
   "dndsuUrl": "https://dnd.su/spells/387-bones-of-the-earth/",
   "legacyIds": [
    "spell_exp_149"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "136-circle-of-death",
@@ -21719,7 +21735,8 @@
   "dndsuUrl": "https://dnd.su/spells/136-circle-of-death/",
   "legacyIds": [
    "spell_41"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "141-wall-of-ice",
@@ -21763,7 +21780,8 @@
   "dndsuUrl": "https://dnd.su/spells/141-wall-of-ice/",
   "legacyIds": [
    "spell_307"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "150-arcane-gate",
@@ -21809,7 +21827,8 @@
   "dndsuUrl": "https://dnd.su/spells/150-arcane-gate/",
   "legacyIds": [
    "spell_exp_150"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "496-mental-prison",
@@ -21851,7 +21870,8 @@
   "dndsuUrl": "https://dnd.su/spells/496-mental-prison/",
   "legacyIds": [
    "spell_exp_151"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "169-mass-suggestion",
@@ -21898,7 +21918,8 @@
   "dndsuUrl": "https://dnd.su/spells/169-mass-suggestion/",
   "legacyIds": [
    "spell_198"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "187-ottos-irresistible-dance",
@@ -21946,7 +21967,8 @@
   ],
   "aliasesEn": [
    "Irresistible Dance"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "392-investiture-of-wind",
@@ -21993,7 +22015,8 @@
   "dndsuUrl": "https://dnd.su/spells/392-investiture-of-wind/",
   "legacyIds": [
    "spell_exp_152"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "393-investiture-of-stone",
@@ -22040,7 +22063,8 @@
   "dndsuUrl": "https://dnd.su/spells/393-investiture-of-stone/",
   "legacyIds": [
    "spell_exp_153"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "394-investiture-of-ice",
@@ -22087,7 +22111,8 @@
   "dndsuUrl": "https://dnd.su/spells/394-investiture-of-ice/",
   "legacyIds": [
    "spell_exp_154"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "395-investiture-of-flame",
@@ -22134,7 +22159,8 @@
   "dndsuUrl": "https://dnd.su/spells/395-investiture-of-flame/",
   "legacyIds": [
    "spell_exp_155"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "209-flesh-to-stone",
@@ -22182,7 +22208,8 @@
   "dndsuUrl": "https://dnd.su/spells/209-flesh-to-stone/",
   "legacyIds": [
    "spell_123"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "215-otilukes-freezing-sphere",
@@ -22231,7 +22258,8 @@
   ],
   "aliasesEn": [
    "Freezing Sphere"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "398-primordial-ward",
@@ -22275,7 +22303,8 @@
   "dndsuUrl": "https://dnd.su/spells/398-primordial-ward/",
   "legacyIds": [
    "spell_exp_156"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "230-heroes-feast",
@@ -22324,7 +22353,8 @@
   "dndsuUrl": "https://dnd.su/spells/230-heroes-feast/",
   "legacyIds": [
    "spell_157"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "232-planar-ally",
@@ -22368,7 +22398,8 @@
   "dndsuUrl": "https://dnd.su/spells/232-planar-ally/",
   "legacyIds": [
    "spell_218"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "3815-fizbans-platinum-shield",
@@ -22410,7 +22441,8 @@
   "dndsuUrl": "https://dnd.su/spells/3815-fizbans-platinum-shield/",
   "legacyIds": [
    "spell_exp_157"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "233-chain-lightning",
@@ -22455,7 +22487,8 @@
   "dndsuUrl": "https://dnd.su/spells/233-chain-lightning/",
   "legacyIds": [
    "spell_38"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "245-find-the-path",
@@ -22502,7 +22535,8 @@
   "dndsuUrl": "https://dnd.su/spells/245-find-the-path/",
   "legacyIds": [
    "spell_114"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "250-heal",
@@ -22547,7 +22581,8 @@
   "dndsuUrl": "https://dnd.su/spells/250-heal/",
   "legacyIds": [
    "spell_153"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "253-harm",
@@ -22591,7 +22626,8 @@
   "dndsuUrl": "https://dnd.su/spells/253-harm/",
   "legacyIds": [
    "spell_151"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "3052-tashas-otherworldly-guise",
@@ -22634,7 +22670,8 @@
   "dndsuUrl": "https://dnd.su/spells/3052-tashas-otherworldly-guise/",
   "legacyIds": [
    "spell_exp_158"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "265-contingency",
@@ -22679,7 +22716,8 @@
   "dndsuUrl": "https://dnd.su/spells/265-contingency/",
   "legacyIds": [
    "spell_61"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "3064-summon-fiend",
@@ -22725,7 +22763,8 @@
   "dndsuUrl": "https://dnd.su/spells/3064-summon-fiend/",
   "legacyIds": [
    "spell_exp_159"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "274-conjure-fey",
@@ -22770,7 +22809,8 @@
   "dndsuUrl": "https://dnd.su/spells/274-conjure-fey/",
   "legacyIds": [
    "spell_56"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "288-transport-via-plants",
@@ -22814,7 +22854,8 @@
   "dndsuUrl": "https://dnd.su/spells/288-transport-via-plants/",
   "legacyIds": [
    "spell_296"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "297-eyebite",
@@ -22861,7 +22902,8 @@
   "dndsuUrl": "https://dnd.su/spells/297-eyebite/",
   "legacyIds": [
    "spell_103"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "497-scatter",
@@ -22903,7 +22945,8 @@
   "dndsuUrl": "https://dnd.su/spells/497-scatter/",
   "legacyIds": [
    "spell_exp_160"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "299-disintegrate",
@@ -22948,7 +22991,8 @@
   "dndsuUrl": "https://dnd.su/spells/299-disintegrate/",
   "legacyIds": [
    "spell_84"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "498-druid-grove",
@@ -22989,7 +23033,8 @@
   "dndsuUrl": "https://dnd.su/spells/498-druid-grove/",
   "legacyIds": [
    "spell_exp_161"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "319-word-of-recall",
@@ -23033,7 +23078,8 @@
   "dndsuUrl": "https://dnd.su/spells/319-word-of-recall/",
   "legacyIds": [
    "spell_318"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "329-sunbeam",
@@ -23081,7 +23127,8 @@
   "dndsuUrl": "https://dnd.su/spells/329-sunbeam/",
   "legacyIds": [
    "spell_284"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "499-create-homunculus",
@@ -23123,7 +23170,8 @@
   "dndsuUrl": "https://dnd.su/spells/499-create-homunculus/",
   "legacyIds": [
    "spell_exp_162"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "334-create-undead",
@@ -23170,7 +23218,8 @@
   "dndsuUrl": "https://dnd.su/spells/334-create-undead/",
   "legacyIds": [
    "spell_67"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "338-blade-barrier",
@@ -23214,7 +23263,8 @@
   "dndsuUrl": "https://dnd.su/spells/338-blade-barrier/",
   "legacyIds": [
    "spell_28"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "341-guards-and-wards",
@@ -23260,7 +23310,8 @@
   "dndsuUrl": "https://dnd.su/spells/341-guards-and-wards/",
   "legacyIds": [
    "spell_145"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "342-globe-of-invulnerability",
@@ -23305,7 +23356,8 @@
   "dndsuUrl": "https://dnd.su/spells/342-globe-of-invulnerability/",
   "legacyIds": [
    "spell_138"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "347-wall-of-thorns",
@@ -23349,7 +23401,8 @@
   "dndsuUrl": "https://dnd.su/spells/347-wall-of-thorns/",
   "legacyIds": [
    "spell_309"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "500-tensers-transformation",
@@ -23389,7 +23442,8 @@
   "dndsuUrl": "https://dnd.su/spells/500-tensers-transformation/",
   "legacyIds": [
    "spell_exp_163"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "90-wind-walk",
@@ -23433,7 +23487,8 @@
   "dndsuUrl": "https://dnd.su/spells/90-wind-walk/",
   "legacyIds": [
    "spell_315"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "12-divine-word",
@@ -23477,7 +23532,8 @@
   "dndsuUrl": "https://dnd.su/spells/12-divine-word/",
   "legacyIds": [
    "spell_89"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "16-mordenkainens-magnificent-mansion",
@@ -23526,7 +23582,8 @@
   ],
   "aliasesEn": [
    "Magnificent Mansion"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "33-resurrection",
@@ -23573,7 +23630,8 @@
   "dndsuUrl": "https://dnd.su/spells/33-resurrection/",
   "legacyIds": [
    "spell_246"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "3814-draconic-transformation",
@@ -23616,7 +23674,8 @@
   "dndsuUrl": "https://dnd.su/spells/3814-draconic-transformation/",
   "legacyIds": [
    "spell_exp_164"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "2452-tether-essence",
@@ -23667,7 +23726,8 @@
   "dndsuUrl": "https://dnd.su/spells/2452-tether-essence/",
   "legacyIds": [
    "spell_exp_165"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "87-delayed-blast-fireball",
@@ -23712,7 +23772,8 @@
   "dndsuUrl": "https://dnd.su/spells/87-delayed-blast-fireball/",
   "legacyIds": [
    "spell_76"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "114-symbol",
@@ -23762,7 +23823,8 @@
   "dndsuUrl": "https://dnd.su/spells/114-symbol/",
   "legacyIds": [
    "spell_286"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "120-reverse-gravity",
@@ -23808,7 +23870,8 @@
   "dndsuUrl": "https://dnd.su/spells/120-reverse-gravity/",
   "legacyIds": [
    "spell_247"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "122-sequester",
@@ -23854,7 +23917,8 @@
   "dndsuUrl": "https://dnd.su/spells/122-sequester/",
   "legacyIds": [
    "spell_258"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "501-crown-of-stars",
@@ -23896,7 +23960,8 @@
   "dndsuUrl": "https://dnd.su/spells/501-crown-of-stars/",
   "legacyIds": [
    "spell_exp_166"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "166-mordenkainens-sword",
@@ -23945,7 +24010,8 @@
   ],
   "aliasesEn": [
    "Arcane Sword"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "201-fire-storm",
@@ -23991,7 +24057,8 @@
   "dndsuUrl": "https://dnd.su/spells/201-fire-storm/",
   "legacyIds": [
    "spell_118"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "229-finger-of-death",
@@ -24037,7 +24104,8 @@
   "dndsuUrl": "https://dnd.su/spells/229-finger-of-death/",
   "legacyIds": [
    "spell_115"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "237-simulacrum",
@@ -24082,7 +24150,8 @@
   "dndsuUrl": "https://dnd.su/spells/237-simulacrum/",
   "legacyIds": [
    "spell_267"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "273-conjure-celestial",
@@ -24126,7 +24195,8 @@
   "dndsuUrl": "https://dnd.su/spells/273-conjure-celestial/",
   "legacyIds": [
    "spell_54"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "283-project-image",
@@ -24172,7 +24242,8 @@
   "dndsuUrl": "https://dnd.su/spells/283-project-image/",
   "legacyIds": [
    "spell_233"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "291-prismatic-spray",
@@ -24219,7 +24290,8 @@
   "dndsuUrl": "https://dnd.su/spells/291-prismatic-spray/",
   "legacyIds": [
    "spell_228"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "302-regenerate",
@@ -24265,7 +24337,8 @@
   "dndsuUrl": "https://dnd.su/spells/302-regenerate/",
   "legacyIds": [
    "spell_241"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "502-power-word-pain",
@@ -24307,7 +24380,8 @@
   "dndsuUrl": "https://dnd.su/spells/502-power-word-pain/",
   "legacyIds": [
    "spell_exp_167"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "408-whirlwind",
@@ -24353,7 +24427,8 @@
   "dndsuUrl": "https://dnd.su/spells/408-whirlwind/",
   "legacyIds": [
    "spell_exp_168"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "3054-dream-of-the-blue-veil",
@@ -24393,7 +24468,8 @@
   "sourceBook": "Tasha's Cauldron of Everything",
   "description": "Вы и до восьми согласных существ в пределах дистанции теряете сознание на время действия заклинания и испытываете видения другого мира на Материальном плане, как например Орта, Торила, Кринна или Эберрона. Если заклинание действует в течение полной длительности, то видения приводят к тому, что каждый из вас находит и отодвигает загадочный синий занавес. Заклинание заканчивается тем, что вы ментально и физически переноситесь в мир, который был в видениях.\n\nЧтобы наложить это заклинание, у вас должен быть магический предмет, созданный в мире, в который вы хотите попасть, и вы должны знать о существовании этого мира, даже если вы не знаете его названия. Вы попадаете в безопасное место в пределах 1 мили от того места, где используемый магический предмет был создан. Вы можете наложить заклинание без магического предмета, если одно из существ под действием этого заклинания родилось в том мире. В таком случае пункт назначения будет безопасным местом в пределах 1 мили от того места, где это существо родилось.\n\nЗаклинание заканчивается раньше времени для существа, получающего какой-либо урон, и это существо не переносится. Если вы получите какой-либо урон, заклинание закончится для всех существ, и никто не будет перенесён.\n\nПутешествие в другие мирыМатериальный план содержит в себе бесконечное число миров. Некоторые из них — такие как Орт, Торил, Кринн и Эберрон — подробно описаны, но есть бесчисленное множество других. Вы и ваши друзья, возможно, даже сами создали несколько своих D&D миров! Так было не всегда. Различные ученые рассказывают о зачаточном состоянии, единой реальности, называемой Первым Миром, которая предшествовало мультивселенной, какой мы её знаем. Многие народы и чудовища, населяющие миры на Материальном плане, произошли оттуда. После того, как Первый Мир был расколот великим катаклизмом, что породило следующие за ним миры, потомство первых эльфов, дварфов, бехолдеров и других знаковых существ пустило корни в этих мирах, словно семена, рассеянные космическим ветром. Если рассуждения этих великих мудрецов верны, то каждый мир является отражением, а в некоторых случаях искажением Первого Мира. Перемещения между этими мирами редки, но возможны и могут быть осуществлены различными способами. Один из таких методов называется «великим путешествием», эпическим приключением, полным опасностей и трудностей, которые необходимо преодолеть. Это путешествие чаще всего проходит на борту судна, управляемого магией. Другой метод — это «сон о других мирах». Путешественники впадают в глубокий сон и видят себя в новой реальности. Заклинание сон синей вуали [dream of the blue veil] использует этот метод перехода. Самый прямой метод — это «прыжок в другую реальность». Заклинатель накладывает заклинание круг телепортации [teleportation circle] или телепортация [teleport], стремясь появиться в известном ему телепортационном круге или в другом месте в ином мире. Какой бы метод вы ни выбрали, Мастер определяет, преуспеете ли вы и где именно появитесь, если у вас получится переместиться.",
   "higherLevels": "",
-  "dndsuUrl": "https://dnd.su/spells/3054-dream-of-the-blue-veil/"
+  "dndsuUrl": "https://dnd.su/spells/3054-dream-of-the-blue-veil/",
+  "hidden": true
  },
  {
   "id": "3023-create-magen",
@@ -24435,7 +24511,8 @@
   "dndsuUrl": "https://dnd.su/spells/3023-create-magen/",
   "legacyIds": [
    "spell_exp_169"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "343-mirage-arcane",
@@ -24481,7 +24558,8 @@
   "dndsuUrl": "https://dnd.su/spells/343-mirage-arcane/",
   "legacyIds": [
    "spell_206"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "367-teleport",
@@ -24527,7 +24605,8 @@
   "dndsuUrl": "https://dnd.su/spells/367-teleport/",
   "legacyIds": [
    "spell_289"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "107-forcecage",
@@ -24574,7 +24653,8 @@
   "dndsuUrl": "https://dnd.su/spells/107-forcecage/",
   "legacyIds": [
    "spell_128"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "95-plane-shift",
@@ -24623,7 +24703,8 @@
   "dndsuUrl": "https://dnd.su/spells/95-plane-shift/",
   "legacyIds": [
    "spell_220"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "503-temple-of-the-gods",
@@ -24664,7 +24745,8 @@
   "dndsuUrl": "https://dnd.su/spells/503-temple-of-the-gods/",
   "legacyIds": [
    "spell_exp_170"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "64-etherealness",
@@ -24712,7 +24794,8 @@
   "dndsuUrl": "https://dnd.su/spells/64-etherealness/",
   "legacyIds": [
    "spell_101"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "2-antipathysympathy",
@@ -24759,7 +24842,8 @@
   "dndsuUrl": "https://dnd.su/spells/2-antipathysympathy/",
   "legacyIds": [
    "spell_13"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "6-holy-aura",
@@ -24804,7 +24888,8 @@
   "dndsuUrl": "https://dnd.su/spells/6-holy-aura/",
   "legacyIds": [
    "spell_162"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "2454-reality-break",
@@ -24853,7 +24938,8 @@
   "dndsuUrl": "https://dnd.su/spells/2454-reality-break/",
   "legacyIds": [
    "spell_exp_171"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "22-control-weather",
@@ -24899,7 +24985,8 @@
   "dndsuUrl": "https://dnd.su/spells/22-control-weather/",
   "legacyIds": [
    "spell_64"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "34-incendiary-cloud",
@@ -24946,7 +25033,8 @@
   "dndsuUrl": "https://dnd.su/spells/34-incendiary-cloud/",
   "legacyIds": [
    "spell_169"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "54-clone",
@@ -24991,7 +25079,8 @@
   "dndsuUrl": "https://dnd.su/spells/54-clone/",
   "legacyIds": [
    "spell_43"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "55-demiplane",
@@ -25038,7 +25127,8 @@
   "dndsuUrl": "https://dnd.su/spells/55-demiplane/",
   "legacyIds": [
    "spell_77"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "111-earthquake",
@@ -25084,7 +25174,8 @@
   "dndsuUrl": "https://dnd.su/spells/111-earthquake/",
   "legacyIds": [
    "spell_95"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "504-illusory-dragon",
@@ -25124,7 +25215,8 @@
   "dndsuUrl": "https://dnd.su/spells/504-illusory-dragon/",
   "legacyIds": [
    "spell_exp_172"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "138-maze",
@@ -25168,7 +25260,8 @@
   "dndsuUrl": "https://dnd.su/spells/138-maze/",
   "legacyIds": [
    "spell_199"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "505-mighty-fortress",
@@ -25210,7 +25303,8 @@
   "dndsuUrl": "https://dnd.su/spells/505-mighty-fortress/",
   "legacyIds": [
    "spell_exp_173"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "179-glibness",
@@ -25255,7 +25349,8 @@
   "dndsuUrl": "https://dnd.su/spells/179-glibness/",
   "legacyIds": [
    "spell_137"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "506-maddening-darkness",
@@ -25296,7 +25391,8 @@
   "dndsuUrl": "https://dnd.su/spells/506-maddening-darkness/",
   "legacyIds": [
    "spell_exp_174"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "241-dominate-monster",
@@ -25343,7 +25439,8 @@
   "dndsuUrl": "https://dnd.su/spells/241-dominate-monster/",
   "legacyIds": [
    "spell_91"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "261-animal-shapes",
@@ -25387,7 +25484,8 @@
   "dndsuUrl": "https://dnd.su/spells/261-animal-shapes/",
   "legacyIds": [
    "spell_8"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "263-antimagic-field",
@@ -25432,7 +25530,8 @@
   "dndsuUrl": "https://dnd.su/spells/263-antimagic-field/",
   "legacyIds": [
    "spell_12"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "317-feeblemind",
@@ -25479,7 +25578,8 @@
   "dndsuUrl": "https://dnd.su/spells/317-feeblemind/",
   "legacyIds": [
    "spell_110"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "321-power-word-stun",
@@ -25526,7 +25626,8 @@
   "dndsuUrl": "https://dnd.su/spells/321-power-word-stun/",
   "legacyIds": [
    "spell_225"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "328-mind-blank",
@@ -25571,7 +25672,8 @@
   "dndsuUrl": "https://dnd.su/spells/328-mind-blank/",
   "legacyIds": [
    "spell_204"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "330-sunburst",
@@ -25619,7 +25721,8 @@
   "dndsuUrl": "https://dnd.su/spells/330-sunburst/",
   "legacyIds": [
    "spell_285"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "345-telepathy",
@@ -25660,7 +25763,8 @@
   "sourceBook": "Player's Handbook",
   "description": "Вы создаёте телепатическую связь между собой и знакомым согласным существом. Это существо может находиться где угодно на том же плане существования, что и вы. Заклинание оканчивается, если вы с целью перестанете находиться на одном плане.\n\nПока заклинание активно, вы и цель можете мгновенно обмениваться словами, образами, звуками и прочими сенсорными посланиями, и цель воспринимает вас как существо, с которым она общается. Это заклинание позволяет существу с Интеллектом как минимум 1 понимать смысл ваших слов и воспринимать посылаемые вами сенсорные послания.",
   "higherLevels": "",
-  "dndsuUrl": "https://dnd.su/spells/345-telepathy/"
+  "dndsuUrl": "https://dnd.su/spells/345-telepathy/",
+  "hidden": true
  },
  {
   "id": "2453-dark-star",
@@ -25710,7 +25814,8 @@
   "dndsuUrl": "https://dnd.su/spells/2453-dark-star/",
   "legacyIds": [
    "spell_exp_175"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "412-abi-dalzims-horrid-wilting",
@@ -25755,7 +25860,8 @@
   "dndsuUrl": "https://dnd.su/spells/412-abi-dalzims-horrid-wilting/",
   "legacyIds": [
    "spell_exp_176"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "84-tsunami",
@@ -25799,7 +25905,8 @@
   "dndsuUrl": "https://dnd.su/spells/84-tsunami/",
   "legacyIds": [
    "spell_exp_177"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "36-gate",
@@ -25848,7 +25955,8 @@
   "dndsuUrl": "https://dnd.su/spells/36-gate/",
   "legacyIds": [
    "spell_133"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "51-storm-of-vengeance",
@@ -25892,7 +26000,8 @@
   "dndsuUrl": "https://dnd.su/spells/51-storm-of-vengeance/",
   "legacyIds": [
    "spell_282"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "97-imprisonment",
@@ -25938,7 +26047,8 @@
   "dndsuUrl": "https://dnd.su/spells/97-imprisonment/",
   "legacyIds": [
    "spell_168"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "124-wish",
@@ -25989,7 +26099,8 @@
   "dndsuUrl": "https://dnd.su/spells/124-wish/",
   "legacyIds": [
    "spell_317"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "125-true-resurrection",
@@ -26036,7 +26147,8 @@
   "dndsuUrl": "https://dnd.su/spells/125-true-resurrection/",
   "legacyIds": [
    "spell_299"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "127-true-polymorph",
@@ -26082,7 +26194,8 @@
   "dndsuUrl": "https://dnd.su/spells/127-true-polymorph/",
   "legacyIds": [
    "spell_298"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "3048-blade-of-disaster",
@@ -26128,7 +26241,8 @@
   "dndsuUrl": "https://dnd.su/spells/3048-blade-of-disaster/",
   "legacyIds": [
    "spell_exp_178"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "163-meteor-swarm",
@@ -26173,7 +26287,8 @@
   "dndsuUrl": "https://dnd.su/spells/163-meteor-swarm/",
   "legacyIds": [
    "spell_203"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "172-mass-heal",
@@ -26217,7 +26332,8 @@
   "dndsuUrl": "https://dnd.su/spells/172-mass-heal/",
   "legacyIds": [
    "spell_196"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "507-mass-polymorph",
@@ -26259,7 +26375,8 @@
   "dndsuUrl": "https://dnd.su/spells/507-mass-polymorph/",
   "legacyIds": [
    "spell_exp_179"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "508-invulnerability",
@@ -26301,7 +26418,8 @@
   "dndsuUrl": "https://dnd.su/spells/508-invulnerability/",
   "legacyIds": [
    "spell_exp_180"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "214-time-stop",
@@ -26346,7 +26464,8 @@
   "dndsuUrl": "https://dnd.su/spells/214-time-stop/",
   "legacyIds": [
    "spell_293"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "251-shapechange",
@@ -26392,7 +26511,8 @@
   "dndsuUrl": "https://dnd.su/spells/251-shapechange/",
   "legacyIds": [
    "spell_259"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "264-foresight",
@@ -26439,7 +26559,8 @@
   "dndsuUrl": "https://dnd.su/spells/264-foresight/",
   "legacyIds": [
    "spell_129"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "284-astral-projection",
@@ -26486,7 +26607,8 @@
   "dndsuUrl": "https://dnd.su/spells/284-astral-projection/",
   "legacyIds": [
    "spell_19"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "509-psychic-scream",
@@ -26526,7 +26648,8 @@
   "sourceBook": "Xanathar's Guide to Everything",
   "description": "Вы высвобождаете силу своей мысли, чтобы выжечь разум до десяти существ по вашему выбору, которых вы можете видеть в пределах дистанции. Существа, у которых Интеллект равен 2 или ниже, не попадают под действие этого заклинания.\n\nКаждая цель должна совершить спасбросок Интеллекта. При провале цель получает 14к6 урона психической энергией и становится ошеломлённой. При успехе цель получает только половину урона и не ошеломлена. Если этот урон убивает цель, её голова взрывается, при наличии таковой.\n\nОшеломлённая цель может совершать спасбросок Интеллекта в конце каждого своего хода. При успехе ошеломление спадает.",
   "higherLevels": "",
-  "dndsuUrl": "https://dnd.su/spells/509-psychic-scream/"
+  "dndsuUrl": "https://dnd.su/spells/509-psychic-scream/",
+  "hidden": true
  },
  {
   "id": "290-prismatic-wall",
@@ -26572,7 +26695,8 @@
   "dndsuUrl": "https://dnd.su/spells/290-prismatic-wall/",
   "legacyIds": [
    "spell_229"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "2455-ravenous-void",
@@ -26621,7 +26745,8 @@
   "dndsuUrl": "https://dnd.su/spells/2455-ravenous-void/",
   "legacyIds": [
    "spell_exp_181"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "320-power-word-heal",
@@ -26667,7 +26792,8 @@
   "dndsuUrl": "https://dnd.su/spells/320-power-word-heal/",
   "legacyIds": [
    "spell_exp_182"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "322-power-word-kill",
@@ -26714,7 +26840,8 @@
   "dndsuUrl": "https://dnd.su/spells/322-power-word-kill/",
   "legacyIds": [
    "spell_224"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "324-weird",
@@ -26760,7 +26887,8 @@
   "dndsuUrl": "https://dnd.su/spells/324-weird/",
   "legacyIds": [
    "spell_314"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "2456-time-ravage",
@@ -26810,6 +26938,7 @@
   "dndsuUrl": "https://dnd.su/spells/2456-time-ravage/",
   "legacyIds": [
    "spell_exp_183"
-  ]
+  ],
+  "hidden": true
  }
 ]

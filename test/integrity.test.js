@@ -1,11 +1,12 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { findCoreSpell } from "../src/core.js";
+import { findCoreSpell, findAnyCoreSpell } from "../src/core.js";
 import { CORE_RACES } from "../src/races-core.js";
 import {
+  ALL_CORE_CLASSES,
   CORE_CLASSES,
   SUBCLASS_EXPANDED_SPELLS,
-  WARLOCK_MYSTIC_ARCANUM_SPELLS,
+  ALL_WARLOCK_MYSTIC_ARCANUM_SPELLS,
 } from "../src/classes-core.js";
 
 const LEGACY_EXPANDED_SPELL_ALIASES = new Set([
@@ -23,10 +24,10 @@ test("все заклинания в SUBCLASS_EXPANDED_SPELLS, Mystic Arcanum и
     }
   }
 
-  for (const [circle, spells] of Object.entries(WARLOCK_MYSTIC_ARCANUM_SPELLS)) {
+  for (const [circle, spells] of Object.entries(ALL_WARLOCK_MYSTIC_ARCANUM_SPELLS)) {
     const expectedLevel = Number(circle);
     for (const spName of spells) {
-      const found = findCoreSpell(spName);
+      const found = findAnyCoreSpell(spName);
       assert.ok(found, `Mystic Arcanum L${circle}: unresolved "${spName}"`);
       assert.equal(found.name, spName, `Mystic Arcanum L${circle}: non-canonical "${spName}"`);
       assert.equal(found.level, expectedLevel, `Mystic Arcanum L${circle}: "${spName}" has level ${found.level}`);
@@ -53,11 +54,11 @@ test("каждый ключ SUBCLASS_EXPANDED_SPELLS (кроме легаси-а
   }
 });
 
-test("у всех рас в CORE_RACES непустое описание и у banneret есть умение 18 уровня", () => {
+test("у всех рас в CORE_RACES непустое описание и у banneret умение 15 ур. сохранено в ALL_CORE_CLASSES", () => {
   for (const r of CORE_RACES) {
     assert.ok(r.description && r.description.trim().length > 0, `Empty description on race ${r.id}`);
   }
-  const fighter = CORE_CLASSES.find((c) => c.id === "fighter");
+  const fighter = ALL_CORE_CLASSES.find((c) => c.id === "fighter");
   const banneret = fighter?.subclasses.find((s) => s.id === "banneret");
-  assert.ok(banneret?.features.some((f) => f.level === 18), "Banneret must have level 18 feature");
+  assert.ok(banneret?.features.some((f) => f.level === 15 && f.hidden), "Banneret level 15 feature must be preserved as hidden");
 });

@@ -26,8 +26,8 @@ export const SPELL_ALIASES = {
   "дверь между измерениями": "переносящая дверь",
   "пространственная дверь": "переносящая дверь",
   "дверь в измерения": "переносящая дверь",
-  "палящая кара": "обжигающая кара",
-  "оглушающая кара": "ошеломляющая кара",
+  "обжигающая кара": "палящая кара",
+  "ошеломляющая кара": "оглушающая кара",
   "магическое око": "магический глаз",
   "огненная стрела": "огненный снаряд",
   "мистический выстрел": "мистический заряд",
@@ -132,7 +132,12 @@ export function createSpellFinder(spells) {
       ...(s.aliasesEn ?? []).map((n) => [norm(n), s]),
     ])
   );
-  const byRu = new Map(spells.map((s) => [norm(s.name), s]));
+  const byRu = new Map(
+    spells.flatMap((s) => [
+      [norm(s.name), s],
+      ...(s.aliases ?? []).map((n) => [norm(n), s]),
+    ])
+  );
   const byId = new Map(spells.map((s) => [s.id, s]));
   const byLegacy = new Map(
     spells.flatMap((s) => (s.legacyIds ?? []).map((id) => [id, s]))

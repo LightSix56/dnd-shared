@@ -4,6 +4,7 @@ export interface SubclassFeature {
   level: number;
   name: string;
   description: string;
+  hidden?: boolean;
   combat?: Record<string, unknown>;
 }
 
@@ -70,8 +71,48 @@ export interface FlatSubclassData {
   features: SubclassFeature[];
 }
 
+export interface FightingStyleOption {
+  id: string;
+  name: string;
+  classes: string[];
+  source: string;
+  description: string;
+  hidden?: boolean;
+}
+
+export interface MetamagicOption {
+  id: string;
+  name: string;
+  source: string;
+  description: string;
+  hidden?: boolean;
+}
+
+export interface ClassChoiceOption {
+  id: string;
+  name: string;
+  levelReq: number;
+  description: string;
+  hidden?: boolean;
+}
+
+export interface ClassOptionsCatalog {
+  fightingStyles: FightingStyleOption[];
+  metamagic: MetamagicOption[];
+  artificerInfusions: ClassChoiceOption[];
+  fighterManeuvers: ClassChoiceOption[];
+  fighterRunes: ClassChoiceOption[];
+  fighterArcaneShots: ClassChoiceOption[];
+  fighterPsionicPowers: ClassChoiceOption[];
+  monkElementalDisciplines: ClassChoiceOption[];
+}
+
+export const MAX_ACTIVE_CLASS_LEVEL: number;
+export const ALL_CLASSES: ClassData[];
 export const CLASSES: ClassData[];
 export const SUBCLASSES: FlatSubclassData[];
+export const CLASS_OPTIONS: ClassOptionsCatalog;
+export const ALL_CLASS_OPTIONS: ClassOptionsCatalog;
 export function findClass(query: string | null | undefined): ClassData | undefined;
 export function findSubclass(
   classId: string | null | undefined,

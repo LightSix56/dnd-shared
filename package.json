@@ -26,6 +26,7 @@
     "./races-core.json": "./data/races-core.json",
     "./classes.json": "./data/classes.json",
     "./classes-core.json": "./data/classes-core.json",
+    "./class-options.json": "./data/class-options.json",
     "./homebrew-races.json": "./data/homebrew-races.json",
     "./homebrew-classes.json": "./data/homebrew-classes.json",
     "./homebrew-traits.json": "./data/homebrew-traits.json",

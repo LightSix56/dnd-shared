@@ -1,18 +1,26 @@
 import type {
   AbilityKeyRu,
+  ClassChoiceOption,
   ClassData,
   ClassEquipmentChoice,
+  ClassOptionsCatalog,
   ClassSpellcasting,
   ClassStartingEquipment,
+  FightingStyleOption,
+  MetamagicOption,
   Subclass,
   SubclassFeature,
 } from "./classes";
 
 export type {
   AbilityKeyRu,
+  ClassChoiceOption,
   ClassEquipmentChoice,
+  ClassOptionsCatalog,
   ClassSpellcasting,
   ClassStartingEquipment,
+  FightingStyleOption,
+  MetamagicOption,
 };
 
 export type CoreSubclassFeature = Omit<SubclassFeature, "combat">;
@@ -27,6 +35,9 @@ export interface ClassFeatureEntry {
   name: string;
   description: string;
   isSubclassFeature?: boolean;
+  optional?: boolean;
+  source?: string;
+  hidden?: boolean;
 }
 
 export interface ClassLevelProgression {
@@ -48,6 +59,7 @@ export interface InvocationDefinition {
   pactReq?: PactBoonType;
   cantripReq?: string;
   description: string;
+  hidden?: boolean;
 }
 
 export interface PactBoonDefinition {
@@ -70,13 +82,20 @@ export interface GenieKindDefinition {
   spells: Record<number, string[]>;
 }
 
+export const MAX_ACTIVE_CLASS_LEVEL: number;
+export const ALL_CORE_CLASSES: CoreClass[];
 export const CORE_CLASSES: CoreClass[];
+export const ALL_CLASS_PROGRESSION: Record<string, ClassLevelProgression>;
 export const CLASS_PROGRESSION: Record<string, ClassLevelProgression>;
 export const SUBCLASS_EXPANDED_SPELLS: Record<string, string[]>;
 export const SUBCLASS_FULL_CLASS_SPELLS: Record<string, string>;
+export const ALL_CLASS_OPTIONS: ClassOptionsCatalog;
+export const CLASS_OPTIONS: ClassOptionsCatalog;
+export const ALL_WARLOCK_INVOCATIONS: InvocationDefinition[];
 export const WARLOCK_INVOCATIONS: InvocationDefinition[];
 export const WARLOCK_PACT_BOONS: Record<PactBoonType, PactBoonDefinition>;
 export const GENIE_KINDS: Record<GenieKindId, GenieKindDefinition>;
+export const ALL_WARLOCK_MYSTIC_ARCANUM_SPELLS: Record<number, string[]>;
 export const WARLOCK_MYSTIC_ARCANUM_SPELLS: Record<number, string[]>;
 
 export function findCoreClass(query: string | null | undefined): CoreClass | undefined;
